@@ -776,8 +776,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "robinhood-trading-from-the-short-side-a-hands-on-workshop-wi-tyoq",
@@ -798,8 +799,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "robinhood-lessons-from-a-legend-tom-sosnoff-from-the-trading-0x2f",
@@ -820,8 +822,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "google-are-we-measuring-what-really-matters-prof-dame-diane--lt1v",
