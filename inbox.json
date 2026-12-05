@@ -156,8 +156,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "chargebee-ai-agents-for-finance-the-arc-launch-keynote-charg-tfqz",
