@@ -3519,5 +3519,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-dots-are-now-available-to-plus-users-worldwide-p-44",
+    "title": "Dots are now available to Plus users worldwide.",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=p-44TsNnK6A",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "0:36",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
