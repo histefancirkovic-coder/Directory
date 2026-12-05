@@ -2924,5 +2924,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "adyen-beyond-2026-bc6x",
+    "title": "Beyond 2026",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=bc6XVKW9YTc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
