@@ -3560,8 +3560,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "bluevine-how-to-simplify-small-business-accounting-with-blue-0i8o",
