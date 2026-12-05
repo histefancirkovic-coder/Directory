@@ -722,7 +722,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -730,8 +730,9 @@
     ],
     "tool": [],
     "segment": "AP / AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "robinhood-mastering-the-charts-technical-analysis-with-katie-trss",
