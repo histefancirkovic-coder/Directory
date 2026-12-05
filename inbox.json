@@ -1972,8 +1972,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "stampli-stampli-the-intelligent-procure-to-pay-platform-vd5f",
