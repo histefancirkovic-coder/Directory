@@ -2844,5 +2844,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "stripe-how-three-nonprofits-turn-donations-into-action-j6zu",
+    "title": "How three nonprofits turn donations into action",
+    "client": "Stripe",
+    "url": "https://www.youtube.com/watch?v=J6zUio1oOrE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
