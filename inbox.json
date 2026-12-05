@@ -2908,7 +2908,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -2916,8 +2916,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "nubank-tudo-que-voce-precisa-saber-sobre-a-licenca-bancaria--4rfz",
