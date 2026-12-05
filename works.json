@@ -2940,5 +2940,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "airwallex-airwallex-business-accounts-converting-currency-an-dpld",
+    "title": "Airwallex Business Accounts | Converting currency and paying local suppliers",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=DPLDnnZMNzY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
