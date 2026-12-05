@@ -2317,8 +2317,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "workday-product-trainer-careers-at-workday-empathy-and-custo-e4dt",
