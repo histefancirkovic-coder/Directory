@@ -3228,5 +3228,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "campfire-chatgpt-for-accounting-with-campfire-openai-d4my",
+    "title": "ChatGPT for Accounting with Campfire @OpenAI",
+    "client": "Campfire",
+    "url": "https://www.youtube.com/watch?v=D4MYXnUy5KA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
