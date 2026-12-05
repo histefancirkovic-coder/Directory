@@ -4012,7 +4012,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Interview"
     ],
     "discipline": [],
     "industry": [
@@ -4020,8 +4020,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "relay-meet-americas-most-boring-company-card-office-supplies-d0hb",
