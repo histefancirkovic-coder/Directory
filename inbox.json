@@ -202,8 +202,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "odoo-das-ende-der-insellosungen-ep8-9ggw",
