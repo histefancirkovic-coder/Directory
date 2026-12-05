@@ -293,8 +293,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-the-build-season-3-episode-10-bigger-without-losing-t-_iwr",
