@@ -1398,8 +1398,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-building-3d-video-sets-with-gpt-62-astra-tkod",
@@ -1420,8 +1421,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-gpt-62-astra-and-gpt-62-solmodels-built-for-the-real--c1zy",
