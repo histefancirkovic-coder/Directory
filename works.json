@@ -2316,5 +2316,21 @@
     "industry": [],
     "tool": [],
     "thumbnail": "thumbs/intently-fomo.jpg"
+  },
+  {
+    "id": "workday-workday-accenture-systems-of-record-to-systems-of-ac-a4g7",
+    "title": "Workday + Accenture: Systems of Record to Systems of Action - The Innovation Exchange Podcast",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=A4G7b225B3c",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
