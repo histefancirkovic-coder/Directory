@@ -3434,5 +3434,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-unleash-your-creativity-with-codex-nxdw",
+    "title": "Unleash your creativity with Codex",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "7:15",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
