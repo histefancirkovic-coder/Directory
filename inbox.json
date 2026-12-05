@@ -1137,7 +1137,7 @@
     "duration": "0:35",
     "description": "",
     "type": [
-      "Demo"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -1145,8 +1145,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-3-tips-to-save-money-with-chatgpt-wgvs",
