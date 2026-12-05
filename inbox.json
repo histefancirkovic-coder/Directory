@@ -2110,8 +2110,9 @@
     ],
     "tool": [],
     "segment": "Crypto",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "rippling-how-bay-fc-is-building-a-world-class-sports-operati-y02m",
