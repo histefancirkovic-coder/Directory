@@ -2652,5 +2652,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "netsuite-netsuite-construction-progress-billing-demo-j43d",
+    "title": "NetSuite Construction Progress Billing: Demo",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=j43dWtETkr0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
