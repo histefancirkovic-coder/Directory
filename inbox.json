@@ -937,8 +937,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "payhawk-payhawk-winter-26-edition-zero-touch-finance-mit-ki--wrdo",
