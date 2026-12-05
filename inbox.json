@@ -2294,8 +2294,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "sap-sap-business-network-support-who-to-contact-and-when-net-ziyz",
