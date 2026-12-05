@@ -77,7 +77,7 @@ async function videoDetails(ids) {
   const out = {};
   if (!YT_KEY) return out;
   for (let i = 0; i < ids.length; i += 50) {
-    const url = 'https://www.googleapis.com/youtube/v3/videos?part=contentDetails,snippet,liveStreamingDetails&id=' + ids.slice(i, i + 50).join(',') + '&key=' + YT_KEY;
+    const url = 'https://www.googleapis.com/youtube/v3/videos?part=contentDetails,snippet,liveStreamingDetails,player&maxWidth=480&id=' + ids.slice(i, i + 50).join(',') + '&key=' + YT_KEY;
     try {
       const r = await fetch(url);
       if (!r.ok) { console.log('YouTube API error', r.status, (await r.text()).slice(0, 200)); break; }
@@ -86,7 +86,8 @@ async function videoDetails(ids) {
           seconds: isoSecs(v.contentDetails && v.contentDetails.duration),
           live: !!v.liveStreamingDetails,
           upcoming: !!(v.snippet && v.snippet.liveBroadcastContent !== 'none'),
-          lang: (v.snippet && (v.snippet.defaultAudioLanguage || v.snippet.defaultLanguage)) || ''
+          lang: (v.snippet && (v.snippet.defaultAudioLanguage || v.snippet.defaultLanguage)) || '',
+          vertical: !!(v.player && v.player.embedHeight && v.player.embedWidth && +v.player.embedHeight > +v.player.embedWidth)
         };
       }
     } catch (e) { console.log('YouTube API error', e.message); break; }
@@ -97,6 +98,7 @@ function passes(info, cat) {
   if (!info) return true;
   const talk = TALK[cat];
   if (info.upcoming || (info.live && !talk)) return false;
+  if (SKIP_SHORTS && info.vertical) return false;
   if (info.seconds && (info.seconds < MIN_S || info.seconds > (talk ? MAX_TALK_S : MAX_S))) return false;
   if (LANGS.length && info.lang && !LANGS.some(l => info.lang.toLowerCase().startsWith(l))) return false;
   return true;
@@ -141,19 +143,64 @@ async function aiCategories(items) {
   } catch (e) { console.log('AI classify error:', e.message); return null; }
 }
 
+/* ---------- backfill: walk a channel's whole upload list (needs YOUTUBE_API_KEY) ---------- */
+const BACKFILL = (process.env.BACKFILL || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+const BACKFILL_SINCE = process.env.SINCE || cfg.backfillSince || '2024-12-01';
+const ALIAS = { chatgpt: 'openai', claude: 'anthropic', '11labs': 'elevenlabs', 'eleven labs': 'elevenlabs', cursor: 'cursor (grok build)', 'grok build': 'cursor (grok build)' };
+function wanted(c) {
+  const n = c.name.toLowerCase();
+  return BACKFILL.some(b => { const a = ALIAS[b] || b; return n === a || n.startsWith(a + ' ') || n.startsWith(a + '('); });
+}
+async function listUploads(channelId, sinceIso) {
+  const out = [];
+  let token = '';
+  for (let page = 0; page < 60; page++) {
+    const url = 'https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&maxResults=50&playlistId=UU' + channelId.slice(2) + (token ? '&pageToken=' + token : '') + '&key=' + YT_KEY;
+    const r = await fetch(url);
+    if (!r.ok) { console.log('Uploads list failed for', channelId, r.status, (await r.text()).slice(0, 160)); break; }
+    const j = await r.json();
+    let older = false;
+    for (const it of j.items || []) {
+      const id = it.contentDetails && it.contentDetails.videoId;
+      const published = (it.contentDetails && it.contentDetails.videoPublishedAt) || (it.snippet && it.snippet.publishedAt) || '';
+      if (!id || !published) continue;
+      if (published < sinceIso) { older = true; continue; }
+      out.push({ id, title: it.snippet.title || '', href: 'https://www.youtube.com/watch?v=' + id, published, description: it.snippet.description || '', views: 0 });
+    }
+    if (older || !j.nextPageToken) break;
+    token = j.nextPageToken;
+  }
+  return out;
+}
+
 /* ---------- run ---------- */
 const candidates = [];
 let checked = 0, failed = [];
 const queue = companies.filter(c => c.active !== false).flatMap(c => (c.youtube || []).map(ch => ({ c, ch })));
+if (BACKFILL.length) {
+  if (!YT_KEY) { console.log('BACKFILL needs YOUTUBE_API_KEY'); process.exit(1); }
+  const hit = companies.filter(wanted);
+  console.log('Backfill since ' + BACKFILL_SINCE + ': ' + hit.map(c => c.name).join(', '));
+  const missing = BACKFILL.filter(b => !companies.some(c => { const a = ALIAS[b] || b; const n = c.name.toLowerCase(); return n === a || n.startsWith(a + ' ') || n.startsWith(a + '('); }));
+  if (missing.length) console.log('Not in companies.json: ' + missing.join(', '));
+  queue.length = 0;
+  hit.forEach(c => (c.youtube || []).forEach(ch => queue.push({ c, ch })));
+}
 async function worker() {
   while (queue.length) {
     const { c, ch } = queue.shift();
-    const xml = await get('https://www.youtube.com/feeds/videos.xml?channel_id=' + ch);
-    if (!xml) { failed.push(c.name); continue; }
+    let entries;
+    if (BACKFILL.length) {
+      entries = await listUploads(ch, BACKFILL_SINCE);
+    } else {
+      const xml = await get('https://www.youtube.com/feeds/videos.xml?channel_id=' + ch);
+      entries = xml ? parseFeed(xml) : null;
+    }
+    if (!entries) { failed.push(c.name); continue; }
     checked++;
-    for (const v of parseFeed(xml)) {
+    for (const v of entries) {
       if (!v.id || known.has(v.id) || seen[v.id]) continue;
-      if (new Date(v.published).getTime() < since) continue;
+      if (!BACKFILL.length && new Date(v.published).getTime() < since) continue;
       seen[v.id] = today;
       if (SKIP_SHORTS && v.href.includes('/shorts/')) continue;
       if (SKIP_RE.test(v.title)) continue;

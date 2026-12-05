@@ -1165,5 +1165,24 @@
     "youtube": [
       "UCUBqu_z5uP0AZhYtuyFZB3g"
     ]
+  },
+  {
+    "name": "Slack",
+    "segment": "Productivity",
+    "active": true,
+    "youtube": [
+      "UCY3YECgeBcLCzIrFLP4gblw"
+    ],
+    "industry": [
+      "SaaS"
+    ]
+  },
+  {
+    "name": "PayPal",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCXe1qKfGweMKTnmRrMw9yOg"
+    ]
   }
 ]

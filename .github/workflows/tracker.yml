@@ -3,7 +3,16 @@ name: Tracker
 on:
   schedule:
     - cron: '17 5 * * *'   # every day ~06:17 Belgrade (winter time)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Backfill companies, comma separated (empty = normal daily run)'
+        required: false
+        default: ''
+      since:
+        description: 'Backfill from this date (YYYY-MM-DD)'
+        required: false
+        default: '2024-12-01'
 
 permissions:
   contents: write
@@ -15,7 +24,7 @@ concurrency:
 jobs:
   track:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -25,6 +34,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          BACKFILL: ${{ github.event.inputs.backfill }}
+          SINCE: ${{ github.event.inputs.since }}
         run: node tracker/track.mjs
       - name: Commit
         run: |
