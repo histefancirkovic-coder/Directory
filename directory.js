@@ -15,9 +15,17 @@
   function maybeInbox() {
     if (location.hash !== '#inbox') return;
     if (window.__scdInbox) { window.__scdInbox.open(); return; }
-    var base = window.SCD_INBOX_BASE || CDN;
-    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'inbox.css?v=' + Date.now(); document.head.appendChild(l);
-    var sc = document.createElement('script'); sc.src = base + 'inbox.js?v=' + Date.now(); document.head.appendChild(sc);
+    if (document.getElementById('scd-ib')) return;
+    function load(base) {
+      var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'inbox.css'; document.head.appendChild(l);
+      var sc = document.createElement('script'); sc.src = base + 'inbox.js'; document.head.appendChild(sc);
+    }
+    if (window.SCD_INBOX_BASE) return load(window.SCD_INBOX_BASE);
+    // pin to the newest commit so a stale @main cache can never serve an old inbox
+    fetch('https://api.github.com/repos/histefancirkovic-coder/Directory/commits/main', { headers: { Accept: 'application/vnd.github.sha' }, cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw 0; return r.text(); })
+      .then(function (sha) { load('https://cdn.jsdelivr.net/gh/histefancirkovic-coder/Directory@' + sha.trim() + '/'); })
+      .catch(function () { load(CDN); });
   }
   maybeInbox();
   window.addEventListener('hashchange', maybeInbox);
