@@ -2018,8 +2018,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "nubank-como-acompanhar-e-pagar-as-parcelas-do-consignado-clt-ngcx",
