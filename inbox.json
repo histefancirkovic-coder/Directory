@@ -3261,8 +3261,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "netsuite-helio-health-saves-hours-with-netsuite-intelligent--ubpi",
