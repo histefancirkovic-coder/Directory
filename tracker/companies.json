@@ -1154,5 +1154,16 @@
     "youtube": [
       "UCdl-MjCX2RJCXDEWY5SEEdg"
     ]
+  },
+  {
+    "name": "Runway ML",
+    "segment": "AI video",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCUBqu_z5uP0AZhYtuyFZB3g"
+    ]
   }
 ]
