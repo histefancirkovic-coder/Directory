@@ -639,8 +639,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "google-keywords-studio-ai-boost-bites-build-a-due-diligence--ywbs",
