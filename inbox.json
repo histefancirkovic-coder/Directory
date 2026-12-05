@@ -2447,7 +2447,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Feature launch"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [
@@ -2455,8 +2455,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "nubank-como-usar-o-cupom-de-desconto-nubank-nas-lojas-o-boti-75nz",
