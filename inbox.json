@@ -18,8 +18,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "workday-workday-accenture-systems-of-record-to-systems-of-ac-a4g7",
