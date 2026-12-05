@@ -3376,8 +3376,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-how-to-turn-any-laptop-into-a-free-virtual-pos-vpos-fzht",
