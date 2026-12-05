@@ -102,7 +102,7 @@
     "duration": "1:00",
     "description": "",
     "type": [
-      "Customer story"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -110,8 +110,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "paypal-how-can-pay-later-increase-average-order-value-for-en-q6wl",
