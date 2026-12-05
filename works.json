@@ -3553,5 +3553,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "ramp-translating-customer-feedback-into-prototypes-with-glas-njab",
+    "title": "Translating customer feedback into prototypes with Glass",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=nJABIQCCBp8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "0:44",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
