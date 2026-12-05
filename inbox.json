@@ -477,8 +477,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "rillet-benchmarks-episode-1-with-bobby-tularam-cfo-at-disco-b7nh",
