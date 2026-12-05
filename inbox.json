@@ -2931,7 +2931,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -2939,8 +2939,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "kraken-reliefbounceexe-the-open-w-follis-live-on-kraken-pro-m5w0",
