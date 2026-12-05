@@ -3451,5 +3451,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-your-dot-in-chatgpt-will-psqf",
+    "title": "Meet your dot in ChatGPT | Will",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=psqFjxfPap0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:17",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
