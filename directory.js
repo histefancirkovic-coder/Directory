@@ -218,7 +218,7 @@
   function buildDropdowns() {
     var holder = $('.scd-dds'), html = '';
     GROUPS.forEach(function (g) {
-      if (!g.list.length || g.key === 'type') return; // type lives in the section tabs
+      if (!g.list.length) return;
       html += '<div class="scd-dd" data-key="' + g.key + '"><button class="scd-dd-btn" type="button" aria-haspopup="true">' + g.label + '<span class="scd-n"></span>' + ICON.chev + '</button><div class="scd-pop" role="menu"></div></div>';
     });
     holder.innerHTML = html;
@@ -281,7 +281,7 @@
     });
 
     var chips = '';
-    GROUPS.forEach(function (g) { if (g.key === 'type') return; Object.keys(state.sel[g.key]).forEach(function (v) {
+    GROUPS.forEach(function (g) { Object.keys(state.sel[g.key]).forEach(function (v) {
       chips += '<span class="scd-chip"><small>' + g.label + '</small>' + esc(v) + '<button type="button" data-k="' + g.key + '" data-v="' + esc(v) + '" aria-label="Remove ' + esc(v) + '">' + ICON.x + '</button></span>';
     }); });
     if (chips || state.q || Object.keys(state.sel.type).length) chips += '<button type="button" class="scd-clear">Clear all</button>';
