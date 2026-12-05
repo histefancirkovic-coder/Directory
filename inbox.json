@@ -4035,7 +4035,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Feature launch"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -4043,8 +4043,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "qonto-comment-creer-une-association-loi-1901-en-2026-tuto-co-pn_t",
