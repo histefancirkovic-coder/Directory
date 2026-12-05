@@ -16,8 +16,8 @@
     if (location.hash !== '#inbox') return;
     if (window.__scdInbox) { window.__scdInbox.open(); return; }
     var base = window.SCD_INBOX_BASE || CDN;
-    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'inbox.css'; document.head.appendChild(l);
-    var sc = document.createElement('script'); sc.src = base + 'inbox.js'; document.head.appendChild(sc);
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'inbox.css?v=' + Date.now(); document.head.appendChild(l);
+    var sc = document.createElement('script'); sc.src = base + 'inbox.js?v=' + Date.now(); document.head.appendChild(sc);
   }
   maybeInbox();
   window.addEventListener('hashchange', maybeInbox);
