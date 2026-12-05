@@ -745,7 +745,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Demo"
+      "Conference"
     ],
     "discipline": [],
     "industry": [
@@ -753,8 +753,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "robinhood-the-mental-game-of-trading-a-systematic-approach-t-xji1",
