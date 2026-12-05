@@ -789,5 +789,370 @@
     "youtube": [
       "UC7tOqqSbVzQ8Iyt2zIHNVJA"
     ]
+  },
+  {
+    "name": "OpenAI",
+    "segment": "AI lab",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCXZCJLdBC09xxGZ6gcdrc6A"
+    ]
+  },
+  {
+    "name": "Anthropic",
+    "segment": "AI lab",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCrDwWp7EBBv4NwvScIpBDOA",
+      "UCV03SRZXJEz-hchIAogeJOg"
+    ]
+  },
+  {
+    "name": "ElevenLabs",
+    "segment": "AI audio",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UC-ew9TfeD887qUSiWWAAj1w"
+    ]
+  },
+  {
+    "name": "Midjourney",
+    "segment": "AI image",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCldFPBqAVrok5DPUQeSMEqQ"
+    ]
+  },
+  {
+    "name": "Cursor (Grok Build)",
+    "segment": "AI coding",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UC6YYHJzM6PhZ2Yey9BQiUaw"
+    ]
+  },
+  {
+    "name": "Lovable",
+    "segment": "AI coding",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCds72zs2EzQRmhqbLLCmD4A"
+    ]
+  },
+  {
+    "name": "Replit",
+    "segment": "AI coding",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCgoJjdR6-7AMu9fDitb6nVw"
+    ]
+  },
+  {
+    "name": "Cognition",
+    "segment": "AI coding",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCk_Il3HoK3qTz1tvzyphozg"
+    ]
+  },
+  {
+    "name": "Vercel",
+    "segment": "Dev platform",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCLq8gNoee7oXM7MvTdjyQvA"
+    ]
+  },
+  {
+    "name": "Supabase",
+    "segment": "Dev platform",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCNTVzV1InxHV-YR0fSajqPQ"
+    ]
+  },
+  {
+    "name": "Retool",
+    "segment": "Dev platform",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UC4ylXhymUTdH6frTS0RE3TQ"
+    ]
+  },
+  {
+    "name": "Perplexity",
+    "segment": "AI search",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCYqxnCFtaC4-iC_bwt2bRLg"
+    ]
+  },
+  {
+    "name": "Mistral AI",
+    "segment": "AI lab",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UC5-pBdfdA3KUo-vq72l-umA"
+    ]
+  },
+  {
+    "name": "Pika",
+    "segment": "AI video",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UC0SclYU4iiQRihtmDnak-gQ"
+    ]
+  },
+  {
+    "name": "HeyGen",
+    "segment": "AI video",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCV0FmNF3iM-022BF1KbVtxA"
+    ]
+  },
+  {
+    "name": "Synthesia",
+    "segment": "AI video",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UC0Rqs6pyPoGaMT5HFMFdslg"
+    ]
+  },
+  {
+    "name": "Higgsfield",
+    "segment": "AI video",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCh13OyDSm-Kb8ij3yZArtFg"
+    ]
+  },
+  {
+    "name": "Suno",
+    "segment": "AI audio",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCB80OYIR33HGCc-_cT0AsUA"
+    ]
+  },
+  {
+    "name": "Krea",
+    "segment": "AI image",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UC7Vnwia5cnhlbaA5bmZW-lA"
+    ]
+  },
+  {
+    "name": "Ideogram",
+    "segment": "AI image",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCCzxB2tPKnO3eb6Nk4Wiy5w"
+    ]
+  },
+  {
+    "name": "Figma",
+    "segment": "Design tools",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCQsVmhSa4X-G3lHlUtejzLA"
+    ]
+  },
+  {
+    "name": "Framer",
+    "segment": "Design tools",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCW5gUZ7lKGrAbLOkHv2xfbw"
+    ]
+  },
+  {
+    "name": "Canva",
+    "segment": "Design tools",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCEDLeLo3HNQZiJOTR2svg2A"
+    ]
+  },
+  {
+    "name": "Gamma",
+    "segment": "Productivity",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UClkZM098Hy9QdN6tThcimfg"
+    ]
+  },
+  {
+    "name": "Raycast",
+    "segment": "Productivity",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCPvOHaaP9E6FqSqG1NMV_Hw"
+    ]
+  },
+  {
+    "name": "Granola",
+    "segment": "Productivity",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCXOsZ703abbay5t-wbLnZrA"
+    ]
+  },
+  {
+    "name": "Superhuman",
+    "segment": "Productivity",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCppxO1W72TS2SPCSYahtBgg"
+    ]
+  },
+  {
+    "name": "Miro",
+    "segment": "Productivity",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCfhGfgBKDcFI74bBJ9yjLDQ"
+    ]
+  },
+  {
+    "name": "Attio",
+    "segment": "CRM & GTM",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCmm608-FuzXG49WEnY7cZzQ"
+    ]
+  },
+  {
+    "name": "Clay",
+    "segment": "CRM & GTM",
+    "industry": [
+      "SaaS"
+    ],
+    "active": true,
+    "youtube": [
+      "UCHLTdPgm0KivyFFvKEWEQmQ"
+    ]
+  },
+  {
+    "name": "Intercom",
+    "segment": "AI agents",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCRaZEPXbODA8bZ0Xd-C2lFQ",
+      "UCJG0MvLP03kyzzAkD-w98aQ"
+    ]
+  },
+  {
+    "name": "Glean",
+    "segment": "AI agents",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCY0JDJWRBXrR0m1SqWPVB9A"
+    ]
+  },
+  {
+    "name": "Harvey",
+    "segment": "AI agents",
+    "industry": [
+      "AI"
+    ],
+    "active": true,
+    "youtube": [
+      "UCdl-MjCX2RJCXDEWY5SEEdg"
+    ]
   }
 ]

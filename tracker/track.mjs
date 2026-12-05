@@ -157,7 +157,7 @@ async function worker() {
       seen[v.id] = today;
       if (SKIP_SHORTS && v.href.includes('/shorts/')) continue;
       if (SKIP_RE.test(v.title)) continue;
-      candidates.push({ ...v, company: c.name, segment: c.segment, channel: ch });
+      candidates.push({ ...v, company: c.name, segment: c.segment, industry: c.industry, channel: ch });
     }
   }
 }
@@ -205,7 +205,7 @@ kept.forEach((v, i) => {
     description: '',
     type: [cat],
     discipline: [],
-    industry: [tech ? 'Tech' : 'Finance'],
+    industry: v.industry || [tech ? 'Tech' : 'Finance'],
     tool: [],
     segment: v.segment,
     status: 'pending',
