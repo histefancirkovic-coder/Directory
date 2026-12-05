@@ -2828,5 +2828,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "ramp-keep-spend-moving-with-the-ramp-mobile-app-3ciz",
+    "title": "Keep spend moving with the Ramp mobile app",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=3CIz7iebuC4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
