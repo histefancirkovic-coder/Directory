@@ -3215,8 +3215,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "qonto-accelerated-by-qonto-le-pop-up-de-nos-clients-entrepre-etco",
