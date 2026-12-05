@@ -3604,5 +3604,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "ramp-ai-spend-x-router-demo-2im_",
+    "title": "AI spend x Router demo",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=2im_9JlEirE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "2:25",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
