@@ -1811,8 +1811,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "netsuite-netsuite-data-intelligence-explains-falling-gross-m-nyj_",
@@ -1833,8 +1834,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "netsuite-ai-portlets-in-netsuite-next-create-dashboard-views-sxc7",
@@ -1855,8 +1857,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "netsuite-netsuite-next-ai-workspaces-for-inventory-managemen-awbb",
@@ -1877,8 +1880,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "netsuite-netsuite-en-accion-plesa-steel-manufactura-i5wu",
@@ -1899,8 +1903,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "sap-connecting-engineering-and-erp-with-sap-rk-rosekrieger-pqla",
