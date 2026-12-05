@@ -1987,7 +1987,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -1995,8 +1995,9 @@
     ],
     "tool": [],
     "segment": "AP / AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "airwallex-lioness-airwallex-customer-success-story-ljvp",
