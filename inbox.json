@@ -1236,8 +1236,9 @@
     ],
     "tool": [],
     "segment": "Billing & AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "adyen-preparing-for-peak-six-types-of-fraud-targeting-retail-c2qg",
