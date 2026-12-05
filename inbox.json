@@ -2869,8 +2869,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "apple-iphone-18-pro-max-new-pro-camera-and-the-longest-batte-44u6",
