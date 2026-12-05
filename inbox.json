@@ -1144,8 +1144,9 @@
     ],
     "tool": [],
     "segment": "Billing & AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "chargebee-get-paid-faster-ai-agent-for-accounts-receivable-a-tpeb",
