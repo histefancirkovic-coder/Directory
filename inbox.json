@@ -2386,8 +2386,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "wise-how-to-use-the-wise-app-like-a-pro-on-your-next-trip-ihs0",
