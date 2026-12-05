@@ -18,8 +18,9 @@
     ],
     "tool": [],
     "segment": "Crypto",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "kraken-quantum-fud-the-open-w-follis-live-on-kraken-pro-oseu",
