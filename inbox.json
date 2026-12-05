@@ -2746,7 +2746,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Conference"
     ],
     "discipline": [],
     "industry": [
@@ -2754,8 +2754,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "airwallex-airwallex-spend-creating-virtual-cards-with-spend--krh0",
