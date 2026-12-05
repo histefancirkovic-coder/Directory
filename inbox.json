@@ -699,7 +699,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [
@@ -707,8 +707,9 @@
     ],
     "tool": [],
     "segment": "AP / AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "stampli-reducing-invoice-to-payment-time-from-20-to-2-days-w-pbvp",
