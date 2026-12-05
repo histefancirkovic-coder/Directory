@@ -111,7 +111,20 @@
   GROUPS.forEach(function (g) { state.sel[g.key] = {}; });
   var visible = [], lbIndex = -1;
 
+  // Sections: quick tabs over the Type filter. `always` sections show even when empty.
+  var SECTIONS = [
+    { label: 'All' },
+    { label: 'Feature launches', type: 'Feature launch', always: true },
+    { label: 'Announcements', type: 'Announcement', always: true },
+    { label: 'Customer stories', type: 'Customer story', always: true },
+    { label: 'Promos', type: 'Promo' },
+    { label: 'Demos', type: 'Demo' },
+    { label: 'Explainers', type: 'Explainer' },
+    { label: 'Case studies', type: 'Case study' }
+  ];
+
   root.innerHTML =
+    '<div class="scd-sections" role="tablist"></div>' +
     '<div class="scd-toolbar"><div class="scd-row">' +
       '<label class="scd-search">' + ICON.search + '<input type="search" placeholder="Search title, client, tag…" autocomplete="off" aria-label="Search"><kbd>/</kbd></label>' +
       '<span class="scd-dds" style="display:contents"></span>' +
@@ -123,6 +136,12 @@
 
   var $ = function (s) { return root.querySelector(s); };
   var grid = $('.scd-grid'), input = $('.scd-search input'), toolbar = $('.scd-toolbar');
+  $('.scd-sections').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-sec]'); if (!b) return;
+    var sec = SECTIONS[+b.getAttribute('data-sec')];
+    state.sel.type = {}; if (sec.type) state.sel.type[sec.type] = 1;
+    render();
+  });
 
   fetch(dataUrl, { cache: 'no-cache' })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -186,7 +205,7 @@
   function buildDropdowns() {
     var holder = $('.scd-dds'), html = '';
     GROUPS.forEach(function (g) {
-      if (!g.list.length) return;
+      if (!g.list.length || g.key === 'type') return; // type lives in the section tabs
       html += '<div class="scd-dd" data-key="' + g.key + '"><button class="scd-dd-btn" type="button" aria-haspopup="true">' + g.label + '<span class="scd-n"></span>' + ICON.chev + '</button><div class="scd-pop" role="menu"></div></div>';
     });
     holder.innerHTML = html;
@@ -225,7 +244,18 @@
     }).join('') + (extra ? '<span class="scd-tag more">+' + extra + '</span>' : '');
   }
 
+  function renderSections() {
+    var sel = Object.keys(state.sel.type), base = DATA.filter(function (d) { return matches(d, 'type'); });
+    $('.scd-sections').innerHTML = SECTIONS.map(function (sec, i) {
+      var n = sec.type ? base.filter(function (d) { return d.type.indexOf(sec.type) > -1; }).length : base.length;
+      if (sec.type && !n && !sec.always) return '';
+      var on = sec.type ? (sel.length === 1 && sel[0] === sec.type) : !sel.length;
+      return '<button type="button" role="tab" aria-selected="' + on + '" class="scd-sec' + (on ? ' on' : '') + '" data-sec="' + i + '">' + esc(sec.label) + '<span>' + n + '</span></button>';
+    }).join('');
+  }
+
   function render() {
+    renderSections();
     root.querySelectorAll('.scd-dd').forEach(function (dd) {
       var key = dd.getAttribute('data-key'), g = GROUPS.filter(function (x) { return x.key === key; })[0], s = state.sel[key];
       var base = DATA.filter(function (d) { return matches(d, key); });
@@ -238,10 +268,10 @@
     });
 
     var chips = '';
-    GROUPS.forEach(function (g) { Object.keys(state.sel[g.key]).forEach(function (v) {
+    GROUPS.forEach(function (g) { if (g.key === 'type') return; Object.keys(state.sel[g.key]).forEach(function (v) {
       chips += '<span class="scd-chip"><small>' + g.label + '</small>' + esc(v) + '<button type="button" data-k="' + g.key + '" data-v="' + esc(v) + '" aria-label="Remove ' + esc(v) + '">' + ICON.x + '</button></span>';
     }); });
-    if (chips || state.q) chips += '<button type="button" class="scd-clear">Clear all</button>';
+    if (chips || state.q || Object.keys(state.sel.type).length) chips += '<button type="button" class="scd-clear">Clear all</button>';
     $('.scd-active').innerHTML = chips;
 
     visible = DATA.filter(function (d) { return matches(d); });
