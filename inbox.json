@@ -2401,7 +2401,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Customer story"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -2409,8 +2409,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "checkoutcom-how-we-raise-the-bar-smjo",
