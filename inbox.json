@@ -354,7 +354,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Interview"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -362,8 +362,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-the-build-season-3-ep-9-the-morning-after-opening-nig-cpo8",
