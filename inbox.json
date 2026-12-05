@@ -385,8 +385,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-old-school-roots-new-flavours-eating-through-carlton--8jwg",
@@ -407,8 +408,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-rooftops-to-dive-bars-a-night-in-melbournes-inner-sou-hrzu",
