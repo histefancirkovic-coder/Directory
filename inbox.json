@@ -1052,8 +1052,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pigment-nicole-difabio-servicenow-reengineering-finance-proc-zyek",
