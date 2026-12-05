@@ -1,5 +1,137 @@
 [
   {
+    "id": "runway-ml-how-to-make-a-movie-title-sequence-with-ai-10-step-kmoy",
+    "title": "How to Make a Movie Title Sequence with AI (10-Step Process)",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=kMOYLR8EPyc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "runway-ml-how-to-make-realistic-ai-videos-seedance-25-bok4",
+    "title": "How to Make Realistic AI Videos (Seedance 2.5)",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=BOk4ltxJGHc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "runway-ml-world-models-are-coming-for-the-physical-world-b6up",
+    "title": "World Models Are Coming for the Physical World",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=B6upO4MNl1c",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "runway-ml-make-an-ai-short-film-in-claude-runway-mcp-v7ya",
+    "title": "Make an AI Short Film in Claude | Runway MCP",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=V7YAhthJCh0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-16",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "runway-ml-when-video-becomes-an-interface-inside-view-1xv_",
+    "title": "When Video Becomes an Interface | inside view",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=1XV_2WrnZH0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-10",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "runway-ml-custom-tools-the-future-of-brand-identity-design-tzwz",
+    "title": "Custom Tools: The Future of Brand Identity Design",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=tZWZHePbd8g",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-09",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "replit-the-fence-guy-who-built-a-350kyear-software-business--r2vd",
     "title": "The Fence Guy Who Built a $350K/Year Software Business (Showcase)",
     "client": "Replit",
