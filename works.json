@@ -2796,5 +2796,21 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "notion-how-brainlabs-turns-client-meetings-into-action-jamj",
+    "title": "How Brainlabs turns client meetings into action",
+    "client": "Notion",
+    "url": "https://www.youtube.com/watch?v=JaMjqqV6KQs",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
