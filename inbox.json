@@ -3506,7 +3506,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -3514,8 +3514,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "kraken-jensen-is-back-the-open-w-follis-live-on-kraken-pro-rzbi",
