@@ -2125,7 +2125,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -2133,8 +2133,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "notion-a-day-in-the-life-with-notion-notetaker-co-founder-ak-wae4",
