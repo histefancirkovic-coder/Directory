@@ -179,8 +179,9 @@
     ],
     "tool": [],
     "segment": "Billing & AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "robinhood-strategy-session-with-steph-guild-inside-robinhood-myo7",
