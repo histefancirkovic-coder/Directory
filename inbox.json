@@ -837,7 +837,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Feature launch"
+      "Interview"
     ],
     "discipline": [],
     "industry": [
@@ -845,8 +845,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "rho-rho-vs-relay-which-is-better-for-startups-in-2026-1ofd",
