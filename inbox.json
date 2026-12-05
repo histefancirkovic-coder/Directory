@@ -3583,8 +3583,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "brex-best-high-limit-business-card-in-2026-de6p",
