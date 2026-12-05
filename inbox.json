@@ -1734,7 +1734,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [
@@ -1742,8 +1742,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "basis-framacos-daniel-moore-12-days-of-work-now-done-in-one-pftv",
