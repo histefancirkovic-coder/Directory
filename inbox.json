@@ -700,7 +700,7 @@
     "duration": "1:47",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -708,8 +708,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-school-day-make-a-day-do-anything-with-chatgpt-offici-kfgy",
