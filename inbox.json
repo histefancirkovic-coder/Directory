@@ -1397,8 +1397,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "google-build-a-custom-ai-agent-in-gemini-customer-service-es-fwpr",
