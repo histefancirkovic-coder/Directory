@@ -3974,8 +3974,9 @@
     ],
     "tool": [],
     "segment": "Procurement",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "airwallex-san-francisco-giants-airwallex-customer-success-st-iyj_",
