@@ -3537,8 +3537,9 @@
     ],
     "tool": [],
     "segment": "Crypto",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "bluevine-how-to-use-bluevine-accounting-powered-by-xero-full-6rvm",
