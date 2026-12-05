@@ -1,5 +1,533 @@
 [
   {
+    "id": "odoo-webinaire-boostez-votre-site-web-grace-a-lautomatisatio--kaz",
+    "title": "Webinaire - Boostez votre site web grâce à l’automatisation marketing : e-mails et promotions",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=-Kaz5Ua9lB4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-accenture-systems-of-record-to-systems-of-ac-a4g7",
+    "title": "Workday + Accenture: Systems of Record to Systems of Action - The Innovation Exchange Podcast",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=A4G7b225B3c",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-stress-free-month-end-reconciliation-in-odoo-mprw",
+    "title": "Stress-Free Month-End Reconciliation in Odoo",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=mprwHm6jSKk",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-market-analysis-for-florida-596o",
+    "title": "Odoo Market Analysis for Florida",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=596Osk4T0jA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-market-analysis-for-the-southwest-elu6",
+    "title": "Odoo Market Analysis for the Southwest",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=ELu6VWfDcso",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-market-analysis-for-ontario-yp2s",
+    "title": "Odoo Market Analysis for Ontario",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=YP2SQmakxXQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-market-analysis-for-the-mid-south-huir",
+    "title": "Odoo Market Analysis for the Mid-South",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=hUIRa5EYmno",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "chargebee-ai-agents-for-finance-the-arc-launch-keynote-charg-tfqz",
+    "title": "AI Agents for Finance: The arc Launch Keynote | Chargebee",
+    "client": "Chargebee",
+    "url": "https://www.youtube.com/watch?v=tfQzFOk-8SA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Billing & AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "robinhood-strategy-session-with-steph-guild-inside-robinhood-myo7",
+    "title": "Strategy Session with Steph Guild | Inside Robinhood Strategies: How Portfolios Are Built & Managed",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=MYo7i3KbZ5o",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-das-ende-der-insellosungen-ep8-9ggw",
+    "title": "Das Ende der Insellösungen, Ep.8",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=9GGW-FX8Ymg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "netsuite-suiteworld-2026-opening-keynote-ready-for-next-with-pvh1",
+    "title": "SuiteWorld 2026 Opening Keynote: Ready for Next with NetSuite",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=pvh13wLSKYw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "netsuite-suiteworld-2026-product-keynote-ready-for-now-with--dqcu",
+    "title": "SuiteWorld 2026 Product Keynote: Ready for Now with NetSuite",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=DqCuh0h7CE0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "netsuite-suiteworld-2026-opening-keynote-ready-for-next-with-_vs9",
+    "title": "SuiteWorld 2026 Opening Keynote: Ready for Next with NetSuite",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=_vS9g6rEfus",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-the-build-season-3-episode-10-bigger-without-losing-t-_iwr",
+    "title": "The Build: Season 3 Episode 10 | Bigger Without Losing the Magic",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=_iwrwHtms10",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pleo-clarity-in-chaos-artist-interview-pref-x-pleo-ode-to-fi-9jco",
+    "title": "Clarity in chaos: Artist interview | Pref x Pleo | Ode to finance",
+    "client": "Pleo",
+    "url": "https://www.youtube.com/watch?v=9jco0qNZ_s0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-back-of-the-napkin-season-1-episode-2-calabash-v_dy",
+    "title": "Back of The Napkin: Season 1 Episode 2 | Calabash",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=V_dyLZBLX9k",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-the-build-season-3-ep-9-the-morning-after-opening-nig-cpo8",
+    "title": "The Build Season 3, Ep. 9 | The Morning After Opening Night",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=cpO8pYnzS74",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-old-school-roots-new-flavours-eating-through-carlton--8jwg",
+    "title": "Old-School Roots, New Flavours: Eating Through Carlton | Good Neighbours s2 ep3",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=8jWGac4PnL8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-rooftops-to-dive-bars-a-night-in-melbournes-inner-sou-hrzu",
+    "title": "Rooftops to Dive Bars: A Night in Melbourne’s Inner South | Good Neighbours s2 ep2",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=HRzutTTqQiM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "avalara-qa-with-customer-sean-bailey-jkxo",
+    "title": "Q&A with Customer Sean Bailey",
+    "client": "Avalara",
+    "url": "https://www.youtube.com/watch?v=jkxoiS2CT9g",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Tax",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-why-melbournes-inner-north-eats-differently-good-neig-wvae",
+    "title": "Why Melbourne’s Inner North Eats Differently | Good Neighbours s2 ep1: Fitzroy & Collingwood",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=WVAeEN1_tCc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "rillet-benchmarks-episode-1-with-bobby-tularam-cfo-at-disco-b7nh",
+    "title": "Benchmarks Episode 1 with Bobby Tularam, CFO at DISCO",
+    "client": "Rillet",
+    "url": "https://www.youtube.com/watch?v=b7nhfxWYpRg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-11",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting & ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "stripe-product-keynote-how-ai-is-changing-saas-products-pric-rlwt",
+    "title": "Product keynote | How AI is changing SaaS products, pricing, and growth",
+    "client": "Stripe",
+    "url": "https://www.youtube.com/watch?v=RLwtsHktVo8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-10",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "stripe-fireside-john-collison-and-sam-gerstenzang-on-buildin-s1sq",
+    "title": "Fireside | John Collison and Sam Gerstenzang on building companies with AI",
+    "client": "Stripe",
+    "url": "https://www.youtube.com/watch?v=S1sQdg5_sbw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-10",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "kraken-bitcoins-quantum-dump-wheres-the-bottom-sjaa",
     "title": "Bitcoin’s Quantum Dump: Where’s the Bottom?",
     "client": "Kraken",
