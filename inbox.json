@@ -523,8 +523,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "stripe-fireside-john-collison-and-sam-gerstenzang-on-buildin-s1sq",
