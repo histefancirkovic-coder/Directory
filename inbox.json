@@ -3054,8 +3054,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "sap-from-tokenmaxxing-to-tokenomics-why-business-context-is--apsx",
