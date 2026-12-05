@@ -7,9 +7,12 @@
 <body>
   <header>
     <div class="brand"><span class="mark"></span>Add to Directory</div>
+    <div class="hdr-actions">
+    <button id="inboxBtn" class="inbox-btn" hidden>Inbox <span id="inboxCount" class="count">0</span></button>
     <button id="gear" class="icon-btn" title="Settings" aria-label="Settings">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></svg>
     </button>
+    </div>
   </header>
 
   <!-- settings -->
@@ -68,6 +71,21 @@
     <div class="row sticky">
       <button id="save" class="btn dark">Add to Directory</button>
       <span id="msg" class="msg"></span>
+    </div>
+  </section>
+
+  <!-- inbox: videos found by the daily tracker -->
+  <section id="inbox" hidden>
+    <div class="pl-head">
+      <div class="pl-title">Inbox</div>
+      <div class="hint" id="inboxInfo"></div>
+    </div>
+    <div class="ib-filters" id="ibFilters"></div>
+    <div id="inboxList"></div>
+    <div class="row sticky">
+      <button id="inboxSave" class="btn dark" disabled>Save</button>
+      <button id="inboxAll" class="chip-btn">Skip the rest</button>
+      <span id="inboxMsg" class="msg"></span>
     </div>
   </section>
 

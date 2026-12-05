@@ -1,0 +1,37 @@
+name: Tracker
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # every day ~06:17 Belgrade (winter time)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check channels
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node tracker/track.mjs
+      - name: Commit
+        run: |
+          git config user.name "directory-tracker"
+          git config user.email "actions@users.noreply.github.com"
+          git add inbox.json tracker/seen.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          n=$(node -e "console.log(require('./inbox.json').filter(x=>x.status==='pending').length)")
+          git commit -m "Tracker: inbox now has $n pending"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1

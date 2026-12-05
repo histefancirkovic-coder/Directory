@@ -1,0 +1,793 @@
+[
+  {
+    "name": "Apple",
+    "segment": "Big tech",
+    "active": true,
+    "youtube": [
+      "UCE_M8A5yxnLfW0KghEeajjw"
+    ]
+  },
+  {
+    "name": "Google",
+    "segment": "Big tech",
+    "active": true,
+    "youtube": [
+      "UCK8sQmJBp8GCxrOtXWBpyEA",
+      "UCBmwzQnSoj9b6HzNmFrg_yw"
+    ]
+  },
+  {
+    "name": "Linear",
+    "segment": "Productivity",
+    "active": true,
+    "youtube": [
+      "UCWivgq8xSp7QcXVyPHml-Aw"
+    ]
+  },
+  {
+    "name": "Notion",
+    "segment": "Productivity",
+    "active": true,
+    "youtube": [
+      "UCoSvlWS5XcwaSzIcbuJ-Ysg"
+    ]
+  },
+  {
+    "name": "Mercury",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCfA4bs_jMauS4A2zVNFxDng"
+    ]
+  },
+  {
+    "name": "Ramp",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCleZXW_wmcnW9OwgOUEOfDQ"
+    ]
+  },
+  {
+    "name": "Campfire",
+    "segment": "Accounting & ERP",
+    "active": true,
+    "youtube": [
+      "UCXecntdX-M4c6dXyLgRRVgQ"
+    ]
+  },
+  {
+    "name": "Rho",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCEb1smsdHx7hnlsTTP8jrcw"
+    ]
+  },
+  {
+    "name": "Brex",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCQQB8ThG8aBLvp50R0OcscA"
+    ]
+  },
+  {
+    "name": "Relay",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCTmli04_PnCdhnbRvsRRMhg"
+    ]
+  },
+  {
+    "name": "Novo",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCpL8lmHge03cI3_DCKo7Jvw"
+    ]
+  },
+  {
+    "name": "Bluevine",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCVqRJH7E58ylaVBW1M3cefA"
+    ]
+  },
+  {
+    "name": "Arc",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCKUXFWm9HUCqlgLkLPjnLvg"
+    ]
+  },
+  {
+    "name": "Meow",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UC1HNu5Z6iF3fezBMWXNpIBw"
+    ]
+  },
+  {
+    "name": "Found",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCx0565n5GU4ab1j44Emn04Q"
+    ]
+  },
+  {
+    "name": "Qonto",
+    "segment": "Business banking",
+    "active": true,
+    "youtube": [
+      "UCW4la34_QYt52-5IvSK2qzg"
+    ]
+  },
+  {
+    "name": "Navan",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCUhllKawCLwNZm7Tc6Z6PyQ"
+    ]
+  },
+  {
+    "name": "Spendesk",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UC6dHrgPa2rehquZy5BEgN5Q"
+    ]
+  },
+  {
+    "name": "Pleo",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCQQitvQIlEgIxNyLlOgilXQ"
+    ]
+  },
+  {
+    "name": "Payhawk",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCfZAjQ1gsTDqGLfqmjPYuOw"
+    ]
+  },
+  {
+    "name": "Moss",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCEkr_EM061loTtptJM791Nw"
+    ]
+  },
+  {
+    "name": "Mesh Payments",
+    "segment": "Spend management",
+    "active": true,
+    "youtube": [
+      "UCQj0jJmsDuagKYyf1xAdzGQ"
+    ]
+  },
+  {
+    "name": "Rillet",
+    "segment": "Accounting & ERP",
+    "active": true,
+    "youtube": [
+      "UC9imPf53Bu0TwPI5iWNTGsA"
+    ]
+  },
+  {
+    "name": "Digits",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UClcPbfOof-fDWv1cSKzJZGg"
+    ]
+  },
+  {
+    "name": "Puzzle",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UCESBIyvKlpuLfJO-0V7F7GQ"
+    ]
+  },
+  {
+    "name": "Pilot",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UC0GKIOVnLr4ewrVHnpysUNQ"
+    ]
+  },
+  {
+    "name": "Numeric",
+    "segment": "Accounting & close",
+    "active": true,
+    "youtube": [
+      "UCpyRAp8Z7G8B0JdBy9GJyNQ"
+    ]
+  },
+  {
+    "name": "FloQast",
+    "segment": "Accounting & close",
+    "active": true,
+    "youtube": [
+      "UCjgrhfNyjxtMOocyEWIhyFg"
+    ]
+  },
+  {
+    "name": "BlackLine",
+    "segment": "Accounting & close",
+    "active": true,
+    "youtube": [
+      "UCZ_JmAcNaCl57KX90KcbVgA"
+    ]
+  },
+  {
+    "name": "Xero",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UCIDB-mYEzMjGRhpHF6VvzLQ"
+    ]
+  },
+  {
+    "name": "QuickBooks",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UCNCK4UGSnceO052t8S1kMxw"
+    ]
+  },
+  {
+    "name": "Sage",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UCb4smNQEcISBd7xI7bFXtxw"
+    ]
+  },
+  {
+    "name": "Basis",
+    "segment": "Accounting (AI)",
+    "active": true,
+    "youtube": [
+      "UCJcRDvlXBRFquYPrZW5ipsg"
+    ]
+  },
+  {
+    "name": "Zeni",
+    "segment": "Accounting",
+    "active": true,
+    "youtube": [
+      "UC29OfyguJrReukn8OrxJ0Hw"
+    ]
+  },
+  {
+    "name": "Light",
+    "segment": "Accounting & ERP",
+    "active": true,
+    "youtube": [
+      "UCIGkzUYEwVVbm7W_6bSOjJg"
+    ]
+  },
+  {
+    "name": "Fieldguide",
+    "segment": "Audit",
+    "active": true,
+    "youtube": [
+      "UCRaiK5uuVX8x4DZBVkbAKmw"
+    ]
+  },
+  {
+    "name": "NetSuite",
+    "segment": "ERP",
+    "active": true,
+    "youtube": [
+      "UCHOG3jDe_EGwC-Gc_6YXwOA"
+    ]
+  },
+  {
+    "name": "Workday",
+    "segment": "ERP",
+    "active": true,
+    "youtube": [
+      "UCuXDjlKjGUDdtcqbt97gUqQ"
+    ]
+  },
+  {
+    "name": "SAP",
+    "segment": "ERP",
+    "active": true,
+    "youtube": [
+      "UCVnIv2xF2wyMMCSKv1qF3pA"
+    ]
+  },
+  {
+    "name": "Microsoft Dynamics 365",
+    "segment": "ERP",
+    "active": true,
+    "youtube": [
+      "UCJGCg4rB3QSs8y_1FquelBQ"
+    ]
+  },
+  {
+    "name": "Odoo",
+    "segment": "ERP",
+    "active": true,
+    "youtube": [
+      "UCkQPikELWZFLgQNHd73jkdg"
+    ]
+  },
+  {
+    "name": "Doss",
+    "segment": "ERP",
+    "active": true,
+    "youtube": [
+      "UCqNloAuGyZMeYAKvgrglckQ"
+    ]
+  },
+  {
+    "name": "Pigment",
+    "segment": "FP&A",
+    "active": true,
+    "youtube": [
+      "UC1ATkyiQ2GiaqyPxMf3bphQ"
+    ]
+  },
+  {
+    "name": "Mosaic",
+    "segment": "FP&A",
+    "active": true,
+    "youtube": [
+      "UC2hrsENUX2tLmCvhjM-OrJg"
+    ]
+  },
+  {
+    "name": "Runway",
+    "segment": "FP&A",
+    "active": true,
+    "youtube": [
+      "UCjvSqTLxajBA-YoY8vvfG1Q"
+    ]
+  },
+  {
+    "name": "Abacum",
+    "segment": "FP&A",
+    "active": true,
+    "youtube": []
+  },
+  {
+    "name": "Cube",
+    "segment": "FP&A",
+    "active": true,
+    "youtube": [
+      "UCWO0NX3fwqumblVsjw54rhA"
+    ]
+  },
+  {
+    "name": "Anaplan",
+    "segment": "FP&A",
+    "active": true,
+    "youtube": [
+      "UCGyXlJXS6nEb21Om_17f4pg"
+    ]
+  },
+  {
+    "name": "BILL",
+    "segment": "AP / AR",
+    "active": true,
+    "youtube": [
+      "UCJ7uTRFRDKfx6AZQY8R0ghg"
+    ]
+  },
+  {
+    "name": "Melio",
+    "segment": "AP / AR",
+    "active": true,
+    "youtube": [
+      "UCOHqDOu9oP8NsEiKz3vpczw"
+    ]
+  },
+  {
+    "name": "Tipalti",
+    "segment": "AP / AR",
+    "active": true,
+    "youtube": [
+      "UCiSKNzQwEgtI42TB7e7Fj1w"
+    ]
+  },
+  {
+    "name": "Stampli",
+    "segment": "AP / AR",
+    "active": true,
+    "youtube": [
+      "UC9Rj4K2MKZ9d48Q7d3JmxnQ"
+    ]
+  },
+  {
+    "name": "Vic.ai",
+    "segment": "AP / AR",
+    "active": true,
+    "youtube": [
+      "UCGehW1Wx0nBt2VEm2W1H4qA"
+    ]
+  },
+  {
+    "name": "Tabs",
+    "segment": "Billing & AR",
+    "active": true,
+    "youtube": [
+      "UC3rUcf7adMS5GoQ54f1Wbjg"
+    ]
+  },
+  {
+    "name": "Upflow",
+    "segment": "Billing & AR",
+    "active": true,
+    "youtube": [
+      "UCvXOLPC9Cis4aq5I1ZPA8gQ"
+    ]
+  },
+  {
+    "name": "Chargebee",
+    "segment": "Billing & AR",
+    "active": true,
+    "youtube": [
+      "UCZcvXvgyGbP46U0TLcI4f2A"
+    ]
+  },
+  {
+    "name": "Orb",
+    "segment": "Billing & AR",
+    "active": true,
+    "youtube": [
+      "UCuKymyFL3HwsKjvPKGIwmlA"
+    ]
+  },
+  {
+    "name": "Metronome",
+    "segment": "Billing & AR",
+    "active": true,
+    "youtube": [
+      "UCAlpykE5FWArOuDTYwsWRCw"
+    ]
+  },
+  {
+    "name": "Paddle",
+    "segment": "Billing & AR",
+    "active": true,
+    "youtube": [
+      "UCK1qyXbgE-kcGA4LMGdL7PA"
+    ]
+  },
+  {
+    "name": "Coupa",
+    "segment": "Procurement",
+    "active": true,
+    "youtube": [
+      "UCIZxNTSjR1-KFaNqdkIIzWA"
+    ]
+  },
+  {
+    "name": "Stripe",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCM1guA1E-RHLO2OyfQPOkEQ"
+    ]
+  },
+  {
+    "name": "Adyen",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCFKNZ5xIwVWzT1obipkT9LQ"
+    ]
+  },
+  {
+    "name": "Checkout.com",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCC-VFhOEXmyaOekIOwZvxhg"
+    ]
+  },
+  {
+    "name": "Airwallex",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCAHrD1DAdLu9ugJDdw_3xWQ"
+    ]
+  },
+  {
+    "name": "Wise",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCm4E1b5TjstT8UUIk7mb-MA"
+    ]
+  },
+  {
+    "name": "Square",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UC8XWdXApGfNHTHSm1P9hLEQ"
+    ]
+  },
+  {
+    "name": "Finix",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCOECGCbybHGQzorA9DU3Qyg"
+    ]
+  },
+  {
+    "name": "Moov",
+    "segment": "Payments",
+    "active": true,
+    "youtube": [
+      "UCQMafBAWfQsz9-tIvKUh9VQ"
+    ]
+  },
+  {
+    "name": "Plaid",
+    "segment": "Infra",
+    "active": true,
+    "youtube": [
+      "UCIbPMdjAIf23nH5nBEd95nw"
+    ]
+  },
+  {
+    "name": "Modern Treasury",
+    "segment": "Infra",
+    "active": true,
+    "youtube": [
+      "UCe2R87nZXIhTY8ymCcKlnfQ"
+    ]
+  },
+  {
+    "name": "Increase",
+    "segment": "Infra",
+    "active": true,
+    "youtube": []
+  },
+  {
+    "name": "Unit",
+    "segment": "Infra",
+    "active": true,
+    "youtube": [
+      "UCOzEQ8ghM8u7RbB3BOrglqA"
+    ]
+  },
+  {
+    "name": "Column",
+    "segment": "Infra",
+    "active": true,
+    "youtube": []
+  },
+  {
+    "name": "Lithic",
+    "segment": "Infra",
+    "active": true,
+    "youtube": []
+  },
+  {
+    "name": "Marqeta",
+    "segment": "Infra",
+    "active": true,
+    "youtube": [
+      "UCrYrFc5M0z_h-BHvr80CBBQ"
+    ]
+  },
+  {
+    "name": "Revolut",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UC_sHnpELbPQfhwG4_TyXBNQ"
+    ]
+  },
+  {
+    "name": "Monzo",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UCNDTPIw62jC_qxtgje-b28g"
+    ]
+  },
+  {
+    "name": "Starling",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UC0V-RSnf2-26Upb77A4M5-A"
+    ]
+  },
+  {
+    "name": "N26",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UCgSz2ISD8pguq5MXqU7h-XQ"
+    ]
+  },
+  {
+    "name": "bunq",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UCNZo2GsB_ToorMDDSHoo70g"
+    ]
+  },
+  {
+    "name": "Chime",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UCJKHRNXwJsaNIqnMTENngUQ"
+    ]
+  },
+  {
+    "name": "SoFi",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": []
+  },
+  {
+    "name": "Nubank",
+    "segment": "Neobank",
+    "active": true,
+    "youtube": [
+      "UCgsDX3hTwiPdtGHJjMFfDxg"
+    ]
+  },
+  {
+    "name": "Cash App",
+    "segment": "Consumer finance",
+    "active": true,
+    "youtube": [
+      "UCms2TAD3GPULOX-i8RKMDJA"
+    ]
+  },
+  {
+    "name": "Klarna",
+    "segment": "Consumer finance",
+    "active": true,
+    "youtube": [
+      "UCucezrhmHSb6c9Qce_feYIQ"
+    ]
+  },
+  {
+    "name": "Affirm",
+    "segment": "Consumer finance",
+    "active": true,
+    "youtube": [
+      "UCGb_mwBwe0K46XQ5WTmfqdA"
+    ]
+  },
+  {
+    "name": "Robinhood",
+    "segment": "Investing",
+    "active": true,
+    "youtube": [
+      "UCY55VHsy1umgvR35gl5bmUw"
+    ]
+  },
+  {
+    "name": "Wealthfront",
+    "segment": "Investing",
+    "active": true,
+    "youtube": [
+      "UCFfn9lYtV-pKT5OZmcpXhXg"
+    ]
+  },
+  {
+    "name": "Public",
+    "segment": "Investing",
+    "active": true,
+    "youtube": [
+      "UC5EgUJPv3afAibSzvNceCHw"
+    ]
+  },
+  {
+    "name": "Betterment",
+    "segment": "Investing",
+    "active": true,
+    "youtube": [
+      "UCHqj0TDllwmQkA9lWq_QZLA"
+    ]
+  },
+  {
+    "name": "Trading 212",
+    "segment": "Investing",
+    "active": true,
+    "youtube": [
+      "UCfWQuGYMfhZk9qq5x00sb9w"
+    ]
+  },
+  {
+    "name": "Coinbase",
+    "segment": "Crypto",
+    "active": true,
+    "youtube": [
+      "UCofTOFX4QuhT8OY-3-fFRFw"
+    ]
+  },
+  {
+    "name": "Circle",
+    "segment": "Crypto",
+    "active": true,
+    "youtube": [
+      "UCzQMzwoT-Mj_TXggCLUT7Lw"
+    ]
+  },
+  {
+    "name": "Phantom",
+    "segment": "Crypto",
+    "active": true,
+    "youtube": [
+      "UCaMHtmdpnxdeJbomFj2_7sg"
+    ]
+  },
+  {
+    "name": "Kraken",
+    "segment": "Crypto",
+    "active": true,
+    "youtube": [
+      "UChYclcUdjcVAoHkA689PswQ"
+    ]
+  },
+  {
+    "name": "Gusto",
+    "segment": "Payroll & HR",
+    "active": true,
+    "youtube": [
+      "UCJK8DG-ZgJrOzra7WsWBHNQ"
+    ]
+  },
+  {
+    "name": "Rippling",
+    "segment": "Payroll & HR",
+    "active": true,
+    "youtube": [
+      "UCuv5hPuMNi9wZfRRtsVC8gQ"
+    ]
+  },
+  {
+    "name": "Deel",
+    "segment": "Payroll & HR",
+    "active": true,
+    "youtube": [
+      "UC-jjSXIt8b_nkBBf60B-xCg"
+    ]
+  },
+  {
+    "name": "Anrok",
+    "segment": "Tax",
+    "active": true,
+    "youtube": [
+      "UCirYPIyDroNW_5GF75H83jg"
+    ]
+  },
+  {
+    "name": "Avalara",
+    "segment": "Tax",
+    "active": true,
+    "youtube": [
+      "UC7tOqqSbVzQ8Iyt2zIHNVJA"
+    ]
+  }
+]

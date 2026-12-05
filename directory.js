@@ -12,10 +12,11 @@
 
   // Filter groups. `opts` sets the preferred order; any extra values found in the data are appended automatically.
   var GROUPS = [
-    { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
+    { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Announcement', 'Customer story', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
     { key: 'discipline', label: 'Discipline', opts: ['Logo animation', 'Web motion', '3D', '2D', 'Editing', 'Storytelling'] },
     { key: 'industry',   label: 'Industry',   opts: ['Finance', 'Tech', 'AI', 'SaaS'] },
     { key: 'tool',       label: 'Tool',       opts: ['After Effects', 'Lottie', 'Cavalry', 'Spline', 'Cinema 4D'] },
+    { key: 'client',     label: 'Company',    opts: [] },
     { key: 'source',     label: 'Source',     opts: ['YouTube', 'Vimeo', 'X', 'Pinterest', 'Instagram', 'LinkedIn', 'Framerate', 'Website'] },
     { key: 'year',       label: 'Year',       opts: [] }
   ];
@@ -127,7 +128,7 @@
       };
       o.source = d.source || detectSource(d.url);
       TAG_KEYS.forEach(function (k) { o[k] = arr(d[k]); });
-      o.sourceArr = [o.source]; o.yearArr = o.year ? [o.year] : [];
+      o.sourceArr = [o.source]; o.clientArr = o.client ? [o.client] : []; o.yearArr = o.year ? [o.year] : [];
       if (!o.thumbnail && o.source === 'YouTube' && youtubeId(o.url)) o.thumbnail = 'https://i.ytimg.com/vi/' + youtubeId(o.url) + '/maxresdefault.jpg';
       return o;
     });
@@ -137,6 +138,7 @@
       var opts = g.opts.filter(function (v) { return seen[v]; });
       Object.keys(seen).forEach(function (v) { if (opts.indexOf(v) < 0) opts.push(v); });
       if (g.key === 'year') opts.sort(function (a, b) { return b - a; });
+      if (g.key === 'client') opts.sort(function (a, b) { return a.localeCompare(b); });
       g.list = opts;
     });
     buildDropdowns();
@@ -152,7 +154,7 @@
     });
   }
 
-  function vals(d, key) { return key === 'source' ? d.sourceArr : key === 'year' ? d.yearArr : d[key]; }
+  function vals(d, key) { return key === 'source' ? d.sourceArr : key === 'year' ? d.yearArr : key === 'client' ? d.clientArr : d[key]; }
 
   function matches(d, skip) {
     var q = state.q.trim().toLowerCase();

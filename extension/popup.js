@@ -2,7 +2,7 @@
 'use strict';
 
 const GROUPS = [
-  { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
+  { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Announcement', 'Customer story', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
   { key: 'discipline', label: 'Discipline', opts: ['Logo animation', 'Web motion', '3D', '2D', 'Editing', 'Storytelling'] },
   { key: 'industry',   label: 'Industry',   opts: ['Finance', 'Tech', 'AI', 'SaaS'] },
   { key: 'tool',       label: 'Tool',       opts: ['After Effects', 'Lottie', 'Cavalry', 'Spline', 'Cinema 4D'] }
@@ -191,6 +191,7 @@ async function init() {
 
   try { await loadWorks(); }
   catch (e) { $('loading').innerHTML = '<p class="hint">Couldn’t reach GitHub: ' + e.message + '. Check the token in settings.</p>'; $('settings').hidden = false; return; }
+  loadInbox().then(updateInboxBadge).catch(() => {});
 
   // playlist?
   let listId = null, onPlaylistPage = false;
@@ -388,6 +389,124 @@ $('save').onclick = async () => {
     }
     setMsg(msg, prev ? 'Updated ✓ Live in ~5 min.' : 'Added ✓ Live in ~5 min.', 'ok');
     btn.textContent = 'Saved';
+  } catch (e) {
+    setMsg(msg, 'Failed: ' + e.message, 'err'); btn.disabled = false;
+  }
+};
+
+/* ---------------- inbox (videos found by the daily tracker) ---------------- */
+const IB_TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Promo', 'Demo', 'Explainer', 'Other'];
+const ib = { items: [], sha: null, decision: {}, cat: {}, filter: 'All' };
+
+async function loadInbox() {
+  const f = await gh('contents/inbox.json?ref=main', { allow404: true });
+  ib.items = f ? JSON.parse(b64decodeUtf8(f.content)) : [];
+  ib.sha = f ? f.sha : null;
+}
+const pending = () => ib.items.filter(x => x.status === 'pending');
+function updateInboxBadge() {
+  const n = pending().length;
+  $('inboxBtn').hidden = false;
+  $('inboxCount').textContent = n;
+  $('inboxCount').classList.toggle('zero', !n);
+}
+
+function openInbox() {
+  ['form', 'playlist', 'loading', 'settings'].forEach(id => { $(id).hidden = true; });
+  $('inbox').hidden = false; $('inboxBtn').classList.add('on');
+  renderInbox();
+}
+$('inboxBtn').onclick = () => {
+  if (!$('inbox').hidden) { window.close(); return; }
+  openInbox();
+};
+
+function renderInbox() {
+  const list = pending();
+  const cats = ['All', ...IB_TYPES.filter(t => list.some(x => (ib.cat[x.id] || x.type[0]) === t))];
+  if (cats.indexOf(ib.filter) < 0) ib.filter = 'All';
+  $('ibFilters').innerHTML = cats.map(c => {
+    const n = c === 'All' ? list.length : list.filter(x => (ib.cat[x.id] || x.type[0]) === c).length;
+    return '<button class="tag' + (c === ib.filter ? ' on' : '') + '" data-f="' + c + '">' + c + ' ' + n + '</button>';
+  }).join('');
+  const shown = list.filter(x => ib.filter === 'All' || (ib.cat[x.id] || x.type[0]) === ib.filter);
+  const decided = Object.values(ib.decision);
+  $('inboxInfo').textContent = list.length
+    ? list.length + ' new videos from the companies you follow. ✓ adds to the directory, ✕ skips.'
+    : '';
+  $('inboxList').innerHTML = shown.length ? shown.map(x => {
+    const y = ytId(x.url), d = ib.decision[x.id] || '', cat = ib.cat[x.id] || x.type[0];
+    return '<div class="ib-item ' + d + '" data-id="' + x.id + '">' +
+      '<a class="ib-thumb" href="' + x.url + '" target="_blank">' + (y ? '<img src="https://i.ytimg.com/vi/' + y + '/mqdefault.jpg" alt="">' : '') + (x.duration ? '<span>' + x.duration + '</span>' : '') + '</a>' +
+      '<div><div class="ib-title"></div><div class="ib-meta"></div>' +
+      '<div class="ib-row"><select>' + IB_TYPES.map(t => '<option' + (t === cat ? ' selected' : '') + '>' + t + '</option>').join('') + '</select>' +
+      '<button class="ib-ok" title="Add">✓</button><button class="ib-no" title="Skip">✕</button></div></div></div>';
+  }).join('') : '<div class="ib-empty">Nothing new right now.<br>The tracker checks the channels every morning.</div>';
+  // text set separately so titles are never parsed as HTML
+  shown.forEach(x => {
+    const el = $('inboxList').querySelector('[data-id="' + CSS.escape(x.id) + '"]');
+    el.querySelector('.ib-title').textContent = x.title;
+    el.querySelector('.ib-meta').textContent = x.client + ' · ' + (x.published || x.added);
+  });
+  const adds = decided.filter(v => v === 'add').length, skips = decided.filter(v => v === 'skip').length;
+  $('inboxSave').disabled = !(adds + skips);
+  $('inboxSave').textContent = adds + skips ? 'Save (' + adds + ' add · ' + skips + ' skip)' : 'Save';
+  $('inboxAll').hidden = !list.length;
+}
+
+$('ibFilters').onclick = e => { const b = e.target.closest('[data-f]'); if (b) { ib.filter = b.dataset.f; renderInbox(); } };
+$('inboxList').onclick = e => {
+  const item = e.target.closest('.ib-item'); if (!item) return;
+  const id = item.dataset.id;
+  if (e.target.closest('.ib-ok')) ib.decision[id] = ib.decision[id] === 'add' ? undefined : 'add';
+  else if (e.target.closest('.ib-no')) ib.decision[id] = ib.decision[id] === 'skip' ? undefined : 'skip';
+  else return;
+  if (!ib.decision[id]) delete ib.decision[id];
+  renderInbox();
+};
+$('inboxList').onchange = e => {
+  const item = e.target.closest('.ib-item'); if (item && e.target.tagName === 'SELECT') { ib.cat[item.dataset.id] = e.target.value; }
+};
+$('inboxAll').onclick = () => {
+  pending().forEach(x => { if (!ib.decision[x.id]) ib.decision[x.id] = 'skip'; });
+  renderInbox();
+};
+
+$('inboxSave').onclick = async () => {
+  const btn = $('inboxSave'), msg = $('inboxMsg');
+  btn.disabled = true; setMsg(msg, 'Saving…');
+  const today = new Date().toISOString().slice(0, 10);
+  const apply = () => {
+    let added = 0;
+    for (const x of ib.items) {
+      const d = ib.decision[x.id];
+      if (!d || x.status !== 'pending') continue;
+      const cat = ib.cat[x.id] || x.type[0];
+      x.status = d === 'add' ? 'added' : 'skipped'; x.reviewed = today; x.type = [cat];
+      if (d !== 'add' || state.works.some(w => normUrl(w.url) === normUrl(x.url))) continue;
+      let id = x.id, n = 2; while (state.works.some(w => w.id === id)) id = x.id + '-' + n++;
+      const w = { id, title: x.title, client: x.client, url: x.url, year: x.year, added: today };
+      if (x.duration) w.duration = x.duration;
+      w.type = cat === 'Other' ? [] : [cat];
+      w.discipline = x.discipline || []; w.industry = x.industry || []; w.tool = x.tool || [];
+      state.works.push(w); added++;
+    }
+    return added;
+  };
+  const save = async () => {
+    await loadWorks(); await loadInbox();
+    const added = apply();
+    if (added) await putFile('works.json', b64encodeUtf8(JSON.stringify(state.works, null, 2) + '\n'), 'Inbox: add ' + added + ' video' + (added > 1 ? 's' : ''), state.sha);
+    await putFile('inbox.json', b64encodeUtf8(JSON.stringify(ib.items, null, 2) + '\n'), 'Inbox: reviewed ' + Object.keys(ib.decision).length, ib.sha);
+    return added;
+  };
+  try {
+    let added;
+    try { added = await save(); }
+    catch (e) { if (!/^409/.test(e.message)) throw e; added = await save(); }
+    ib.decision = {}; ib.cat = {};
+    setMsg(msg, added ? 'Added ' + added + ' ✓ Live in ~5 min.' : 'Saved ✓', 'ok');
+    updateInboxBadge(); renderInbox();
   } catch (e) {
     setMsg(msg, 'Failed: ' + e.message, 'err'); btn.disabled = false;
   }
