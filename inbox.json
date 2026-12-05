@@ -3230,7 +3230,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -3238,8 +3238,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "quickbooks-business-funding-options-with-quickbooks-capital-tja8",
