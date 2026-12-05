@@ -3721,8 +3721,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "xero-how-australian-accounting-firms-can-use-ai-to-save-time-hqhb",
@@ -3743,8 +3744,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "xero-how-accounting-firms-can-use-ai-to-provide-more-value-t-2a2x",
