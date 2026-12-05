@@ -3031,8 +3031,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "trading-212-do-accumulating-etfs-really-grow-faster-l7hq",
