@@ -10,7 +10,7 @@
   if (document.getElementById('scd-ib')) return; // already opened by the other loader (site or extension)
 
   var REPO = 'histefancirkovic-coder/Directory';
-  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Promo', 'Demo', 'Explainer', 'Other'];
+  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Ads', 'Promo', 'Demo', 'Explainer', 'Other'];
   var SAVE_DELAY = 1200; // ms after the last decision
 
   var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', saving: false, unsaved: 0 };

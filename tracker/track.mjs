@@ -112,7 +112,8 @@ const RULES = [
   ['Customer story', /\b(customers?|case study|testimonial|success story|how .{2,40} (uses?|used|scaled?|saves?|saved|grew|grows|runs?)|behind (the|\d)|in partnership with|powered by \w+)\b/i],
   ['Educational',    /\b(explained|what is|what are|why (do|does|is|are)|101|guide to|beginner'?s|learn|lesson|course|masterclass|academy|basics|fundamentals|tips|best practices|playbook|everything you need to know)\b/i],
   ['Demo',           /\b(how to|tutorial|walk ?through|demo|getting started|step[- ]by[- ]step|set ?up)\b/i],
-  ['Promo',          /\b(campaign|commercial|brand film|anthem|super bowl|\bad\b|spot|tvc)\b/i],
+  ['Ads',            /\b(commercial|tv spot|ads?|super bowl|tvc|campaign|bumper|\d{1,2}s (spot|cut)|:(06|15|30|60))\b/i],
+  ['Promo',          /\b(brand film|anthem|promo|sizzle|brand video|manifesto)\b/i],
   ['Feature launch', /\b(introduc\w*|launch\w*|now available|now live|new:|meet\b|unveil\w*|say hello|what'?s new|new feature|product update|coming soon|out now|is here|release\w*|new)\b/i]
 ];
 function ruleCategory(v) {
@@ -126,7 +127,7 @@ async function aiCategories(items) {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || !items.length) return null;
   const list = items.map((v, i) => `${i}. [${v.company}] ${v.title} (${fmt(v.seconds)}) — ${v.description.slice(0, 200).replace(/\s+/g, ' ')}`).join('\n');
-  const prompt = 'Classify each company video for a motion designer\'s reference library. Categories: "Feature launch" (a product or feature reveal), "Announcement" (company news: funding, rebrand, partnership, acquisition), "Customer story" (a customer or case-study video), "Promo" (brand film, ad, campaign), "Demo" (tutorial or walkthrough), "Versus" (a comparison of two products or companies), "Educational" (teaches a finance or business topic: explainers, guides, courses, tips), "Interview" (podcast, interview, fireside chat), "Conference" (keynote, panel, talk or recap from an event), "Other". Also say keep:false for webinars, product office hours, earnings calls and very short talking-head clips cut from longer videos. Reply with only a JSON array of {"i":number,"category":string,"keep":boolean}.\n\n' + list;
+  const prompt = 'Classify each company video for a motion designer\'s reference library. Categories: "Feature launch" (a product or feature reveal), "Announcement" (company news: funding, rebrand, partnership, acquisition), "Customer story" (a customer or case-study video), "Ads" (a paid ad or commercial: TV spot, social ad, campaign cut), "Promo" (brand film, anthem, product promo that is not an ad), "Demo" (tutorial or walkthrough), "Versus" (a comparison of two products or companies), "Educational" (teaches a finance or business topic: explainers, guides, courses, tips), "Interview" (podcast, interview, fireside chat), "Conference" (keynote, panel, talk or recap from an event), "Other". Also say keep:false for webinars, product office hours, earnings calls and very short talking-head clips cut from longer videos. Reply with only a JSON array of {"i":number,"category":string,"keep":boolean}.\n\n' + list;
   try {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
