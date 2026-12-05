@@ -7,10 +7,11 @@
 (function () {
   'use strict';
   if (window.__scdInbox) { window.__scdInbox.open(); return; }
+  if (document.getElementById('scd-ib')) return; // already opened by the other loader (site or extension)
 
   var REPO = 'histefancirkovic-coder/Directory';
   var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Promo', 'Demo', 'Explainer', 'Other'];
-  var AUTOSAVE_EVERY = 15;
+  var SAVE_DELAY = 1200; // ms after the last decision
 
   var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', saving: false, unsaved: 0 };
   var el = document.createElement('div');
@@ -34,7 +35,7 @@
           '<button class="ib-skip">Skip <kbd>X</kbd></button>' +
           '<button class="ib-keep">Keep <kbd>K</kbd></button>' +
         '</div>' +
-        '<p class="ib-help">← → previous / next · 1–9, 0 category · U undo · Esc close. Click outside the video for the keys to work again.</p>' +
+        '<p class="ib-help">Picking a category keeps the video in it and saves. ← → previous / next · U undo (before it saves) · Esc close. Click outside the video for the keys to work again.</p>' +
       '</section>' +
     '</div>' +
     '<div class="ib-login" hidden>' +
@@ -150,10 +151,20 @@
     if (S.decision[x.id] === d) { delete S.decision[x.id]; S.unsaved--; render(); show(); return; }
     if (!S.decision[x.id]) S.unsaved++;
     S.decision[x.id] = d;
-    if (S.unsaved >= AUTOSAVE_EVERY) save();
+    scheduleSave();
     nextUndecided();
   }
-  function setCat(c) { var x = visible()[S.cur]; if (!x) return; S.cat[x.id] = c; render(); show(); }
+  // picking a category = keep it in that category, move on, save
+  function setCat(c) {
+    var x = visible()[S.cur]; if (!x) return;
+    S.cat[x.id] = c;
+    if (!S.decision[x.id]) S.unsaved++;
+    S.decision[x.id] = 'keep';
+    scheduleSave();
+    nextUndecided();
+  }
+  var saveTimer = null;
+  function scheduleSave() { clearTimeout(saveTimer); saveTimer = setTimeout(function () { if (S.saving) scheduleSave(); else save(); }, SAVE_DELAY); }
 
   /* ---------- save ---------- */
   function save() {

@@ -1,7 +1,7 @@
 // Opens the full-screen inbox on stefancirkovic.com/directory.
 // The inbox code ships inside the extension and is injected once the directory page (not the password page) has loaded,
 // so it never depends on the site's cached scripts. The token goes to that tab's sessionStorage only.
-const FULL_URL = 'https://stefancirkovic.com/directory#inbox';
+const FULL_URL = 'https://stefancirkovic.com/directory';
 const waiting = new Map(); // tabId -> token
 
 chrome.runtime.onMessage.addListener((m, sender, reply) => {
