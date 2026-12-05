@@ -9,6 +9,18 @@
 
   var ROOT_ID = 'sc-directory';
   var REPO_RAW = 'https://raw.githubusercontent.com/histefancirkovic-coder/Directory/main/';
+  var CDN = 'https://cdn.jsdelivr.net/gh/histefancirkovic-coder/Directory@main/';
+
+  // Inbox review opens full screen on #inbox (see inbox.js)
+  function maybeInbox() {
+    if (location.hash !== '#inbox') return;
+    if (window.__scdInbox) { window.__scdInbox.open(); return; }
+    var base = window.SCD_INBOX_BASE || CDN;
+    var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = base + 'inbox.css'; document.head.appendChild(l);
+    var sc = document.createElement('script'); sc.src = base + 'inbox.js'; document.head.appendChild(sc);
+  }
+  maybeInbox();
+  window.addEventListener('hashchange', maybeInbox);
 
   // Filter groups. `opts` sets the preferred order; any extra values found in the data are appended automatically.
   var GROUPS = [

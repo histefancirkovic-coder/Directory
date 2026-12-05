@@ -76,3 +76,4 @@ section{padding:14px}
 .ib-item.add .ib-ok{background:#18864b;color:#fff}
 .ib-item.skip .ib-no{background:#0a0a0a;color:#fff}
 .ib-empty{text-align:center;padding:30px 10px;color:rgba(10,10,10,.5)}
+.btn.full{width:100%;margin-bottom:12px}

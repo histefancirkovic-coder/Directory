@@ -454,6 +454,8 @@ function renderInbox() {
   $('inboxAll').hidden = !list.length;
 }
 
+$('inboxFull').onclick = () => { chrome.runtime.sendMessage({ type: 'openInbox', token: state.token }); };
+
 $('ibFilters').onclick = e => { const b = e.target.closest('[data-f]'); if (b) { ib.filter = b.dataset.f; renderInbox(); } };
 $('inboxList').onclick = e => {
   const item = e.target.closest('.ib-item'); if (!item) return;
