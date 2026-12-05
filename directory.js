@@ -24,7 +24,7 @@
 
   // Filter groups. `opts` sets the preferred order; any extra values found in the data are appended automatically.
   var GROUPS = [
-    { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Announcement', 'Customer story', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
+    { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
     { key: 'discipline', label: 'Discipline', opts: ['Logo animation', 'Web motion', '3D', '2D', 'Editing', 'Storytelling'] },
     { key: 'industry',   label: 'Industry',   opts: ['Finance', 'Tech', 'AI', 'SaaS'] },
     { key: 'tool',       label: 'Tool',       opts: ['After Effects', 'Lottie', 'Cavalry', 'Spline', 'Cinema 4D'] },
@@ -117,6 +117,9 @@
     { label: 'Feature launches', type: 'Feature launch', always: true },
     { label: 'Announcements', type: 'Announcement', always: true },
     { label: 'Customer stories', type: 'Customer story', always: true },
+    { label: 'Interviews', type: 'Interview', always: true },
+    { label: 'Conferences', type: 'Conference', always: true },
+    { label: 'Versus', type: 'Versus', always: true },
     { label: 'Promos', type: 'Promo' },
     { label: 'Demos', type: 'Demo' },
     { label: 'Explainers', type: 'Explainer' },

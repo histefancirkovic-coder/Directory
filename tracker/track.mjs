@@ -21,7 +21,9 @@ const MIN_S = cfg.minSeconds ?? 10;
 const MAX_S = cfg.maxSeconds ?? 300;
 const SKIP_SHORTS = cfg.skipShorts ?? true;
 const SKIP_RE = new RegExp(cfg.skipTitlePattern ||
-  '\\b(webinar|podcast|episode|ep\\.? ?\\d+|live ?stream|livestream|ama|fireside|panel|keynote|office hours|session|summit|conference|interview|q&a|earnings|investor|full talk|recording|trailer for our event)\\b', 'i');
+  '\\b(webinar|office hours|live ?stream|livestream|earnings|investor day|recording|trailer for our event)\\b', 'i');
+const MAX_TALK_S = cfg.maxSecondsTalks ?? 7200;   // interviews and conference talks may be long
+const TALK = { 'Interview': 1, 'Conference': 1 };
 const DRY = !!process.env.DRY;
 
 const companies = read('tracker/companies.json', []);
@@ -82,7 +84,8 @@ async function videoDetails(ids) {
       for (const v of (await r.json()).items || []) {
         out[v.id] = {
           seconds: isoSecs(v.contentDetails && v.contentDetails.duration),
-          live: !!v.liveStreamingDetails || (v.snippet && v.snippet.liveBroadcastContent !== 'none'),
+          live: !!v.liveStreamingDetails,
+          upcoming: !!(v.snippet && v.snippet.liveBroadcastContent !== 'none'),
           lang: (v.snippet && (v.snippet.defaultAudioLanguage || v.snippet.defaultLanguage)) || ''
         };
       }
@@ -90,10 +93,11 @@ async function videoDetails(ids) {
   }
   return out;
 }
-function passes(info) {
+function passes(info, cat) {
   if (!info) return true;
-  if (info.live) return false;
-  if (info.seconds && (info.seconds < MIN_S || info.seconds > MAX_S)) return false;
+  const talk = TALK[cat];
+  if (info.upcoming || (info.live && !talk)) return false;
+  if (info.seconds && (info.seconds < MIN_S || info.seconds > (talk ? MAX_TALK_S : MAX_S))) return false;
   if (LANGS.length && info.lang && !LANGS.some(l => info.lang.toLowerCase().startsWith(l))) return false;
   return true;
 }
@@ -101,6 +105,9 @@ const fmt = s => s ? Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') 
 
 /* ---------- category ---------- */
 const RULES = [
+  ['Versus',         /\b(vs\.?|versus|compared|comparison|alternatives? to|which is better)\b/i],
+  ['Conference',     /\b(conference|summit|keynote|panel|on stage|main stage|live at|recap|event highlights|session)\b/i],
+  ['Interview',      /\b(interview|podcast|episode|ep\.? ?\d+|fireside|in conversation|conversation with|sits? down with|joined .{2,40} (to discuss|on)|ama|q&a)\b/i],
   ['Announcement',   /\b(announc\w*|funding|raised?|series [a-f]\b|acqui\w*|partner(s|ship)? with|rebrand\w*|new ceo|ipo|milestone|we'?re joining|joins? forces)\b/i],
   ['Customer story', /\b(customers?|case study|testimonial|success story|how .{2,40} (uses?|used|scaled?|saves?|saved|grew|grows|runs?)|behind (the|\d)|in partnership with|powered by \w+)\b/i],
   ['Demo',           /\b(how to|tutorial|walk ?through|demo|getting started|step[- ]by[- ]step|explained|guide|tips|set ?up)\b/i],
@@ -118,7 +125,7 @@ async function aiCategories(items) {
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key || !items.length) return null;
   const list = items.map((v, i) => `${i}. [${v.company}] ${v.title} (${fmt(v.seconds)}) — ${v.description.slice(0, 200).replace(/\s+/g, ' ')}`).join('\n');
-  const prompt = 'Classify each company video for a motion designer\'s reference library. Categories: "Feature launch" (a product or feature reveal), "Announcement" (company news: funding, rebrand, partnership, acquisition), "Customer story" (a customer or case-study video), "Promo" (brand film, ad, campaign), "Demo" (tutorial or walkthrough), "Other". Also say keep:false for anything that is not a produced marketing video (talking-head clips, event recordings, webinars, podcasts, interviews, livestreams). Reply with only a JSON array of {"i":number,"category":string,"keep":boolean}.\n\n' + list;
+  const prompt = 'Classify each company video for a motion designer\'s reference library. Categories: "Feature launch" (a product or feature reveal), "Announcement" (company news: funding, rebrand, partnership, acquisition), "Customer story" (a customer or case-study video), "Promo" (brand film, ad, campaign), "Demo" (tutorial or walkthrough), "Versus" (a comparison of two products or companies), "Interview" (podcast, interview, fireside chat), "Conference" (keynote, panel, talk or recap from an event), "Other". Also say keep:false for webinars, product office hours, earnings calls and very short talking-head clips cut from longer videos. Reply with only a JSON array of {"i":number,"category":string,"keep":boolean}.\n\n' + list;
   try {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST',
@@ -160,7 +167,8 @@ const kept = [];
 for (const v of candidates) {
   const info = details[v.id];
   v.seconds = info ? info.seconds : 0;
-  if (passes(info)) kept.push(v);
+  v.seconds = info ? info.seconds : 0;
+  if (passes(info, ruleCategory(v))) kept.push(v);
 }
 
 // pending items added before the key existed: fill in durations and drop what fails the filters
@@ -171,7 +179,7 @@ if (YT_KEY) {
   for (const x of old) {
     const info = det[ytId(x.url)];
     if (!info) continue;
-    if (passes(info)) x.duration = fmt(info.seconds);
+    if (passes(info, x.type && x.type[0])) x.duration = fmt(info.seconds);
     else { x.status = 'filtered'; x.reviewed = today; recheckDropped++; }
   }
 }

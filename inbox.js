@@ -9,7 +9,7 @@
   if (window.__scdInbox) { window.__scdInbox.open(); return; }
 
   var REPO = 'histefancirkovic-coder/Directory';
-  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Promo', 'Demo', 'Explainer', 'Other'];
+  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Promo', 'Demo', 'Explainer', 'Other'];
   var AUTOSAVE_EVERY = 15;
 
   var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', saving: false, unsaved: 0 };
@@ -34,7 +34,7 @@
           '<button class="ib-skip">Skip <kbd>X</kbd></button>' +
           '<button class="ib-keep">Keep <kbd>K</kbd></button>' +
         '</div>' +
-        '<p class="ib-help">← → previous / next · 1–7 category · U undo · Esc close. Click outside the video for the keys to work again.</p>' +
+        '<p class="ib-help">← → previous / next · 1–9, 0 category · U undo · Esc close. Click outside the video for the keys to work again.</p>' +
       '</section>' +
     '</div>' +
     '<div class="ib-login" hidden>' +
@@ -132,7 +132,7 @@
     $('.ib-meta').textContent = [x.client, x.segment, x.published || x.added, x.duration].filter(Boolean).join(' · ');
     $('.ib-yt').href = x.url;
     var c = catOf(x);
-    $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '"><kbd>' + (i + 1) + '</kbd>' + t + '</button>'; }).join('');
+    $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '"><kbd>' + ((i + 1) % 10) + '</kbd>' + t + '</button>'; }).join('');
     var d = S.decision[x.id];
     $('.ib-keep').classList.toggle('on', d === 'keep');
     $('.ib-skip').classList.toggle('on', d === 'skip');
@@ -210,7 +210,7 @@
     else if (k === 'arrowleft' || k === 'arrowup') { e.preventDefault(); go(S.cur - 1); }
     else if (k === 'u') { var x = visible()[S.cur]; if (x && S.decision[x.id]) { delete S.decision[x.id]; S.unsaved--; render(); show(); } }
     else if (k === 'escape') close();
-    else if (/^[1-7]$/.test(k)) setCat(TYPES[+k - 1]);
+    else if (/^[0-9]$/.test(k)) setCat(TYPES[k === '0' ? 9 : +k - 1]);
   });
   window.addEventListener('beforeunload', function (e) { if (Object.keys(S.decision).length && document.documentElement.classList.contains('scd-ib-open')) { e.preventDefault(); e.returnValue = ''; } });
 
