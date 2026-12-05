@@ -3383,5 +3383,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-gpt-live-87dw",
+    "title": "Meet GPT-Live",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=87DwPZhcdTQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "3:11",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
