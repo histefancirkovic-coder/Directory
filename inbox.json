@@ -2815,7 +2815,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -2823,8 +2823,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "deel-deel-gets-chambrs-founders-to-san-francisco-gu6i",
