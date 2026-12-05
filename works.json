@@ -3502,5 +3502,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-your-dot-in-chatgpt-sarah-zjek",
+    "title": "Meet your dot in ChatGPT | Sarah",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=zjEKT_R5UaU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:16",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
