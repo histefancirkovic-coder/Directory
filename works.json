@@ -2620,5 +2620,21 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "google-run-your-workday-from-google-chat-jisc",
+    "title": "Run your workday from Google Chat",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=JISckdobLD0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
