@@ -12,7 +12,7 @@ on:
       since:
         description: 'Backfill from this date (YYYY-MM-DD)'
         required: false
-        default: '2024-12-01'
+        default: '2026-01-01'
 
 permissions:
   contents: write
