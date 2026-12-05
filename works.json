@@ -2892,5 +2892,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "quickbooks-new-product-feature-demo-intuit-accountant-suite--tfjn",
+    "title": "New product feature demo: Intuit Accountant Suite updates",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=TfjnXmbAn84",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
