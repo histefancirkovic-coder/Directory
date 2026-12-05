@@ -4311,7 +4311,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -4319,8 +4319,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "microsoft-dynamics-365-delta-dental-of-ca-turns-ai-ideas-int-vvau",
