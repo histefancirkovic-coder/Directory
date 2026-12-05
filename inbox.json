@@ -2171,7 +2171,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Customer story"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -2179,8 +2179,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "notion-introducing-notion-notetaker-cpgu",
