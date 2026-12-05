@@ -3859,8 +3859,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "gusto-gusto-hris-system-all-in-one-employee-database-onboard-ktsf",
