@@ -3652,8 +3652,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "qonto-2-equipes-5-manches-qui-remportera-le-challenge-qonto-zvxl",
@@ -3674,8 +3675,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "qonto-qonto-cuisine-des-financiers-avec-sandrine-cohen-solal-fnj3",
