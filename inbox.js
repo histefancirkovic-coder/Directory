@@ -10,7 +10,7 @@
   if (document.getElementById('scd-ib')) return; // already opened by the other loader (site or extension)
 
   var REPO = 'histefancirkovic-coder/Directory';
-  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Promo', 'Demo', 'Explainer', 'Other'];
+  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Promo', 'Demo', 'Explainer', 'Other'];
   var SAVE_DELAY = 1200; // ms after the last decision
 
   var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', saving: false, unsaved: 0 };
@@ -133,7 +133,7 @@
     $('.ib-meta').textContent = [x.client, x.segment, x.published || x.added, x.duration].filter(Boolean).join(' · ');
     $('.ib-yt').href = x.url;
     var c = catOf(x);
-    $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '"><kbd>' + ((i + 1) % 10) + '</kbd>' + t + '</button>'; }).join('');
+    $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '">' + (i < 10 ? '<kbd>' + ((i + 1) % 10) + '</kbd>' : '') + t + '</button>'; }).join('');
     var d = S.decision[x.id];
     $('.ib-keep').classList.toggle('on', d === 'keep');
     $('.ib-skip').classList.toggle('on', d === 'skip');
