@@ -1030,8 +1030,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ramp-glass-the-ai-workspace-for-your-entire-company-iewb",
@@ -1052,8 +1053,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-investigating-linux-vulnerabilities-with-gpt-6-cyber-mpso",
