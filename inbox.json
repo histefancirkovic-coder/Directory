@@ -4112,8 +4112,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "basis-baker-tilly-wiss-clark-nuber-and-more-hours-of-work-in-bmx1",
