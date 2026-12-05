@@ -653,7 +653,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -661,8 +661,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "workday-devoteam-bnb-serving-customers-with-distinction-5coc",
