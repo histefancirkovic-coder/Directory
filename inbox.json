@@ -3445,8 +3445,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "rho-i-studied-startups-for-365-days-heres-what-i-learned-hjqz",
