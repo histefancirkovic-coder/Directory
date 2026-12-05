@@ -3928,8 +3928,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "quickbooks-quickbooks-capital-business-loans-big-business-im-fkqp",
@@ -3950,8 +3951,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "coupa-state-of-agentic-procurement-report-2026-uudp",
