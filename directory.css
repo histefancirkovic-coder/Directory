@@ -59,9 +59,12 @@
 #sc-directory .scd-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 1rem}
 #sc-directory .scd-card{display:flex;flex-direction:column;gap:.6rem;cursor:pointer;animation:scd-rise .55s var(--d-out) both;outline:none}
 @keyframes scd-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-#sc-directory .scd-thumb{position:relative;aspect-ratio:16/10;border-radius:1rem;overflow:hidden;background:#111;isolation:isolate}
+#sc-directory .scd-thumb{position:relative;aspect-ratio:16/10;border-radius:1rem;overflow:hidden;background:#e8e8e8;isolation:isolate;-webkit-mask-image:-webkit-radial-gradient(white,black);mask-image:radial-gradient(white,black);transform:translateZ(0)}
 #sc-directory .scd-thumb img,#sc-directory .scd-thumb svg.scd-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--d-out)}
 #sc-directory .scd-card:hover .scd-thumb img,#sc-directory .scd-card:hover .scd-thumb svg.scd-art{transform:scale(1.045)}
+#sc-directory .scd-thumb.scd-has-img svg.scd-art{display:none}
+#sc-directory .scd-thumb img.scd-hq{transform:scale(1.12)}
+#sc-directory .scd-card:hover .scd-thumb img.scd-hq{transform:scale(1.17)}
 #sc-directory .scd-card:focus-visible .scd-thumb{outline:2px solid #4d65ff;outline-offset:2px}
 #sc-directory .scd-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.3))}
 #sc-directory .scd-dur{position:absolute;bottom:.6rem;right:.6rem;font-family:ui-monospace,monospace;font-size:10px;line-height:1;padding:.3rem .5rem;border-radius:.5rem;background:rgba(10,10,10,.55);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff}

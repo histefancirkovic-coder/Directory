@@ -244,8 +244,11 @@
   function keyOfTag(v) { for (var i = 0; i < TAG_KEYS.length; i++) { var k = TAG_KEYS[i]; if (DATA.some(function (d) { return d[k].indexOf(v) > -1; })) return k; } return 'type'; }
 
   function img(d) {
-    var fallback = d.source === 'YouTube' ? 'if(this.src.indexOf(\'maxresdefault\')>-1){this.src=this.src.replace(\'maxresdefault\',\'hqdefault\')}else{this.remove()}' : 'this.remove()';
-    return '<img src="' + esc(d.thumbnail) + '" alt="" loading="lazy" onerror="' + fallback + '">';
+    // maxresdefault missing -> hqdefault (4:3 with black letterbox bars, cropped via .scd-hq)
+    var fallback = d.source === 'YouTube' ? 'if(this.src.indexOf(\'maxresdefault\')>-1){this.classList.add(\'scd-hq\');this.src=this.src.replace(\'maxresdefault\',\'hqdefault\')}else{this.remove()}' : 'this.remove()';
+    // once the real image loads, hide the dark generated art so it can't bleed through the rounded edges
+    var onload = 'if(this.parentNode)this.parentNode.classList.add(\'scd-has-img\')';
+    return '<img src="' + esc(d.thumbnail) + '" alt="" loading="lazy" onload="' + onload + '" onerror="' + fallback + '">';
   }
 
   function tagsHTML(d, max) {
