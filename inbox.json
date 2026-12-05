@@ -2570,8 +2570,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "quickbooks-new-product-feature-demo-intuit-accountant-suite--tfjn",
