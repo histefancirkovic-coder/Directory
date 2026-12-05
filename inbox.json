@@ -883,7 +883,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [
@@ -891,8 +891,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "payhawk-payhawk-winter-26-edition-zero-touch-finance-met-ai--jsnt",
