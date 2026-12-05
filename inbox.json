@@ -2033,7 +2033,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -2041,8 +2041,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "public-use-ai-to-analyze-your-portfolio-and-plan-whats-next--gbcd",
