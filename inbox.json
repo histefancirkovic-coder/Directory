@@ -2593,8 +2593,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "netsuite-netsuite-connector-for-adp-workforce-now-payroll-sy-w0_u",
