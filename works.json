@@ -2508,5 +2508,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "robinhood-mastering-the-charts-technical-analysis-with-katie-trss",
+    "title": "Mastering the Charts | Technical Analysis with Katie Stockton, CMT",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=tRsSrfBfyKQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
