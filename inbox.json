@@ -1,5 +1,3767 @@
 [
   {
+    "id": "replit-the-fence-guy-who-built-a-350kyear-software-business--r2vd",
+    "title": "The Fence Guy Who Built a $350K/Year Software Business (Showcase)",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=r2vD1795JYI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-05",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-how-to-create-social-media-videos-for-your-small-busi-msuz",
+    "title": "How to Create Social Media Videos for Your Small Business with HeyGen",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=msuz9sMhJD8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-05",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "vercel-should-you-panic-about-post-quantum-encryption-ptfw-e-uftd",
+    "title": "Should You Panic About Post-Quantum Encryption? | PTFW Ep. 3",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=ufTd23wAIho",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-05",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "higgsfield-give-me-30-minutes-ill-teach-you-everything-about-9ocj",
+    "title": "Give Me 30 Minutes, I'll Teach You Everything About AI Filmmaking (Full Tutorial)",
+    "client": "Higgsfield",
+    "url": "https://www.youtube.com/watch?v=9OCjtX42iVs",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-05",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-sony-music-vh1-designer-breaks-down-the-psychology-beh-w-rp",
+    "title": "Sony Music & VH1 Designer Breaks Down The Psychology Behind Album Covers",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=W-rpbTb05vE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-05",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-getting-started-with-dots-hyog",
+    "title": "Getting started with dots",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-godaddy-scales-security-with-openai-daybreak-82q_",
+    "title": "How GoDaddy scales security with OpenAI Daybreak",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=82q_tzFR-BI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-build-sites-others-can-use-getting-started-with-chatg-la8w",
+    "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-connect-tools-to-your-site-getting-started-with-chatg-y0tc",
+    "title": "Connect tools to your Site | Getting Started with ChatGPT Sites · Ep. 3",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Y0TCFh57s2A",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-add-ai-to-your-site-getting-started-with-chatgpt-site-7wae",
+    "title": "Add AI to your Site | Getting Started with ChatGPT Sites · Ep. 4",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=7WAElql7uJM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-build-sites-with-your-dot-getting-started-with-chatgp-rjs6",
+    "title": "Build Sites with your dot | Getting Started with ChatGPT Sites · Ep. 5",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=rjs6HzIq_xc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-build-your-first-site-getting-started-with-chatgpt-si-tivi",
+    "title": "Build your first Site | Getting Started with ChatGPT Sites · Ep. 1",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=tivikEpFTIY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-built-in-delegation-with-decisions-1wg2",
+    "title": "Built-in delegation with Decisions",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=1Wg2EFB9hvs",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-built-in-delegation-with-responses-kajx",
+    "title": "Built-in delegation with Responses",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=KaJxrRVUeDE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-evaluating-gpt-live-sxn7",
+    "title": "Evaluating GPT-Live",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Sxn7LP2ijrg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-client-delegation-_ily",
+    "title": "Client delegation",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=_ilyEipQSSA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-customizing-gpt-live-zi6k",
+    "title": "Customizing GPT-Live",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=zi6kClQG76w",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-build-your-first-voice-application-with-gpt-live-knxw",
+    "title": "Build your first voice application with GPT-Live",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-gemini-4-neon-tunnels-replit-in-microsoft-365-copilot-zigv",
+    "title": "Gemini 4 Neon, Tunnels & Replit in Microsoft 365 Copilot | This Week in Replit (Dec 4, 2026)",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=ZIgVtQHs2vA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-set-up-a-teammate-to-run-your-instagram-ads-kgdp",
+    "title": "Set up a Teammate to run your Instagram ads",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=KGDP8FrKsss",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "retool-when-to-use-retool-vs-lovable-at-work-wlmx",
+    "title": "When to use Retool vs. Lovable at work",
+    "client": "Retool",
+    "url": "https://www.youtube.com/watch?v=WlmxcqDwJmY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Versus"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "higgsfield-1000000-higgsfield-talent-contest-results-announc-cu9o",
+    "title": "$1,000,000 Higgsfield Talent Contest Results Announcement (2026)",
+    "client": "Higgsfield",
+    "url": "https://www.youtube.com/watch?v=cU9O5QRBmxQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "canva-death-of-the-agency-model-distributed-talent-ai-the-fu-0zis",
+    "title": "Death of the Agency Model: Distributed Talent, AI & the Future of Creative Work, James Sommerville",
+    "client": "Canva",
+    "url": "https://www.youtube.com/watch?v=0ziSFGlyjbg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-o-app-que-todo-usuario-de-windows-deveria-instalar-pnx4",
+    "title": "O app que todo usuário de Windows deveria instalar",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=pNX47WMb-pQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-how-avatar-innovations-hiro-studio-made-energy-innovati-ddus",
+    "title": "How Avatar Innovations & Hiro Studio Made Energy Innovation Visible in Miro",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=DdUSGoNWGKc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-04",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-inside-an-83-year-old-submarine-uw9a",
+    "title": "Inside an 83-year-old submarine",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=uw9atnMi6oE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "lovable-whats-new-in-lovable-november-2026-fdto",
+    "title": "What's new in Lovable - November 2026",
+    "client": "Lovable",
+    "url": "https://www.youtube.com/watch?v=FDToS2E4r84",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-how-a-one-person-brownie-business-grew-sales-with-ppxo",
+    "title": "How a one-person brownie business grew sales with Perplexity | Customer story",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=PPXoWEWaHUI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-crash-dynamics-demo--ife",
+    "title": "Mistral Crash Dynamics - Demo",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=-IFEUs_KOeg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-introducing-mistral-crash-dynamics-mx3p",
+    "title": "Introducing Mistral Crash Dynamics",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=mx3PYbXOKj8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-devin-gets-a-gpu-xlim",
+    "title": "Devin Gets A GPU",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=XLImAbcIowo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "vercel-sandboxes-101-give-your-coding-agent-a-place-to-run-ryzm",
+    "title": "Sandboxes 101: Give your coding agent a place to run",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=rYzMXu1e3SE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-fish-audio-on-pika-oqxq",
+    "title": "Fish Audio On Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=oqXqnhxSCeE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "synthesia-i-made-this-product-explainer-video-with-one-promp-inzt",
+    "title": "I Made This Product Explainer Video with ONE PROMPT (Full Workflow)",
+    "client": "Synthesia",
+    "url": "https://www.youtube.com/watch?v=Inzt613EEvo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-the-figma-canvas-is-now-in-chatgpt-figma-nn06",
+    "title": "The Figma canvas is now in ChatGPT | Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=nN06-Rq774Y",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-creating-organizational-charts-in-miro-the-fastest-way-cghh",
+    "title": "Creating Organizational Charts in Miro: The Fastest Way",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=cGHhRMGvHGc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-works-for-in-house-legal-teams-w6tq",
+    "title": "How Harvey Works for In-House Legal Teams",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=W6tQMxynGZw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-03",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cursor-grok-build-cursor-is-now-grok-build-yu6z",
+    "title": "Cursor is now Grok Build",
+    "client": "Cursor (Grok Build)",
+    "url": "https://www.youtube.com/watch?v=Yu6zWJ-xh9E",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-making-ai-fluent-in-cretan-onc-",
+    "title": "Making AI fluent in Cretan",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=OnC-sgSjvhU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-why-companies-that-dont-go-self-driving-wont-make-it-0bqf",
+    "title": "Why companies that don't go self-driving won't make it",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=0BQfM2QBx1A",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-5-ways-to-make-your-ai-avatar-more-realistic-heygen-a-_ery",
+    "title": "5 Ways to Make Your AI Avatar More Realistic | HeyGen Avatar 6",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=_ERY6S7khKU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Versus"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-seed-audio-15-on-pika-icwa",
+    "title": "Seed Audio 1.5 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=iCWA0QtiLT4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-black-friday-prices-on-pika-wwv2",
+    "title": "Black Friday prices on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=wWV24knRLgw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-how-miro-built-ai-sidekicks-and-skills-for-every-team-hohj",
+    "title": "How Miro Built AI Sidekicks and Skills for Every Team",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=hohj4Kdifzg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-to-research-us-case-law-and-check-citations-in-ha-hksu",
+    "title": "How to Research U.S. Case Law and Check Citations in Harvey",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=hkSu5GpJax8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-02",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-how-ai-is-being-used-in-medical-research-wpwz",
+    "title": "How AI is being used in medical research",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-build-and-run-your-business-on-replit-2027-masterclas-xtwe",
+    "title": "Build and Run Your Business on Replit (2027 Masterclass)",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=xtwebQDf5QU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-replit-gives-you-freedom-to-become-self-driving-bez0",
+    "title": "Replit gives you freedom to become self-driving",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=bEz0YaZ1kcU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-apps-101-ship-your-first-app-in-4-command-vymk",
+    "title": "Mistral Apps 101: Ship your first app in 4 commands",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=VymKH26-_8g",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-i-couldnt-film-so-heres-how-to-make-an-ai-avatar-for--yrwj",
+    "title": "I Couldn't Film, So Here's How to Make an AI Avatar for YouTube Videos (HeyGen Avatar 6)",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=yRWjcDcisCo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-claude-just-became-my-video-editor-hyperframes-person-3a8o",
+    "title": "Claude Just Became My Video Editor (HyperFrames + Personal Avatar)",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=3a8OU5L5KcI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "suno-how-music-production-students-resample-and-build-tracks-jxvo",
+    "title": "How Music Production Students Resample and Build Tracks with Suno | In The Cut",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=JXvo9kdOudY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-how-stern-stewart-makes-20-years-of-knowledge-accessib-q2da",
+    "title": "How Stern Stewart Makes 20 Years of Knowledge Accessible With Glean",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=Q2dAWXfiYbw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-a-boutique-law-firm-used-ai-to-negotiate-an-early-bwpk",
+    "title": "How a Boutique Law Firm Used AI to Negotiate an Early Lease Exit",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=bwPkGKO8x4A",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-12-01",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-layers-yrka",
+    "title": "Introducing Layers",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=yrkAZ0DaHM8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-meet-your-chief-of-staff-teammate-perplexity-eznl",
+    "title": "Meet your Chief of Staff Teammate | Perplexity",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=EZNl1xZ6neE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "higgsfield-claude-fable-52-makes-insane-motion-graphics-full-ai3g",
+    "title": "Claude Fable 5.2 Makes Insane Motion Graphics! (Full Workflow)",
+    "client": "Higgsfield",
+    "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-gtm-leaders-tomer-chernia-ex-cursor-swom",
+    "title": "GTM Leaders: Tomer Chernia, ex-Cursor",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=swoMVQ5_1DU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-internet-icons-jeffrey-veen-typekit-jxzz",
+    "title": "Internet Icons: Jeffrey Veen, Typekit",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=jxZzGl0ORwE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-harvey-platform-overview-ai-for-legal-work-w2rj",
+    "title": "Harvey Platform Overview | AI for Legal Work",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=W2RJE61mEMI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-30",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-how-to-make-ai-explainer-videos-this-isnt-me-its-heyg-qnmr",
+    "title": "How to Make AI Explainer Videos (This Isn't Me, It's HeyGen Avatar 6)",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=qnmrby6fTOo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-28",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "higgsfield-i-made-viral-new-ai-animation-videos-using-claude-grfe",
+    "title": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)",
+    "client": "Higgsfield",
+    "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-27",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-how-our-windows-engineer-uses-raycast-nann",
+    "title": "How our Windows Engineer uses Raycast 🪟",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=nanngWI5hbY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-27",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-add-ai-voiceovers-to-any-video-in-minutes-x0ye",
+    "title": "Add AI Voiceovers to Any Video in Minutes",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=X0yezvS3zR4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-26",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-vibe-vibe-desktop-office-hour-bwsq",
+    "title": "Vibe & Vibe Desktop - Office Hour",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=bWSqvI2erHk",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-26",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "synthesia-claude-motion-graphics-vs-synthesia-syren-which-is-xiov",
+    "title": "Claude Motion Graphics vs Synthesia Syren: Which Is Better?",
+    "client": "Synthesia",
+    "url": "https://www.youtube.com/watch?v=XiOVGFxcbXY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-26",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Versus"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "supabase-100-postgres-tips-you-need-to-know-egcg",
+    "title": "100 postgres tips you need to know",
+    "client": "Supabase",
+    "url": "https://www.youtube.com/watch?v=eGCgH8q_CXM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-introducing-avatar-6-a-live-demo-of-heygens-most-life-8ced",
+    "title": "Introducing Avatar 6: A live demo of HeyGen’s most lifelike avatar model yet",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=8ceDYU-gCkQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-a-stanford-student-builds-circuit-boards-with-devi-ploz",
+    "title": "A Stanford Student Builds Circuit Boards With Devin Bots",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=plozb8n4M5w",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "suno-behind-dream-relics-viral-song-the-secret-to-his-creati-rigd",
+    "title": "Behind Dream Relic’s Viral Song: The Secret to his Creative Process",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=rigDs4cuJvI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-raycast-can-now-use-your-browser-for-you-mbz6",
+    "title": "Raycast can now use your browser for you",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=mBZ6RCz3t8g",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-for-context-episode-2-ft-paavan-buddhdev-granola-1sy4",
+    "title": "For Context: Episode 2 (ft. Paavan Buddhdev, Granola)",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=1sy4q3sDsj0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-25",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-lessons-from-building-agents-on-the-claude-platfor-8aoq",
+    "title": "Lessons from building agents on the Claude Platform",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=8Aoq6mJeAXI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-huedini-in-elevencreative-xeet",
+    "title": "Introducing Huedini in ElevenCreative",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=xEeTA9I8W4k",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-managed-agents-are-here-heres-how-to-use-them-gwu6",
+    "title": "Managed Agents are here! Here's how to use them",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=GwU67Vajviw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-i-tested-heygen-avatar-6-against-4-other-ai-versions--aoa-",
+    "title": "I Tested HeyGen Avatar 6 Against 4 Other AI Versions of Me",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=AOa-OWWIjCQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-your-website-can-do-more-framer-automations-connector-05os",
+    "title": "Your website can do more - Framer Automations & Connectors",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=05Os8Cqr7Ic",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-meet-framer-automations-connectors-and-the-slack-agen-hvec",
+    "title": "Meet Framer Automations, connectors, and the Slack agent",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=hVecZ1V5eYM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-connect-your-tools-put-framers-agent-to-work-3up_",
+    "title": "Connect your tools. Put Framer’s Agent to work.",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=3Up_9gdFOlQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-building-ai-skills-early-inside-the-harvey-maples-hac-bhrh",
+    "title": "Building AI Skills Early: Inside the Harvey × Maples Hackathon",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=bHRHSGqCRfc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-24",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-everything-new-in-claude-this-month-euog",
+    "title": "Everything new in Claude this month",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=EuOg5f_Egns",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-build-an-seo-consultant-with-perplexity-teammates-ho5n",
+    "title": "Build an SEO consultant with Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=hO5NsQSVxX4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-how-to-use-model-council-perplexity-academy-jcz2",
+    "title": "How to use Model Council | Perplexity Academy",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=JcZ2SuX8_oM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "retool-how-ffe-uses-operational-intelligence-to-drive-on-tim-dcfu",
+    "title": "How FFE uses operational intelligence to drive on-time delivery performance",
+    "client": "Retool",
+    "url": "https://www.youtube.com/watch?v=DcFUxt3363Y",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "vercel-should-agents-get-their-own-message-board-ptfw-ep-2-dpqw",
+    "title": "Should Agents Get Their Own Message Board? | PTFW Ep. 2",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=DPqWxjibwuY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-meet-glean-the-context-platform-for-enterprise-ai-pvyk",
+    "title": "Meet Glean | The Context Platform for Enterprise AI",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=PVyKbl5ClQQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-generate-an-engineer-onboarding-guide-with-miro-ai-0b6k",
+    "title": "Generate an Engineer Onboarding Guide with Miro AI",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=0b6K5g_yiD8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-graph-gives-ai-agents-the-context-for-lega-f6mq",
+    "title": "How Harvey Graph Gives AI Agents the Context for Legal Work",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=f6Mq9wOdj3U",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-23",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-agent-swarms-introducing-replit-missions-showcase-vkbq",
+    "title": "Agent Swarms: Introducing Replit Missions (Showcase)",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=VKbQ9TDttvg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-21",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-create-ai-characters-that-never-change-faces-full-qkva",
+    "title": "Create AI Characters That Never Change Faces (Full Tutorial)",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=qKVaAu2UPk8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-replit-missions-microsoft-ignite-replit-desktop-this--avky",
+    "title": "Replit Missions, Microsoft Ignite & Replit Desktop | This Week in Replit (Nov 20, 2026)",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=avKYRWi1ff4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-replit-desktop-agent-gets-its-own-desk-iwda",
+    "title": "Replit Desktop | Agent gets its own desk",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=IWdaxlQLgZQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-3blue1browns-grant-sanderson-gets-a-devin-bot-for--lrnu",
+    "title": "3Blue1Brown's Grant Sanderson Gets a Devin Bot for Manim",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=LRNuSrW1z7c",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-seedance-25-flash-on-pika-kycc",
+    "title": "Seedance 2.5 Flash on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=kYCc3HhpQ28",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-how-figmas-motion-team-launched-3d-transform-in-the-ca-3wvr",
+    "title": "How Figma’s Motion Team Launched 3D Transform in the Canvas I Figma on Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=3WvRF5yn47k",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-gtm-leaders-stevie-case-ex-vanta-dk6k",
+    "title": "GTM Leaders: Stevie Case, ex-Vanta",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=DK6KRbmjNkg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "intercom-operator-fin-product-updates-jdqd",
+    "title": "Operator | Fin Product Updates",
+    "client": "Intercom",
+    "url": "https://www.youtube.com/watch?v=jDQDbzEtMqs",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "intercom-in-focus-evals-releases-b85y",
+    "title": "In Focus: Evals & Releases",
+    "client": "Intercom",
+    "url": "https://www.youtube.com/watch?v=B85yVIBA49U",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-how-docusign-is-scaling-enterprise-ai-unprompted-with--kios",
+    "title": "How DocuSign Is Scaling Enterprise AI | Unprompted with Shanthi Iyer",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=KioS4JsLvv4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-from-information-overload-to-clarity-designing-visual-m-xzgn",
+    "title": "From Information Overload to Clarity: Designing Visual Management Systems",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=xzgn_CS0MyA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-in-outlook-helps-lawyers-respond-to-client-dlj3",
+    "title": "How Harvey in Outlook Helps Lawyers Respond to Clients Faster",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=dLj3IvkMj-o",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-20",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-the-making-of-anthropic-sof3",
+    "title": "The making of Anthropic",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-what-we-make-of-this-moment-will-make-this-moment-jdsf",
+    "title": "What we make of this moment, will make this moment.",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-mati-staniszewski-on-building-the-new-interaction-c4iu",
+    "title": "Mati Staniszewski on Building the New Interaction Layer for AI | ElevenLabs Summit NYC",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=c4iUBGu_bWQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "supabase-the-bugs-developers-shouldnt-have-fixed-6_mu",
+    "title": "The Bugs Developers Shouldn't Have Fixed",
+    "client": "Supabase",
+    "url": "https://www.youtube.com/watch?v=6_Muyb56A5s",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-how-exa-uses-devin-bots-72jh",
+    "title": "How Exa Uses Devin Bots",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=72JHVfKiDUM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-plain-support-switch-from-mp4s-to-coded-animations-us-2egj",
+    "title": "@plain-support switch from MP4s to Coded Animations using Framer MCP",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=2EgJDihn1D4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "ideogram-introducing-ideogram-46-the-next-frontier-of-precis-gc06",
+    "title": "Introducing Ideogram 4.6: The Next Frontier of Precise Editing",
+    "client": "Ideogram",
+    "url": "https://www.youtube.com/watch?v=gc06_Ua4Wxg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI image",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "synthesia-i-put-myself-in-a-video-game-using-ai-syren-free-t-ao4e",
+    "title": "I Put Myself in a Video Game Using AI [Syren: Free Tutorial]",
+    "client": "Synthesia",
+    "url": "https://www.youtube.com/watch?v=ao4e8QoySBk",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-a24-lionsgate-hbo-designer-breaks-down-the-psychology--_bbj",
+    "title": "A24, Lionsgate & HBO Designer Breaks Down the Psychology of Movie Posters",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=_BBJl6LwHlU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-behind-the-feature-how-glean-memory-works-mrhs",
+    "title": "Behind the Feature: How Glean Memory Works",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=mrHS60wvAwc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-19",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-five-brand-new-ways-to-use-claude-at-work-t2zo",
+    "title": "Five brand new ways to use Claude at work",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-introducing-replit-co-replits-new-creator-program-gbqt",
+    "title": "Introducing Replit & Co., Replit's New Creator Program",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=gbqTtUgyjig",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-meet-replit-missions-agent-swarms-that-achieve-outcom-srxq",
+    "title": "Meet Replit Missions | Agent Swarms that achieve outcomes",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=srXQZppNtTk",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-building-frontier-agents-with-replit-pro-series-featu-2gzy",
+    "title": "Building Frontier Agents With Replit (Pro Series) Featuring Yohei Nakajima",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=2GZyD36kdHo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-venus-williams-wants-an-edge-on-court-she-asks-dev-v0ed",
+    "title": "Venus Williams Wants an Edge on Court. She Asks Devin.",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=v0eDn1G-KsY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "vercel-should-agents-wait-to-be-mentioned-ptfw-ep-1-ajbq",
+    "title": "Should Agents Wait to Be @-mentioned? | PTFW Ep. 1",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=AjBqNKRrwCw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-pika-enact-a-research-preview-of-scenes-that-respond-wpan",
+    "title": "Pika Enact | A Research Preview of Scenes that Respond",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=wPANJO-EaCw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "suno-suno-mcp-is-here-create-music-videos-in-chatgpt-vdbh",
+    "title": "Suno MCP Is Here! Create Music & Videos in ChatGPT",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=vdBHr4mlUss",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-introducing-raycast-mcp-control-raycast-from-claude--c7zv",
+    "title": "Introducing Raycast MCP: control Raycast from Claude and ChatGPT",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=c7ZVocz4sag",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-miro-marketplace-setup-guide-for-maximum-productivity-2lth",
+    "title": "Miro Marketplace Setup Guide for Maximum Productivity",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=2ltH2L1ZZMI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-helps-litigation-and-investigations-teams--byn8",
+    "title": "How Harvey Helps Litigation and Investigations Teams Build Stronger Cases",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=bYN8aIMLGPk",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-18",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-a-season-on-the-farm-with-ai-rrj0",
+    "title": "A season on the farm with AI",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=RRj07Hc3ikU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cursor-grok-build-coordinating-agents-on-large-scale-work-wi-m1tb",
+    "title": "Coordinating Agents on Large-Scale Work with Cursor Projects",
+    "client": "Cursor (Grok Build)",
+    "url": "https://www.youtube.com/watch?v=m1TbcQjPhNw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-bryan-johnson-x-devin-bots-one-app-for-his-whole-b-edkz",
+    "title": "Bryan Johnson x Devin Bots: One App for His Whole Body",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=eDKZ7Nhk-XA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-meet-devin-bots-iic1",
+    "title": "Meet Devin Bots",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=Iic1tklofWE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "suno-suno-visuals-tutorial-create-videos-for-your-music-web--5zfy",
+    "title": "Suno Visuals Tutorial: Create Videos for Your Music (Web + Mobile)",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=5zFY3KkmSiE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "canva-inside-the-new-agent-first-startup-with-thomas-dohmke--itoc",
+    "title": "Inside the New Agent-First Startup, with Thomas Dohmke, Founder of Entire",
+    "client": "Canva",
+    "url": "https://www.youtube.com/watch?v=ITocIVoc5LM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "ideogram-introducing-print-on-demand-studio-t2ck",
+    "title": "Introducing Print on Demand Studio",
+    "client": "Ideogram",
+    "url": "https://www.youtube.com/watch?v=t2ckZ4Es1L0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI image",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "synthesia-new-make-videos-inside-claude-with-synthesia-mcp-za9g",
+    "title": "NEW: Make Videos Inside Claude with Synthesia MCP",
+    "client": "Synthesia",
+    "url": "https://www.youtube.com/watch?v=Za9gJmU9pXw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-figma-motion-basics-export-animations-8y7t",
+    "title": "Figma Motion basics: Export animations",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=8y7T-Yb0VGE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "gamma-the-gamma-plugin-for-chatgpt-create-and-edit-presentat-fvyd",
+    "title": "The Gamma Plugin for ChatGPT: create and edit presentations right inside ChatGPT",
+    "client": "Gamma",
+    "url": "https://www.youtube.com/watch?v=fvYD1tSBiXM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-17",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-the-year-of-more-200k-creator-competi-i8zi",
+    "title": "Introducing the Year of More: $200K Creator Competition & 55% off select annual plans",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=i8Zii7wj7Ys",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-16",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-introducing-devin-apps-uosm",
+    "title": "Introducing Devin Apps",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=UOsM2hd4xyU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-16",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-learn-3d-transform-in-figma-9u_d",
+    "title": "Learn 3D transform in Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=9u_DZRaPTV8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-16",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-meet-agents-for-outlook-in-harvey-take-control-of-you-5bms",
+    "title": "Meet Agents for Outlook in Harvey | Take Control of Your Inbox",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=5BmSVS5UsGM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-16",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-config-india-2026-figma-deep-dive-nothing-lost-in-tran-87si",
+    "title": "Config India 2026: Figma deep dive: Nothing lost in translation, from canvas to production",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=87SISSxj6R4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-15",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-config-india-2026-figma-weave-what-we-keep-in-creative-znw1",
+    "title": "Config India 2026: Figma Weave: What we keep in creative work and what we refuse to automate",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=znW1i7AQdPI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-14",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "suno-introducing-suno-bridge-beta-your-daw-suno-powered-w0jg",
+    "title": "Introducing Suno Bridge (beta): Your DAW, Suno-powered",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=w0jgwmAObd0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-13",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-3d-transforms-are-now-in-figma-iqro",
+    "title": "3D Transforms are now in Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=IqrOeK4gyWg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-13",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-config-india-2026-better-together-from-handoff-to-hand-boz8",
+    "title": "Config India 2026: Better together: from handoff to handshake",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=boZ85l-ShJM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-13",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "intercom-how-fora-travel-hit-a-91-ai-resolution-rate-with-fi-dxzs",
+    "title": "How Fora Travel hit a 91% AI resolution rate with Fin",
+    "client": "Intercom",
+    "url": "https://www.youtube.com/watch?v=dXzsz85c4TQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-13",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-5-miro-ai-time-savers-every-product-manager-should-know-lkat",
+    "title": "5 Miro AI Time-Savers Every Product Manager Should Know",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=lkaTjf64S3o",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-13",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-mallesons-uses-harvey-to-move-complex-financing-n-zk5v",
+    "title": "How Mallesons Uses Harvey to Move Complex Financing Negotiations Forward",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=zK5vpS4-W-0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-13",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-introducing-claude-meetings-yuye",
+    "title": "Introducing Claude Meetings",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=YUYeHMsqbmY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-building-the-claude-api-for-the-frontier-p2xv",
+    "title": "Building the Claude API for the frontier",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=p2xvJAbF-i4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-dub-sync-in-elevencreative-ecuw",
+    "title": "Introducing Dub & Sync in ElevenCreative",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=ecuwiQ2z7sI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-policy-based-content-moderation-with-shieldstral-3fth",
+    "title": "Policy-based content moderation with Shieldstral",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=3FtHR8nYbd8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-introducing-image-and-shader-generation-in-framer-g9o1",
+    "title": "Introducing image and shader generation in Framer",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=G9O1Ex3EXno",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-raycast-newbie-to-power-user-in-45min-_awf",
+    "title": "Raycast Newbie to Power User in 45min?",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=_AwfCWWzlEU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-config-india-2026-designing-for-intelligent-work-insid-cmi4",
+    "title": "Config India 2026: Designing for intelligent work: inside Microsoft Copilot's new chapter",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=cMi4W1OeR7s",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-figma-motion-basics-spotlight-x-o7",
+    "title": "Figma Motion basics: Spotlight",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=X-o75wR1LvQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-introducing-granola-mcp-20-veqd",
+    "title": "Introducing Granola MCP 2.0",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=vEqDLfbBv2M",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-work-smarter-in-microsoft-with-glean-introducing-glean-mag4",
+    "title": "Work Smarter in Microsoft with Glean | Introducing Glean in Excel",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=MaG4F37SXHc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-31-miro-template-features-you-probably-did-not-know-abo-mhdo",
+    "title": "3+1 Miro Template Features You Probably Did Not Know About",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=mhdoeHpYDnE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-12",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "vercel-how-ato-uses-vercel-to-build-an-ai-companion-for-seni-rxts",
+    "title": "How Ato uses Vercel to build an AI companion for seniors",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=RxtsvZDoZx4",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-11",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-seedance-25-4k-on-pika-nhwy",
+    "title": "Seedance 2.5 4K on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=NhwYCfTMX1I",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-11",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-introducing-glean-auto-routing-the-right-ai-model-for--xykl",
+    "title": "Introducing Glean Auto Routing: The Right AI Model for Every Task",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=xyKlB_jGoSY",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-11",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-how-miro-built-a-canvas-ai-agents-can-work-on-fmkh",
+    "title": "How Miro Built a Canvas AI Agents Can Work On",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=fMKhHr5cepc",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-11",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-automate-jira-epics-tasks-with-claude-and-miro-y0wz",
+    "title": "Automate Jira Epics & Tasks with Claude and Miro",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=y0wZfjR1mMU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-11",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-introducing-perplexity-teammates-8s1x",
+    "title": "Introducing Perplexity teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=8S1XRdVXTYE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-10",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-seedream-55-on-pika-z-qh",
+    "title": "Seedream 5.5 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=Z-QheyESpEw",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-10",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-how-to-connect-notion-to-framer-with-the-framer-mcp-_est",
+    "title": "How to connect Notion to Framer with the Framer MCP",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=_eST776E7Vo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-09",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "synthesia-how-to-make-ai-videos-inside-claude-syren-mcp-spqf",
+    "title": "How to Make AI Videos Inside Claude (Syren MCP)",
+    "client": "Synthesia",
+    "url": "https://www.youtube.com/watch?v=sPqFuocxQUE",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-09",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-building-an-incident-investigation-agent-in-mistr-ejyz",
+    "title": "Building an incident investigation agent in Mistral Studio",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=EJYzXbk6jEg",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-06",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-studio-office-hour-zmsy",
+    "title": "Studio Office Hour",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=zMSyOI48zX8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-06",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-studio-office-hour-btmr",
+    "title": "Studio Office Hour",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=bTMRF7DcKiU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-06",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "supabase-this-is-a-conference-badge-lu0h",
+    "title": "this is a conference badge",
+    "client": "Supabase",
+    "url": "https://www.youtube.com/watch?v=LU0H4FnfL68",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-06",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-he-designs-dia-he-uses-raycast-to-control-it-jbgt",
+    "title": "He designs Dia. He uses Raycast to control it.",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=JbgTSu9pu2Q",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-06",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-internet-icons-raspberry-pis-eben-upton-duz6",
+    "title": "Internet Icons: Raspberry Pi's Eben Upton",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=duz6npmmluo",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-06",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "glean-from-rollout-to-transformation-gms-operating-model-for-mhga",
+    "title": "From Rollout to Transformation: GM's Operating Model for Enterprise AI\"",
+    "client": "Glean",
+    "url": "https://www.youtube.com/watch?v=mhGaq6Tc8F0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "published": "2026-11-05",
+    "duration": "",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "odoo-webinaire-boostez-votre-site-web-grace-a-lautomatisatio--kaz",
     "title": "Webinaire - Boostez votre site web grâce à l’automatisation marketing : e-mails et promotions",
     "client": "Odoo",
