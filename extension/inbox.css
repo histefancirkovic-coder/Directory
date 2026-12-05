@@ -1,0 +1,78 @@
+/* Directory — Inbox review (full screen). Scoped to #scd-ib. */
+html.scd-ib-open,html.scd-ib-open body{overflow:hidden!important}
+#scd-ib{position:fixed;inset:0;z-index:2147483000;background:whitesmoke;color:#0a0a0a;display:flex;flex-direction:column;font-family:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif;font-size:14px;-webkit-font-smoothing:antialiased}
+#scd-ib[hidden]{display:none}
+#scd-ib *{box-sizing:border-box}
+#scd-ib button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;margin:0}
+#scd-ib kbd{font:500 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;padding:3px 5px;border-radius:5px;background:rgba(10,10,10,.08);margin-right:6px}
+
+#scd-ib .ib-top{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid rgba(10,10,10,.08)}
+#scd-ib .ib-brand{font-weight:500;font-size:16px;letter-spacing:-.01em;white-space:nowrap}
+#scd-ib .ib-count{font-weight:400;color:rgba(10,10,10,.5);margin-left:6px}
+#scd-ib .ib-filters{display:flex;gap:6px;flex-wrap:wrap;flex:1}
+#scd-ib .ib-filters button{font-size:13px;padding:6px 10px;border-radius:99px;background:rgba(10,10,10,.06)}
+#scd-ib .ib-filters button span{opacity:.5;margin-left:2px}
+#scd-ib .ib-filters button.on{background:#0a0a0a;color:#fff}
+#scd-ib .ib-actions{display:flex;align-items:center;gap:10px}
+#scd-ib .ib-msg{font-size:13px;color:rgba(10,10,10,.6)}
+#scd-ib .ib-msg.ok{color:#18864b}#scd-ib .ib-msg.err{color:#c0362c}
+#scd-ib .ib-save{padding:9px 14px;border-radius:10px;background:#0a0a0a;color:#fff;font-weight:500}
+#scd-ib .ib-save:disabled{opacity:.35;cursor:default}
+#scd-ib .ib-close{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:15px;color:rgba(10,10,10,.6)}
+#scd-ib .ib-close:hover{background:rgba(10,10,10,.06);color:#0a0a0a}
+
+#scd-ib .ib-main{flex:1;display:grid;grid-template-columns:380px 1fr;min-height:0}
+#scd-ib .ib-list{overflow:auto;padding:10px;border-right:1px solid rgba(10,10,10,.08)}
+#scd-ib .ib-row{display:grid;grid-template-columns:112px 1fr 18px;gap:10px;align-items:center;width:100%;text-align:left;padding:8px;border-radius:12px;margin-bottom:2px;transition:background .12s,opacity .12s}
+#scd-ib .ib-row:hover{background:rgba(10,10,10,.04)}
+#scd-ib .ib-row.cur{background:#fff;box-shadow:0 1px 0 rgba(10,10,10,.04),0 0 0 1px rgba(10,10,10,.1)}
+#scd-ib .ib-row.skip{opacity:.35}
+#scd-ib .ib-th{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#ddd;display:block}
+#scd-ib .ib-th img{width:100%;height:100%;object-fit:cover;display:block}
+#scd-ib .ib-th i{position:absolute;right:4px;bottom:4px;font-style:normal;font-size:10px;padding:2px 5px;border-radius:5px;background:rgba(10,10,10,.75);color:#fff}
+#scd-ib .ib-rt{min-width:0}
+#scd-ib .ib-rt b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:500;font-size:13px;line-height:1.3}
+#scd-ib .ib-rt small{display:block;font-size:11px;color:rgba(10,10,10,.5);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#scd-ib .ib-mark{width:18px;height:18px;border-radius:99px}
+#scd-ib .ib-row.keep .ib-mark{background:#18864b}
+#scd-ib .ib-row.keep .ib-mark:after{content:"✓";display:grid;place-items:center;height:100%;color:#fff;font-size:11px}
+#scd-ib .ib-row.skip .ib-mark:after{content:"✕";display:grid;place-items:center;height:100%;font-size:11px}
+#scd-ib .ib-empty{padding:40px 10px;text-align:center;color:rgba(10,10,10,.5)}
+
+#scd-ib .ib-stage{overflow:auto;padding:24px clamp(20px,4vw,56px);display:flex;flex-direction:column;gap:16px}
+#scd-ib.ib-none .ib-stage{visibility:hidden}
+#scd-ib .ib-player{width:100%;max-width:min(1200px,calc((100vh - 330px) * 16 / 9));aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#111;margin:0 auto}
+#scd-ib .ib-player iframe{width:100%;height:100%;border:0;display:block}
+#scd-ib .ib-info,#scd-ib .ib-cats,#scd-ib .ib-decide,#scd-ib .ib-help{width:100%;max-width:min(1200px,calc((100vh - 330px) * 16 / 9));margin:0 auto}
+#scd-ib .ib-info{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+#scd-ib .ib-title{font-size:20px;font-weight:500;letter-spacing:-.02em;line-height:1.25;margin:0 0 4px}
+#scd-ib .ib-meta{color:rgba(10,10,10,.55);font-size:13px}
+#scd-ib .ib-yt{font-size:13px;color:rgba(10,10,10,.6);white-space:nowrap;text-decoration:none}
+#scd-ib .ib-yt:hover{color:#0a0a0a}
+#scd-ib .ib-cats{display:flex;flex-wrap:wrap;gap:6px}
+#scd-ib .ib-cats button{font-size:13px;padding:7px 11px;border-radius:10px;background:#fff;border:1px solid rgba(10,10,10,.1)}
+#scd-ib .ib-cats button.on{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
+#scd-ib .ib-cats button.on kbd{background:rgba(255,255,255,.18)}
+#scd-ib .ib-decide{display:grid;grid-template-columns:1fr 2fr;gap:10px}
+#scd-ib .ib-decide button{padding:16px;border-radius:14px;font-weight:500;font-size:16px;display:flex;align-items:center;justify-content:center;gap:4px}
+#scd-ib .ib-skip{background:#fff;border:1px solid rgba(10,10,10,.12)!important}
+#scd-ib .ib-skip.on{background:#0a0a0a;color:#fff}
+#scd-ib .ib-keep{background:#18864b;color:#fff}
+#scd-ib .ib-keep kbd{background:rgba(255,255,255,.2)}
+#scd-ib .ib-keep.on{box-shadow:0 0 0 3px rgba(24,134,75,.3)}
+#scd-ib .ib-help{font-size:12px;color:rgba(10,10,10,.45);margin-top:-4px}
+
+#scd-ib .ib-login{position:absolute;inset:0;background:whitesmoke;display:grid;place-items:center;z-index:2}
+#scd-ib .ib-login[hidden]{display:none}
+#scd-ib .ib-login-box{width:min(420px,90vw)}
+#scd-ib .ib-login-box h2{font-size:24px;font-weight:500;margin:0 0 8px}
+#scd-ib .ib-login-box p{color:rgba(10,10,10,.6);margin:0 0 14px;line-height:1.45}
+#scd-ib .ib-login-box input{width:100%;padding:11px 12px;border-radius:10px;border:1px solid rgba(10,10,10,.15);font:inherit;margin-bottom:8px}
+#scd-ib .ib-login-box button{padding:11px 16px;border-radius:10px;background:#0a0a0a;color:#fff;font-weight:500}
+#scd-ib .ib-login-err{color:#c0362c!important;font-size:13px;margin-top:10px!important}
+
+@media (max-width:900px){
+  #scd-ib .ib-main{grid-template-columns:1fr;grid-template-rows:auto 1fr}
+  #scd-ib .ib-list{max-height:34vh;border-right:0;border-bottom:1px solid rgba(10,10,10,.08)}
+  #scd-ib .ib-player,#scd-ib .ib-info,#scd-ib .ib-cats,#scd-ib .ib-decide,#scd-ib .ib-help{max-width:100%}
+}
