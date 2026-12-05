@@ -500,8 +500,9 @@
     ],
     "tool": [],
     "segment": "Accounting & ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "stripe-product-keynote-how-ai-is-changing-saas-products-pric-rlwt",
