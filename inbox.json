@@ -1167,8 +1167,9 @@
     ],
     "tool": [],
     "segment": "Billing & AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "chargebee-revenue-recognition-automation-for-usage-credits-a-f7a9",
