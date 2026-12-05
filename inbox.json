@@ -2501,8 +2501,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "kraken-red-weekly-candle-8-the-open-w-follis-live-on-kraken--wuby",
@@ -2523,8 +2524,9 @@
     ],
     "tool": [],
     "segment": "Crypto",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pleo-beyond-the-numbers-londoners-on-the-craft-of-finance-od-aceb",
