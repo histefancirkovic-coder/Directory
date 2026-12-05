@@ -62,6 +62,7 @@ Open the playlist page (`youtube.com/playlist?list=…`, private playlists work 
 Every morning a GitHub Action (`.github/workflows/tracker.yml`) checks the YouTube channels of the companies in `tracker/companies.json` and puts new videos into `inbox.json` with `"status": "pending"`. The directory page doesn't show the inbox — you review it in the extension (**Inbox** button): ✓ adds a video to `works.json`, ✕ skips it, and you can change the category before saving.
 
 - **Filters** (`tracker/config.json`): Shorts are skipped, videos shorter than 10 s or longer than 5 min are skipped, and titles that look like webinars, podcasts, interviews, livestreams or events are skipped.
+- **Length, livestream and language filters** need a free YouTube Data API key: add it as the `YOUTUBE_API_KEY` repository secret. Without it those filters are off (Shorts and title filters still work). `languages` in the config keeps only videos whose audio language is listed (`[]` keeps all).
 - **Categories**: Feature launch, Announcement, Customer story, Promo, Demo, Other — guessed from the title and description. Optional: add an `ANTHROPIC_API_KEY` repository secret and Claude classifies instead (and also drops talking-head clips).
 - **Companies**: edit `tracker/companies.json` (`youtube` holds channel IDs, `"active": false` pauses one).
 - **Run now**: GitHub → Actions → Tracker → Run workflow.
