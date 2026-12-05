@@ -41,8 +41,9 @@
     ],
     "tool": [],
     "segment": "Crypto",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "payhawk-scaling-finance-at-vinted-cards-expenses-netsuite-in-xou1",
@@ -63,8 +64,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "quickbooks-how-to-get-funding-for-your-business-3-questions--taym",
