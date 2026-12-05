@@ -4135,8 +4135,9 @@
     ],
     "tool": [],
     "segment": "Accounting (AI)",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "microsoft-dynamics-365-dynamics-365-in-the-age-of-ai-jeff-te-3t-4",
