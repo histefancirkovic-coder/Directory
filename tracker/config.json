@@ -2,5 +2,8 @@
   "lookbackDays": 30,
   "minSeconds": 10,
   "maxSeconds": 300,
-  "skipShorts": true
+  "skipShorts": true,
+  "languages": [
+    "en"
+  ]
 }

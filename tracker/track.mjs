@@ -66,11 +66,36 @@ function parseFeed(xml) {
   });
 }
 
-async function videoInfo(id) {
-  const h = await get('https://www.youtube.com/watch?v=' + id);
-  if (!h) return {};
-  const len = +(h.match(/"lengthSeconds":"(\d+)"/) || [])[1] || 0;
-  return { seconds: len, live: /"isLiveContent":true/.test(h), upcoming: /"isUpcoming":true/.test(h) };
+// Durations, live status and language come from the official YouTube Data API v3
+// (free; add a YOUTUBE_API_KEY repository secret). Without a key these filters are skipped.
+const YT_KEY = process.env.YOUTUBE_API_KEY;
+const LANGS = cfg.languages || [];
+const isoSecs = d => { const m = String(d || '').match(/P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/); return m ? ((+m[1] || 0) * 86400 + (+m[2] || 0) * 3600 + (+m[3] || 0) * 60 + (+m[4] || 0)) : 0; };
+async function videoDetails(ids) {
+  const out = {};
+  if (!YT_KEY) return out;
+  for (let i = 0; i < ids.length; i += 50) {
+    const url = 'https://www.googleapis.com/youtube/v3/videos?part=contentDetails,snippet,liveStreamingDetails&id=' + ids.slice(i, i + 50).join(',') + '&key=' + YT_KEY;
+    try {
+      const r = await fetch(url);
+      if (!r.ok) { console.log('YouTube API error', r.status, (await r.text()).slice(0, 200)); break; }
+      for (const v of (await r.json()).items || []) {
+        out[v.id] = {
+          seconds: isoSecs(v.contentDetails && v.contentDetails.duration),
+          live: !!v.liveStreamingDetails || (v.snippet && v.snippet.liveBroadcastContent !== 'none'),
+          lang: (v.snippet && (v.snippet.defaultAudioLanguage || v.snippet.defaultLanguage)) || ''
+        };
+      }
+    } catch (e) { console.log('YouTube API error', e.message); break; }
+  }
+  return out;
+}
+function passes(info) {
+  if (!info) return true;
+  if (info.live) return false;
+  if (info.seconds && (info.seconds < MIN_S || info.seconds > MAX_S)) return false;
+  if (LANGS.length && info.lang && !LANGS.some(l => info.lang.toLowerCase().startsWith(l))) return false;
+  return true;
 }
 const fmt = s => s ? Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0') : '';
 
@@ -129,18 +154,26 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: 6 }, worker));
 
-// durations (watch page), then length / live filter
+// durations / live / language (needs YOUTUBE_API_KEY)
+const details = await videoDetails(candidates.map(v => v.id));
 const kept = [];
-for (let i = 0; i < candidates.length; i += 6) {
-  const batch = candidates.slice(i, i + 6);
-  const infos = await Promise.all(batch.map(v => videoInfo(v.id)));
-  batch.forEach((v, k) => {
-    const info = infos[k];
-    v.seconds = info.seconds || 0;
-    if (info.live || info.upcoming) return;
-    if (v.seconds && (v.seconds < MIN_S || v.seconds > MAX_S)) return;
-    kept.push(v);
-  });
+for (const v of candidates) {
+  const info = details[v.id];
+  v.seconds = info ? info.seconds : 0;
+  if (passes(info)) kept.push(v);
+}
+
+// pending items added before the key existed: fill in durations and drop what fails the filters
+let recheckDropped = 0;
+if (YT_KEY) {
+  const old = inbox.filter(x => x.status === 'pending' && !x.duration);
+  const det = await videoDetails(old.map(x => ytId(x.url)));
+  for (const x of old) {
+    const info = det[ytId(x.url)];
+    if (!info) continue;
+    if (passes(info)) x.duration = fmt(info.seconds);
+    else { x.status = 'filtered'; x.reviewed = today; recheckDropped++; }
+  }
 }
 
 const ai = await aiCategories(kept);
@@ -171,7 +204,8 @@ kept.forEach((v, i) => {
 });
 
 console.log(`Channels checked: ${checked}${failed.length ? ', failed: ' + failed.join(', ') : ''}`);
-console.log(`New in feeds: ${candidates.length}, after filters: ${out.length}${ai ? ' (AI classified)' : ''}`);
+console.log(`New in feeds: ${candidates.length}, after filters: ${out.length}${ai ? ' (AI classified)' : ''}${YT_KEY ? '' : ' (no YOUTUBE_API_KEY: length/language filters off)'}`);
+if (recheckDropped) console.log(`Removed ${recheckDropped} older pending videos that fail the filters`);
 out.forEach(o => console.log(`  + [${o.type[0]}] ${o.client}: ${o.title} (${o.duration})`));
 
 if (!DRY) {
