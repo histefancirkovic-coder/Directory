@@ -1099,8 +1099,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "google-incubeta-ai-boost-bites-fast-track-your-dev-tickets-vi7t",
@@ -1121,8 +1122,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-how-to-claim-your-business-in-chatgpt-with-shopify-mx7w",
