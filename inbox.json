@@ -1006,8 +1006,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "odoo-le-novita-di-odoo-20-progetti-e-pianificazione-cnn0",
@@ -1028,8 +1029,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "odoo-odoo-insider-questions-reponses-en-francais-avec-louis-lqwe",
