@@ -54,10 +54,19 @@ async function gh(path, opts = {}) {
   }
   return res.status === 404 ? null : res.json();
 }
+// Files over 1 MB come back from the contents API without content: read those raw.
+async function fileText(f, path) {
+  if (f.content && f.encoding === 'base64') return b64decodeUtf8(f.content);
+  const res = await fetch('https://api.github.com/repos/' + state.repo.trim().replace(/^\/+|\/+$/g, '') + '/contents/' + path + '?ref=main', {
+    headers: { Authorization: 'Bearer ' + state.token, Accept: 'application/vnd.github.raw', 'X-GitHub-Api-Version': '2022-11-28' }, cache: 'no-store'
+  });
+  if (!res.ok) throw new Error(res.status + ' reading ' + path);
+  return res.text();
+}
 async function loadWorks() {
   const f = await gh('contents/works.json?ref=main');
   state.sha = f.sha;
-  state.works = JSON.parse(b64decodeUtf8(f.content));
+  state.works = JSON.parse(await fileText(f, 'works.json'));
 }
 async function putFile(path, base64, message, sha) {
   return gh('contents/' + path, { method: 'PUT', body: JSON.stringify({ message, content: base64, branch: 'main', ...(sha ? { sha } : {}) }) });
@@ -400,7 +409,7 @@ const ib = { items: [], sha: null, decision: {}, cat: {}, filter: 'All' };
 
 async function loadInbox() {
   const f = await gh('contents/inbox.json?ref=main', { allow404: true });
-  ib.items = f ? JSON.parse(b64decodeUtf8(f.content)) : [];
+  ib.items = f ? JSON.parse(await fileText(f, 'inbox.json')) : [];
   ib.sha = f ? f.sha : null;
 }
 const pending = () => ib.items.filter(x => x.status === 'pending');
@@ -429,7 +438,7 @@ function renderInbox() {
     const n = c === 'All' ? list.length : list.filter(x => (ib.cat[x.id] || x.type[0]) === c).length;
     return '<button class="tag' + (c === ib.filter ? ' on' : '') + '" data-f="' + c + '">' + c + ' ' + n + '</button>';
   }).join('');
-  const shown = list.filter(x => ib.filter === 'All' || (ib.cat[x.id] || x.type[0]) === ib.filter);
+  const shown = list.filter(x => ib.filter === 'All' || (ib.cat[x.id] || x.type[0]) === ib.filter).slice(0, 40);
   const decided = Object.values(ib.decision);
   $('inboxInfo').textContent = list.length
     ? list.length + ' new videos from the companies you follow. ✓ adds to the directory, ✕ skips.'

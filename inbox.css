@@ -9,6 +9,7 @@ html.scd-ib-open,html.scd-ib-open body{overflow:hidden!important}
 #scd-ib .ib-top{display:flex;align-items:center;gap:16px;padding:12px 20px;border-bottom:1px solid rgba(10,10,10,.08)}
 #scd-ib .ib-brand{font-weight:500;font-size:16px;letter-spacing:-.01em;white-space:nowrap}
 #scd-ib .ib-count{font-weight:400;color:rgba(10,10,10,.5);margin-left:6px}
+#scd-ib .ib-company{font:inherit;font-size:13px;padding:6px 10px;border-radius:10px;border:1px solid rgba(10,10,10,.12);background:#fff;max-width:220px}
 #scd-ib .ib-filters{display:flex;gap:6px;flex-wrap:wrap;flex:1}
 #scd-ib .ib-filters button{font-size:13px;padding:6px 10px;border-radius:99px;background:rgba(10,10,10,.06)}
 #scd-ib .ib-filters button span{opacity:.5;margin-left:2px}

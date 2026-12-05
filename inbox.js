@@ -13,12 +13,13 @@
   var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Ads', 'Promo', 'Demo', 'Explainer', 'Other'];
   var SAVE_DELAY = 1200; // ms after the last decision
 
-  var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', saving: false, unsaved: 0 };
+  var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', company: '', saving: false, unsaved: 0 };
   var el = document.createElement('div');
   el.id = 'scd-ib';
   el.innerHTML =
     '<div class="ib-top">' +
       '<div class="ib-brand">Inbox <span class="ib-count"></span></div>' +
+      '<select class="ib-company" aria-label="Company"></select>' +
       '<div class="ib-filters"></div>' +
       '<div class="ib-actions"><span class="ib-msg"></span><button class="ib-save" disabled>Save</button><button class="ib-close" title="Close (Esc)">✕</button></div>' +
     '</div>' +
@@ -60,7 +61,16 @@
       return r.json();
     });
   }
-  function getFile(name) { return gh('contents/' + name + '?ref=main').then(function (f) { return { data: JSON.parse(b64dec(f.content)), sha: f.sha }; }); }
+  // files over 1 MB come back without content: read those raw
+  function getFile(name) {
+    return gh('contents/' + name + '?ref=main').then(function (f) {
+      if (f.content && f.encoding === 'base64') return { data: JSON.parse(b64dec(f.content)), sha: f.sha };
+      return fetch('https://api.github.com/repos/' + REPO + '/contents/' + name + '?ref=main', {
+        headers: { Authorization: 'Bearer ' + S.token, Accept: 'application/vnd.github.raw', 'X-GitHub-Api-Version': '2022-11-28' }, cache: 'no-store'
+      }).then(function (r) { if (!r.ok) throw new Error(r.status + ' reading ' + name); return r.json(); })
+        .then(function (data) { return { data: data, sha: f.sha }; });
+    });
+  }
   function putFile(name, data, msg, sha) { return gh('contents/' + name, { method: 'PUT', body: JSON.stringify({ message: msg, content: b64enc(JSON.stringify(data, null, 2) + '\n'), branch: 'main', sha: sha }) }); }
 
   /* ---------- helpers ---------- */
@@ -68,7 +78,8 @@
   function norm(u) { var y = ytId(u); return y ? 'yt:' + y : String(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').toLowerCase(); }
   function catOf(x) { return S.cat[x.id] || (x.type && x.type[0]) || 'Other'; }
   function pending() { return S.items.filter(function (x) { return x.status === 'pending'; }); }
-  function visible() { return pending().filter(function (x) { return S.filter === 'All' || catOf(x) === S.filter; }); }
+  function byCompany() { return pending().filter(function (x) { return !S.company || x.client === S.company; }); }
+  function visible() { return byCompany().filter(function (x) { return S.filter === 'All' || catOf(x) === S.filter; }); }
   function msg(t, kind) { var m = $('.ib-msg'); m.textContent = t || ''; m.className = 'ib-msg' + (kind ? ' ' + kind : ''); }
 
   /* ---------- load ---------- */
@@ -95,7 +106,13 @@
 
   /* ---------- render ---------- */
   function render() {
-    var p = pending(), counts = { All: p.length };
+    var all = pending(), cc = {};
+    all.forEach(function (x) { cc[x.client] = (cc[x.client] || 0) + 1; });
+    var names = Object.keys(cc).sort(function (a, b) { return a.localeCompare(b); });
+    if (S.company && !cc[S.company]) S.company = '';
+    $('.ib-company').innerHTML = '<option value="">All companies (' + all.length + ')</option>' + names.map(function (n) { return '<option' + (n === S.company ? ' selected' : '') + '></option>'; }).join('');
+    names.forEach(function (n, i) { var o = $('.ib-company').options[i + 1]; o.value = n; o.textContent = n + ' (' + cc[n] + ')'; });
+    var p = byCompany(), counts = { All: p.length };
     p.forEach(function (x) { var c = catOf(x); counts[c] = (counts[c] || 0) + 1; });
     $('.ib-filters').innerHTML = ['All'].concat(TYPES).filter(function (c) { return counts[c]; }).map(function (c) {
       return '<button data-f="' + c + '" class="' + (c === S.filter ? 'on' : '') + '">' + c + ' <span>' + counts[c] + '</span></button>';
@@ -204,6 +221,7 @@
 
   /* ---------- events ---------- */
   $('.ib-filters').onclick = function (e) { var b = e.target.closest('[data-f]'); if (!b) return; S.filter = b.getAttribute('data-f'); S.cur = 0; render(); show(); };
+  $('.ib-company').onchange = function (e) { S.company = e.target.value; S.cur = 0; render(); show(); };
   $('.ib-list').onclick = function (e) { var b = e.target.closest('[data-i]'); if (b) go(+b.getAttribute('data-i')); };
   $('.ib-cats').onclick = function (e) { var b = e.target.closest('[data-c]'); if (b) setCat(b.getAttribute('data-c')); };
   $('.ib-keep').onclick = function () { decide('keep'); };
