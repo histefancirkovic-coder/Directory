@@ -2972,5 +2972,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "deel-how-sourcegraph-uses-deels-netsuite-integration-to-scal-1-re",
+    "title": "How Sourcegraph uses Deel’s NetSuite integration to scale payroll without scaling finance",
+    "client": "Deel",
+    "url": "https://www.youtube.com/watch?v=1-ReUWHouDQ",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
