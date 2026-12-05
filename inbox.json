@@ -4089,8 +4089,9 @@
     ],
     "tool": [],
     "segment": "Accounting & close",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "quickbooks-what-is-a-business-line-of-credit-how-it-works-vzld",
