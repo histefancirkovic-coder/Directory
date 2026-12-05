@@ -33,7 +33,7 @@
     "duration": "3:11",
     "description": "",
     "type": [
-      "Feature launch"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -41,8 +41,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-build-something-real-with-chatgpt-sites-xpp1",
