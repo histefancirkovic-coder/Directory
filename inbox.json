@@ -2478,8 +2478,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "nubank-neste-natal-nubank-e-o-boticario-te-dao-mais-uma-raza-bmc9",
