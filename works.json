@@ -3536,5 +3536,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-your-dot-can-keep-work-moving-while-youre-away-a4un",
+    "title": "How your dot can keep work moving while you’re away",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=A4UNP-axGHU",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:47",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
