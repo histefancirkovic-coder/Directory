@@ -316,8 +316,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pleo-clarity-in-chaos-artist-interview-pref-x-pleo-ode-to-fi-9jco",
