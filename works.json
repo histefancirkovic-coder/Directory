@@ -2492,5 +2492,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "stampli-reducing-invoice-to-payment-time-from-20-to-2-days-w-pbvp",
+    "title": "Reducing Invoice-to-Payment Time from 20 to 2 Days with Overseas Food Trading",
+    "client": "Stampli",
+    "url": "https://www.youtube.com/watch?v=PbvP8Sni6C0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
