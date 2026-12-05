@@ -3621,5 +3621,39 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-introducing-chatgpt-for-sales-pmoj",
+    "title": "Introducing ChatGPT for Sales",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=pmOJIq7Ah00",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "0:51",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
+  },
+  {
+    "id": "openai-building-3d-video-sets-with-gpt-62-astra-tkod",
+    "title": "Building 3D video sets with GPT-6.2 Astra",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=tKoDPOrLMX0",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:23",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
