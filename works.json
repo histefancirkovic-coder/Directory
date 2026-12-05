@@ -2460,5 +2460,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "workday-devoteam-bnb-serving-customers-with-distinction-5coc",
+    "title": "Devoteam + BNB: Serving Customers with Distinction",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=5COCyLO47ic",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
