@@ -294,8 +294,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-how-clay-helps-sales-teams-win-with-codex-and-chatgpt-gniy",
