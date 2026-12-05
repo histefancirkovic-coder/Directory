@@ -3468,5 +3468,39 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-your-dot-in-chatgpt-james-qpba",
+    "title": "Meet your dot in ChatGPT | James",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=qPBaUNYN1JI",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:31",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
+  },
+  {
+    "id": "openai-meet-your-dot-in-chatgpt-keith-iy0d",
+    "title": "Meet your dot in ChatGPT | Keith",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=iy0dhn8XQgA",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:00",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
