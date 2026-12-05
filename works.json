@@ -2780,5 +2780,21 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "notion-introducing-notion-notetaker-cpgu",
+    "title": "Introducing Notion Notetaker",
+    "client": "Notion",
+    "url": "https://www.youtube.com/watch?v=cpGUz4a8W1A",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
