@@ -3882,8 +3882,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "kraken-the-open-w-follis-altcoin-massacre-live-on-kraken-pro-dyzw",
