@@ -1190,8 +1190,9 @@
     ],
     "tool": [],
     "segment": "Billing & AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "chargebee-introducing-arc-ai-agents-for-the-full-arc-of-fina-1wkb",
