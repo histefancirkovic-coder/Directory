@@ -2156,8 +2156,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "notion-how-to-use-notion-notetaker-for-meeting-notes-and-mor-exua",
