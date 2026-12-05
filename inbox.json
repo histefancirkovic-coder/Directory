@@ -2363,8 +2363,9 @@
     ],
     "tool": [],
     "segment": "Procurement",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "stripe-how-three-nonprofits-turn-donations-into-action-j6zu",
