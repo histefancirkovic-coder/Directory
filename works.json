@@ -2668,5 +2668,21 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "sap-connecting-engineering-and-erp-with-sap-rk-rosekrieger-pqla",
+    "title": "Connecting Engineering and ERP with SAP | RK Rose+Krieger",
+    "client": "SAP",
+    "url": "https://www.youtube.com/watch?v=pQLAxBkCHdM",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
