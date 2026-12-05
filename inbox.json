@@ -3790,8 +3790,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "basis-weeks-of-cas-work-done-in-30-minutes-adam-hale-of-ande-4quq",
