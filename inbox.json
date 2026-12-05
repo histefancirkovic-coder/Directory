@@ -18,8 +18,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "runway-ml-how-to-make-realistic-ai-videos-seedance-25-bok4",
@@ -40,8 +41,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "runway-ml-world-models-are-coming-for-the-physical-world-b6up",
@@ -51,7 +53,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "3:21",
     "description": "",
     "type": [
       "Interview"
@@ -84,8 +86,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "runway-ml-when-video-becomes-an-interface-inside-view-1xv_",
@@ -95,7 +98,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "3:23",
     "description": "",
     "type": [
       "Interview"
@@ -117,7 +120,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "4:38",
     "description": "",
     "type": [
       "Educational"
@@ -150,8 +153,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "heygen-how-to-create-social-media-videos-for-your-small-busi-msuz",
@@ -172,8 +176,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "vercel-should-you-panic-about-post-quantum-encryption-ptfw-e-uftd",
@@ -183,7 +188,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-05",
-    "duration": "",
+    "duration": "25:16",
     "description": "",
     "type": [
       "Interview"
@@ -216,8 +221,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "figma-sony-music-vh1-designer-breaks-down-the-psychology-beh-w-rp",
@@ -238,8 +244,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-getting-started-with-dots-hyog",
@@ -260,8 +267,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "openai-how-godaddy-scales-security-with-openai-daybreak-82q_",
@@ -271,7 +279,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "0:53",
     "description": "",
     "type": [
       "Other"
@@ -293,7 +301,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "3:27",
     "description": "",
     "type": [
       "Interview"
@@ -315,7 +323,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "3:16",
     "description": "",
     "type": [
       "Interview"
@@ -337,7 +345,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "3:14",
     "description": "",
     "type": [
       "Interview"
@@ -359,7 +367,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "1:42",
     "description": "",
     "type": [
       "Interview"
@@ -381,7 +389,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "3:40",
     "description": "",
     "type": [
       "Interview"
@@ -403,7 +411,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "1:47",
     "description": "",
     "type": [
       "Educational"
@@ -425,7 +433,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "3:10",
     "description": "",
     "type": [
       "Educational"
@@ -447,7 +455,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "4:41",
     "description": "",
     "type": [
       "Customer story"
@@ -469,7 +477,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "2:17",
     "description": "",
     "type": [
       "Educational"
@@ -491,7 +499,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "2:53",
     "description": "",
     "type": [
       "Educational"
@@ -513,7 +521,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "4:49",
     "description": "",
     "type": [
       "Educational"
@@ -546,8 +554,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "perplexity-set-up-a-teammate-to-run-your-instagram-ads-kgdp",
@@ -557,7 +566,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "0:43",
     "description": "",
     "type": [
       "Demo"
@@ -579,7 +588,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "4:15",
     "description": "",
     "type": [
       "Versus"
@@ -612,8 +621,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "canva-death-of-the-agency-model-distributed-talent-ai-the-fu-0zis",
@@ -634,8 +644,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "raycast-o-app-que-todo-usuario-de-windows-deveria-instalar-pnx4",
@@ -656,8 +667,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "miro-how-avatar-innovations-hiro-studio-made-energy-innovati-ddus",
@@ -667,7 +679,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-04",
-    "duration": "",
+    "duration": "2:30",
     "description": "",
     "type": [
       "Other"
@@ -689,7 +701,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "1:38",
     "description": "",
     "type": [
       "Other"
@@ -711,7 +723,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "1:50",
     "description": "",
     "type": [
       "Feature launch"
@@ -733,7 +745,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "1:31",
     "description": "",
     "type": [
       "Customer story"
@@ -755,7 +767,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "0:54",
     "description": "",
     "type": [
       "Demo"
@@ -777,7 +789,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "3:38",
     "description": "",
     "type": [
       "Feature launch"
@@ -810,8 +822,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "vercel-sandboxes-101-give-your-coding-agent-a-place-to-run-ryzm",
@@ -832,8 +845,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pika-fish-audio-on-pika-oqxq",
@@ -843,7 +857,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "0:20",
     "description": "",
     "type": [
       "Feature launch"
@@ -876,8 +890,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "figma-the-figma-canvas-is-now-in-chatgpt-figma-nn06",
@@ -887,7 +902,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "0:57",
     "description": "",
     "type": [
       "Other"
@@ -909,7 +924,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "1:44",
     "description": "",
     "type": [
       "Demo"
@@ -931,7 +946,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-03",
-    "duration": "",
+    "duration": "1:00",
     "description": "",
     "type": [
       "Other"
@@ -953,7 +968,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "2:51",
     "description": "",
     "type": [
       "Feature launch"
@@ -975,7 +990,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "4:03",
     "description": "",
     "type": [
       "Other"
@@ -997,7 +1012,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "1:01",
     "description": "",
     "type": [
       "Other"
@@ -1030,8 +1045,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pika-seed-audio-15-on-pika-icwa",
@@ -1041,7 +1057,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "1:17",
     "description": "",
     "type": [
       "Other"
@@ -1063,7 +1079,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "0:25",
     "description": "",
     "type": [
       "Feature launch"
@@ -1085,7 +1101,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "4:24",
     "description": "",
     "type": [
       "Interview"
@@ -1107,7 +1123,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-02",
-    "duration": "",
+    "duration": "1:50",
     "description": "",
     "type": [
       "Demo"
@@ -1140,8 +1156,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "replit-build-and-run-your-business-on-replit-2027-masterclas-xtwe",
@@ -1162,8 +1179,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "replit-replit-gives-you-freedom-to-become-self-driving-bez0",
@@ -1173,7 +1191,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-01",
-    "duration": "",
+    "duration": "1:00",
     "description": "",
     "type": [
       "Other"
@@ -1206,8 +1224,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "heygen-i-couldnt-film-so-heres-how-to-make-an-ai-avatar-for--yrwj",
@@ -1228,8 +1247,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "heygen-claude-just-became-my-video-editor-hyperframes-person-3a8o",
@@ -1250,8 +1270,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "suno-how-music-production-students-resample-and-build-tracks-jxvo",
@@ -1261,7 +1282,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-01",
-    "duration": "",
+    "duration": "4:30",
     "description": "",
     "type": [
       "Interview"
@@ -1283,7 +1304,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-01",
-    "duration": "",
+    "duration": "2:55",
     "description": "",
     "type": [
       "Feature launch"
@@ -1305,7 +1326,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-12-01",
-    "duration": "",
+    "duration": "2:07",
     "description": "",
     "type": [
       "Customer story"
@@ -1327,7 +1348,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-30",
-    "duration": "",
+    "duration": "0:31",
     "description": "",
     "type": [
       "Feature launch"
@@ -1349,7 +1370,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-30",
-    "duration": "",
+    "duration": "0:37",
     "description": "",
     "type": [
       "Feature launch"
@@ -1371,7 +1392,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-30",
-    "duration": "",
+    "duration": "12:16",
     "description": "",
     "type": [
       "Interview"
@@ -1404,8 +1425,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "granola-internet-icons-jeffrey-veen-typekit-jxzz",
@@ -1415,7 +1437,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-30",
-    "duration": "",
+    "duration": "53:17",
     "description": "",
     "type": [
       "Conference"
@@ -1437,7 +1459,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-30",
-    "duration": "",
+    "duration": "3:01",
     "description": "",
     "type": [
       "Other"
@@ -1470,8 +1492,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "higgsfield-i-made-viral-new-ai-animation-videos-using-claude-grfe",
@@ -1492,8 +1515,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "raycast-how-our-windows-engineer-uses-raycast-nann",
@@ -1514,8 +1538,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "elevenlabs-add-ai-voiceovers-to-any-video-in-minutes-x0ye",
@@ -1525,7 +1550,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-26",
-    "duration": "",
+    "duration": "4:27",
     "description": "",
     "type": [
       "Demo"
@@ -1558,8 +1583,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "synthesia-claude-motion-graphics-vs-synthesia-syren-which-is-xiov",
@@ -1580,8 +1606,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "supabase-100-postgres-tips-you-need-to-know-egcg",
@@ -1602,8 +1629,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "heygen-introducing-avatar-6-a-live-demo-of-heygens-most-life-8ced",
@@ -1624,8 +1652,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "cognition-a-stanford-student-builds-circuit-boards-with-devi-ploz",
@@ -1635,7 +1664,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-25",
-    "duration": "",
+    "duration": "1:03",
     "description": "",
     "type": [
       "Other"
@@ -1668,8 +1697,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "raycast-raycast-can-now-use-your-browser-for-you-mbz6",
@@ -1690,8 +1720,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "granola-for-context-episode-2-ft-paavan-buddhdev-granola-1sy4",
@@ -1701,7 +1732,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-25",
-    "duration": "",
+    "duration": "2:37",
     "description": "",
     "type": [
       "Interview"
@@ -1734,8 +1765,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "elevenlabs-introducing-huedini-in-elevencreative-xeet",
@@ -1745,7 +1777,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-24",
-    "duration": "",
+    "duration": "0:36",
     "description": "",
     "type": [
       "Feature launch"
@@ -1778,8 +1810,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "heygen-i-tested-heygen-avatar-6-against-4-other-ai-versions--aoa-",
@@ -1800,8 +1833,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "framer-your-website-can-do-more-framer-automations-connector-05os",
@@ -1811,7 +1845,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-24",
-    "duration": "",
+    "duration": "0:35",
     "description": "",
     "type": [
       "Other"
@@ -1844,8 +1878,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "framer-connect-your-tools-put-framers-agent-to-work-3up_",
@@ -1855,7 +1890,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-24",
-    "duration": "",
+    "duration": "0:52",
     "description": "",
     "type": [
       "Other"
@@ -1877,7 +1912,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-24",
-    "duration": "",
+    "duration": "2:25",
     "description": "",
     "type": [
       "Demo"
@@ -1899,7 +1934,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "4:29",
     "description": "",
     "type": [
       "Feature launch"
@@ -1921,7 +1956,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "0:42",
     "description": "",
     "type": [
       "Feature launch"
@@ -1943,7 +1978,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "2:44",
     "description": "",
     "type": [
       "Customer story"
@@ -1965,7 +2000,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "2:45",
     "description": "",
     "type": [
       "Customer story"
@@ -1987,7 +2022,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "46:13",
     "description": "",
     "type": [
       "Interview"
@@ -2009,7 +2044,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "3:27",
     "description": "",
     "type": [
       "Feature launch"
@@ -2031,7 +2066,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "2:05",
     "description": "",
     "type": [
       "Demo"
@@ -2053,7 +2088,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-23",
-    "duration": "",
+    "duration": "0:57",
     "description": "",
     "type": [
       "Other"
@@ -2086,8 +2121,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "elevenlabs-create-ai-characters-that-never-change-faces-full-qkva",
@@ -2108,8 +2144,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "replit-replit-missions-microsoft-ignite-replit-desktop-this--avky",
@@ -2130,8 +2167,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "replit-replit-desktop-agent-gets-its-own-desk-iwda",
@@ -2141,7 +2179,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "1:56",
     "description": "",
     "type": [
       "Customer story"
@@ -2163,7 +2201,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "1:01",
     "description": "",
     "type": [
       "Other"
@@ -2185,7 +2223,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "0:38",
     "description": "",
     "type": [
       "Ads"
@@ -2207,7 +2245,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "3:18",
     "description": "",
     "type": [
       "Feature launch"
@@ -2229,7 +2267,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "57:39",
     "description": "",
     "type": [
       "Interview"
@@ -2251,7 +2289,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "12:12",
     "description": "",
     "type": [
       "Interview"
@@ -2284,8 +2322,9 @@
     ],
     "tool": [],
     "segment": "AI agents",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "glean-how-docusign-is-scaling-enterprise-ai-unprompted-with--kios",
@@ -2295,7 +2334,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "17:08",
     "description": "",
     "type": [
       "Interview"
@@ -2317,7 +2356,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "59:26",
     "description": "",
     "type": [
       "Conference"
@@ -2339,7 +2378,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-20",
-    "duration": "",
+    "duration": "1:01",
     "description": "",
     "type": [
       "Customer story"
@@ -2372,8 +2411,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "anthropic-what-we-make-of-this-moment-will-make-this-moment-jdsf",
@@ -2383,7 +2423,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "1:12",
     "description": "",
     "type": [
       "Other"
@@ -2405,7 +2445,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "41:01",
     "description": "",
     "type": [
       "Conference"
@@ -2438,8 +2478,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "cognition-how-exa-uses-devin-bots-72jh",
@@ -2449,7 +2490,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "1:00",
     "description": "",
     "type": [
       "Customer story"
@@ -2471,7 +2512,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "4:34",
     "description": "",
     "type": [
       "Other"
@@ -2493,7 +2534,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "0:43",
     "description": "",
     "type": [
       "Feature launch"
@@ -2515,7 +2556,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "4:39",
     "description": "",
     "type": [
       "Demo"
@@ -2548,8 +2589,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "glean-behind-the-feature-how-glean-memory-works-mrhs",
@@ -2559,7 +2601,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-19",
-    "duration": "",
+    "duration": "1:29",
     "description": "",
     "type": [
       "Customer story"
@@ -2581,7 +2623,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "4:03",
     "description": "",
     "type": [
       "Feature launch"
@@ -2603,7 +2645,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "0:40",
     "description": "",
     "type": [
       "Feature launch"
@@ -2625,7 +2667,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "1:45",
     "description": "",
     "type": [
       "Feature launch"
@@ -2658,8 +2700,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "cognition-venus-williams-wants-an-edge-on-court-she-asks-dev-v0ed",
@@ -2669,7 +2712,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "0:56",
     "description": "",
     "type": [
       "Feature launch"
@@ -2691,7 +2734,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "30:52",
     "description": "",
     "type": [
       "Interview"
@@ -2713,7 +2756,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "2:31",
     "description": "",
     "type": [
       "Feature launch"
@@ -2746,8 +2789,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "raycast-introducing-raycast-mcp-control-raycast-from-claude--c7zv",
@@ -2768,8 +2812,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "miro-miro-marketplace-setup-guide-for-maximum-productivity-2lth",
@@ -2779,7 +2824,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "1:53",
     "description": "",
     "type": [
       "Demo"
@@ -2801,7 +2846,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "2:51",
     "description": "",
     "type": [
       "Feature launch"
@@ -2823,7 +2868,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "3:12",
     "description": "",
     "type": [
       "Other"
@@ -2856,8 +2901,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "cognition-bryan-johnson-x-devin-bots-one-app-for-his-whole-b-edkz",
@@ -2867,7 +2913,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "1:09",
     "description": "",
     "type": [
       "Other"
@@ -2900,8 +2946,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "suno-suno-visuals-tutorial-create-videos-for-your-music-web--5zfy",
@@ -2922,8 +2969,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "canva-inside-the-new-agent-first-startup-with-thomas-dohmke--itoc",
@@ -2944,8 +2992,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "ideogram-introducing-print-on-demand-studio-t2ck",
@@ -2955,7 +3004,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "0:41",
     "description": "",
     "type": [
       "Feature launch"
@@ -2977,7 +3026,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "1:07",
     "description": "",
     "type": [
       "Feature launch"
@@ -2999,7 +3048,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "2:10",
     "description": "",
     "type": [
       "Educational"
@@ -3021,7 +3070,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "0:44",
     "description": "",
     "type": [
       "Feature launch"
@@ -3043,7 +3092,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "0:25",
     "description": "",
     "type": [
       "Feature launch"
@@ -3076,8 +3125,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "figma-learn-3d-transform-in-figma-9u_d",
@@ -3098,8 +3148,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "harvey-meet-agents-for-outlook-in-harvey-take-control-of-you-5bms",
@@ -3109,7 +3160,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "3:08",
     "description": "",
     "type": [
       "Feature launch"
@@ -3142,8 +3193,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "figma-config-india-2026-figma-weave-what-we-keep-in-creative-znw1",
@@ -3153,7 +3205,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-14",
-    "duration": "",
+    "duration": "18:20",
     "description": "",
     "type": [
       "Conference"
@@ -3175,7 +3227,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "4:13",
     "description": "",
     "type": [
       "Feature launch"
@@ -3197,7 +3249,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "0:36",
     "description": "",
     "type": [
       "Other"
@@ -3230,8 +3282,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "intercom-how-fora-travel-hit-a-91-ai-resolution-rate-with-fi-dxzs",
@@ -3241,7 +3294,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "3:31",
     "description": "",
     "type": [
       "Customer story"
@@ -3263,7 +3316,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "3:49",
     "description": "",
     "type": [
       "Demo"
@@ -3285,7 +3338,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "2:38",
     "description": "",
     "type": [
       "Customer story"
@@ -3307,7 +3360,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:03",
     "description": "",
     "type": [
       "Feature launch"
@@ -3340,8 +3393,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "elevenlabs-introducing-dub-sync-in-elevencreative-ecuw",
@@ -3351,7 +3405,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "0:28",
     "description": "",
     "type": [
       "Feature launch"
@@ -3384,8 +3438,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "framer-introducing-image-and-shader-generation-in-framer-g9o1",
@@ -3395,7 +3450,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "0:37",
     "description": "",
     "type": [
       "Feature launch"
@@ -3428,8 +3483,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "figma-config-india-2026-designing-for-intelligent-work-insid-cmi4",
@@ -3450,8 +3506,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "figma-figma-motion-basics-spotlight-x-o7",
@@ -3461,7 +3518,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:30",
     "description": "",
     "type": [
       "Educational"
@@ -3483,7 +3540,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:44",
     "description": "",
     "type": [
       "Feature launch"
@@ -3505,7 +3562,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:49",
     "description": "",
     "type": [
       "Feature launch"
@@ -3527,7 +3584,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "2:47",
     "description": "",
     "type": [
       "Demo"
@@ -3549,7 +3606,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "1:12",
     "description": "",
     "type": [
       "Customer story"
@@ -3571,7 +3628,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "0:35",
     "description": "",
     "type": [
       "Feature launch"
@@ -3593,7 +3650,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "2:32",
     "description": "",
     "type": [
       "Feature launch"
@@ -3615,7 +3672,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "3:30",
     "description": "",
     "type": [
       "Interview"
@@ -3648,8 +3705,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "perplexity-introducing-perplexity-teammates-8s1x",
@@ -3659,7 +3717,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "1:12",
     "description": "",
     "type": [
       "Feature launch"
@@ -3681,7 +3739,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "0:38",
     "description": "",
     "type": [
       "Other"
@@ -3703,7 +3761,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "1:53",
     "description": "",
     "type": [
       "Demo"
@@ -3725,7 +3783,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "3:56",
     "description": "",
     "type": [
       "Demo"
@@ -3747,7 +3805,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "2:40",
     "description": "",
     "type": [
       "Educational"
@@ -3780,8 +3838,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "mistral-ai-studio-office-hour-btmr",
@@ -3802,8 +3861,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "supabase-this-is-a-conference-badge-lu0h",
@@ -3813,7 +3873,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "4:42",
     "description": "",
     "type": [
       "Conference"
@@ -3846,8 +3906,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "granola-internet-icons-raspberry-pis-eben-upton-duz6",
@@ -3857,7 +3918,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "50:17",
     "description": "",
     "type": [
       "Interview"
@@ -3879,7 +3940,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-05",
-    "duration": "",
+    "duration": "51:34",
     "description": "",
     "type": [
       "Conference"
@@ -8225,7 +8286,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "1:31",
     "description": "",
     "type": [
       "Other"
@@ -8247,7 +8308,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "1:54",
     "description": "",
     "type": [
       "Customer story"
@@ -8269,7 +8330,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "1:04",
     "description": "",
     "type": [
       "Demo"
@@ -8291,7 +8352,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-18",
-    "duration": "",
+    "duration": "1:08",
     "description": "",
     "type": [
       "Other"
@@ -8324,8 +8385,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "campfire-introducing-custom-dashboards-in-campfire-4wmo",
@@ -8335,7 +8397,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "1:01",
     "description": "",
     "type": [
       "Feature launch"
@@ -8357,7 +8419,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "0:16",
     "description": "",
     "type": [
       "Feature launch"
@@ -8390,8 +8452,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "qonto-entreprendre-a-plusieurs-comment-bien-sassocier-tuxi",
@@ -8412,8 +8475,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pleo-clarity-in-chaos-ode-to-finance-k6vf",
@@ -8423,7 +8487,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "1:03",
     "description": "",
     "type": [
       "Other"
@@ -8445,7 +8509,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "0:16",
     "description": "",
     "type": [
       "Other"
@@ -8467,7 +8531,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "1:36",
     "description": "",
     "type": [
       "Feature launch"
@@ -8489,7 +8553,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "2:46",
     "description": "",
     "type": [
       "Other"
@@ -8511,7 +8575,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "0:36",
     "description": "",
     "type": [
       "Other"
@@ -8533,7 +8597,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-17",
-    "duration": "",
+    "duration": "1:27",
     "description": "",
     "type": [
       "Other"
@@ -8555,7 +8619,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "0:16",
     "description": "",
     "type": [
       "Feature launch"
@@ -8588,8 +8652,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pilot-meridian-now-supports-custom-checklists-ixyt",
@@ -8599,7 +8664,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "2:01",
     "description": "",
     "type": [
       "Other"
@@ -8621,7 +8686,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "0:31",
     "description": "",
     "type": [
       "Other"
@@ -8643,7 +8708,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "1:36",
     "description": "",
     "type": [
       "Other"
@@ -8665,7 +8730,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "2:31",
     "description": "",
     "type": [
       "Customer story"
@@ -8698,8 +8763,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-how-aitm-and-trusted-infrastructure-sopm",
@@ -8720,8 +8786,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-catch-production-bugs-with-shadowre-tjsm",
@@ -8742,8 +8809,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-real-lessons-from-fighting-ach-frau-ozx9",
@@ -8764,8 +8832,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-reaching-3-billion-underbanked-thro-g7iq",
@@ -8786,8 +8855,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-designing-payment-integrations-for--0gq6",
@@ -8808,8 +8878,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-selling-on-ai-agents-what-merchants-xlse",
@@ -8830,8 +8901,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-llms-and-fintech-lessons-we-learned-by3e",
@@ -8852,8 +8924,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-designing-a-nat-free-architecture-l-uwpp",
@@ -8874,8 +8947,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-the-api-first-hangover-scaling-beyo-tbsd",
@@ -8896,8 +8970,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-intech-devcon-2026-how-we-stopped-ai-from-hallucinating-bbgm",
@@ -8918,8 +8993,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-building-an-mcp-for-fintech-coding--qm8i",
@@ -8940,8 +9016,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-what-we-learned-building-payment-or-enqq",
@@ -8962,8 +9039,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-building-a-payment-scheme-for-15-mi-kc_q",
@@ -8984,8 +9062,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "moov-fintech-devcon-2026-building-a-production-grade-risk-en-tlnr",
@@ -9006,8 +9085,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "plaid-how-sierra-gave-ai-agents-the-full-financial-picture-w-6idw",
@@ -9017,7 +9097,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-16",
-    "duration": "",
+    "duration": "1:26",
     "description": "",
     "type": [
       "Customer story"
@@ -9050,8 +9130,9 @@
     ],
     "tool": [],
     "segment": "Accounting & ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "quickbooks-quickbooks-bill-pay-spend-less-time-on-bills-free-8xhc",
@@ -9061,7 +9142,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "1:20",
     "description": "",
     "type": [
       "Other"
@@ -9094,8 +9175,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pigment-temoignage-de-sncf-gares-connexoins-p4tu",
@@ -9105,7 +9187,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "4:49",
     "description": "",
     "type": [
       "Other"
@@ -9138,8 +9220,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "pigment-partenariat-meltone-x-pigment-uitd",
@@ -9160,8 +9243,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "airwallex-heaps-normal-airwallex-customer-success-story-zs67",
@@ -9171,7 +9255,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "2:47",
     "description": "",
     "type": [
       "Customer story"
@@ -9193,7 +9277,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-13",
-    "duration": "",
+    "duration": "1:13",
     "description": "",
     "type": [
       "Customer story"
@@ -9215,7 +9299,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:17",
     "description": "",
     "type": [
       "Other"
@@ -9237,7 +9321,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "3:54",
     "description": "",
     "type": [
       "Feature launch"
@@ -9259,7 +9343,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "0:31",
     "description": "",
     "type": [
       "Customer story"
@@ -9281,7 +9365,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:29",
     "description": "",
     "type": [
       "Customer story"
@@ -9314,8 +9398,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "adyen-cross-border-expansion-and-agentic-commerce-with-adyen-jkvr",
@@ -9336,8 +9421,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-a-quick-intro-to-squaremates-_zy_",
@@ -9347,7 +9433,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "1:05",
     "description": "",
     "type": [
       "Other"
@@ -9380,8 +9466,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-build-a-performance-dashboard-with-squaremates-nsjb",
@@ -9391,7 +9478,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "2:56",
     "description": "",
     "type": [
       "Demo"
@@ -9413,7 +9500,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-12",
-    "duration": "",
+    "duration": "4:32",
     "description": "",
     "type": [
       "Customer story"
@@ -9435,7 +9522,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "3:33",
     "description": "",
     "type": [
       "Feature launch"
@@ -9457,7 +9544,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "4:59",
     "description": "",
     "type": [
       "Demo"
@@ -9479,7 +9566,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "2:01",
     "description": "",
     "type": [
       "Other"
@@ -9501,7 +9588,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "1:16",
     "description": "",
     "type": [
       "Customer story"
@@ -9523,7 +9610,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "0:35",
     "description": "",
     "type": [
       "Educational"
@@ -9545,7 +9632,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "3:05",
     "description": "",
     "type": [
       "Other"
@@ -9567,7 +9654,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "2:30",
     "description": "",
     "type": [
       "Other"
@@ -9589,7 +9676,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "2:02",
     "description": "",
     "type": [
       "Demo"
@@ -9611,7 +9698,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "1:58",
     "description": "",
     "type": [
       "Demo"
@@ -9633,7 +9720,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "2:13",
     "description": "",
     "type": [
       "Educational"
@@ -9655,7 +9742,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "2:21",
     "description": "",
     "type": [
       "Demo"
@@ -9677,7 +9764,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "1:16",
     "description": "",
     "type": [
       "Versus"
@@ -9699,7 +9786,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-11",
-    "duration": "",
+    "duration": "1:18",
     "description": "",
     "type": [
       "Educational"
@@ -9732,8 +9819,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "notion-how-candidly-uses-agents-to-update-product-docs-when--trkt",
@@ -9743,7 +9831,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "4:58",
     "description": "",
     "type": [
       "Customer story"
@@ -9765,7 +9853,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "0:31",
     "description": "",
     "type": [
       "Feature launch"
@@ -9787,7 +9875,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "3:01",
     "description": "",
     "type": [
       "Versus"
@@ -9820,8 +9908,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "numeric-real-time-data-for-accounting-teams-financial-data-p-a_gg",
@@ -9831,7 +9920,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "1:00",
     "description": "",
     "type": [
       "Other"
@@ -9853,7 +9942,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "3:39",
     "description": "",
     "type": [
       "Demo"
@@ -9886,8 +9975,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "tabs-tabs-tempo-o413",
@@ -9897,7 +9987,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "2:14",
     "description": "",
     "type": [
       "Other"
@@ -9919,7 +10009,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "2:10",
     "description": "",
     "type": [
       "Other"
@@ -9941,7 +10031,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "2:32",
     "description": "",
     "type": [
       "Other"
@@ -9963,7 +10053,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "1:52",
     "description": "",
     "type": [
       "Demo"
@@ -9985,7 +10075,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "2:44",
     "description": "",
     "type": [
       "Other"
@@ -10007,7 +10097,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "1:42",
     "description": "",
     "type": [
       "Other"
@@ -10029,7 +10119,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "3:09",
     "description": "",
     "type": [
       "Customer story"
@@ -10051,7 +10141,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "1:47",
     "description": "",
     "type": [
       "Other"
@@ -10073,7 +10163,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "3:09",
     "description": "",
     "type": [
       "Other"
@@ -10095,7 +10185,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "1:49",
     "description": "",
     "type": [
       "Other"
@@ -10117,7 +10207,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-10",
-    "duration": "",
+    "duration": "0:54",
     "description": "",
     "type": [
       "Customer story"
@@ -10150,8 +10240,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "apple-apple-pay-the-fast-easy-and-secure-way-to-pay-miuj",
@@ -10161,7 +10252,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "1:06",
     "description": "",
     "type": [
       "Other"
@@ -10183,7 +10274,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "3:18",
     "description": "",
     "type": [
       "Demo"
@@ -10205,7 +10296,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "0:57",
     "description": "",
     "type": [
       "Demo"
@@ -10227,7 +10318,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "1:05",
     "description": "",
     "type": [
       "Demo"
@@ -10249,7 +10340,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "1:01",
     "description": "",
     "type": [
       "Demo"
@@ -10282,8 +10373,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "rillet-rillet-expands-into-europe-mkgf",
@@ -10293,7 +10385,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "0:47",
     "description": "",
     "type": [
       "Customer story"
@@ -10315,7 +10407,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "1:42",
     "description": "",
     "type": [
       "Feature launch"
@@ -10348,8 +10440,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "sage-building-the-confidence-to-grow-sage-future-for-partner-ed9g",
@@ -10359,7 +10452,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "2:40",
     "description": "",
     "type": [
       "Other"
@@ -10381,7 +10474,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "1:28",
     "description": "",
     "type": [
       "Other"
@@ -10403,7 +10496,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "2:19",
     "description": "",
     "type": [
       "Customer story"
@@ -10436,8 +10529,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "chime-the-most-rewarding-time-of-year-with-chime-gkzo",
@@ -10447,7 +10541,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "0:31",
     "description": "",
     "type": [
       "Other"
@@ -10469,7 +10563,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-09",
-    "duration": "",
+    "duration": "3:35",
     "description": "",
     "type": [
       "Customer story"
@@ -10502,8 +10596,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "chime-are-travel-rewards-actually-worth-it-ft-daniel-braun-c-gjgy",
@@ -10524,8 +10619,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "apple-apple-card-apply-and-use-in-minutes-1jin",
@@ -10535,7 +10631,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "0:36",
     "description": "",
     "type": [
       "Other"
@@ -10568,8 +10664,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "microsoft-dynamics-365-get-started-with-sales-development-ag-9nts",
@@ -10590,8 +10687,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "filtered",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "coupa-navigating-internal-career-mobility-in-tech-transferab-gyxx",
@@ -10601,7 +10699,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "0:56",
     "description": "",
     "type": [
       "Feature launch"
@@ -10623,7 +10721,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "1:13",
     "description": "",
     "type": [
       "Other"
@@ -10645,7 +10743,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-06",
-    "duration": "",
+    "duration": "0:42",
     "description": "",
     "type": [
       "Other"
@@ -10667,7 +10765,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-05",
-    "duration": "",
+    "duration": "1:02",
     "description": "",
     "type": [
       "Other"
@@ -10689,7 +10787,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-05",
-    "duration": "",
+    "duration": "1:24",
     "description": "",
     "type": [
       "Other"
@@ -10711,7 +10809,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-05",
-    "duration": "",
+    "duration": "1:34",
     "description": "",
     "type": [
       "Customer story"
@@ -10733,7 +10831,7 @@
     "year": 2026,
     "added": "2026-12-05",
     "published": "2026-11-05",
-    "duration": "",
+    "duration": "1:20",
     "description": "",
     "type": [
       "Educational"
