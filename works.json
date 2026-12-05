@@ -3400,5 +3400,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-intuit-uses-openai-to-investigate-security-gaps-w-hais",
+    "title": "How Intuit uses OpenAI to investigate security gaps with NightFalcon",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=hAIsY_z8Z28",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "1:06",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
