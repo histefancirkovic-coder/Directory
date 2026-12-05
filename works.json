@@ -3587,5 +3587,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-introducing-chatgpt-for-accounting-ahmc",
+    "title": "Introducing ChatGPT for Accounting",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=AhmCKHNqhB8",
+    "year": 2026,
+    "added": "2026-12-05",
+    "duration": "0:47",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
