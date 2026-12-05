@@ -454,8 +454,9 @@
     ],
     "tool": [],
     "segment": "Tax",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "square-why-melbournes-inner-north-eats-differently-good-neig-wvae",
