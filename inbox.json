@@ -1696,8 +1696,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "apple-apple-accessibility-features-to-make-parenting-more-ac-b8vb",
