@@ -2056,7 +2056,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -2064,8 +2064,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "public-automate-deposits-to-your-portfolio-with-ai-agents-ch-x5wi",
