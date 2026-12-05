@@ -2340,8 +2340,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "coupa-from-consulting-to-software-reseller-how-acquis-built--l7p2",
