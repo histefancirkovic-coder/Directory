@@ -3284,8 +3284,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "sap-10-cloud-plm-myths-debunked-sap-integrated-product-devel-sr6l",
