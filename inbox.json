@@ -3813,8 +3813,9 @@
     ],
     "tool": [],
     "segment": "Accounting (AI)",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "adyen-my-start-at-adyen-vanessa-4mnm",
