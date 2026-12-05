@@ -2812,5 +2812,21 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "campfire-introducing-campfire-university-r2lc",
+    "title": "Introducing Campfire University",
+    "client": "Campfire",
+    "url": "https://www.youtube.com/watch?v=r2LcYseG4Gk",
+    "year": 2026,
+    "added": "2026-12-05",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
