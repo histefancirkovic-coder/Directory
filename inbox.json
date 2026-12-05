@@ -975,7 +975,7 @@
     "duration": "",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -983,8 +983,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "odoo-generation-de-leads-b2b-combiner-le-chat-en-direct-le-c-h9qj",
