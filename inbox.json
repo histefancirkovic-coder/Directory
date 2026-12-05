@@ -2846,8 +2846,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-05"
   },
   {
     "id": "deel-how-sourcegraph-uses-deels-netsuite-integration-to-scal-1-re",
