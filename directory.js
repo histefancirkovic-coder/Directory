@@ -119,41 +119,43 @@
   GROUPS.forEach(function (g) { state.sel[g.key] = {}; });
   var visible = [], lbIndex = -1;
 
-  // Sections: quick tabs over the Type filter. `always` sections show even when empty.
-  var SECTIONS = [
-    { label: 'All' },
-    { label: 'Feature launches', type: 'Feature launch', always: true },
-    { label: 'Announcements', type: 'Announcement', always: true },
-    { label: 'Customer stories', type: 'Customer story', always: true },
-    { label: 'Interviews', type: 'Interview', always: true },
-    { label: 'Conferences', type: 'Conference', always: true },
-    { label: 'Versus', type: 'Versus', always: true },
-    { label: 'Educational', type: 'Educational', always: true },
-    { label: 'Ads', type: 'Ads', always: true },
-    { label: 'Promos', type: 'Promo' },
-    { label: 'Demos', type: 'Demo' },
-    { label: 'Explainers', type: 'Explainer' },
-    { label: 'Case studies', type: 'Case study' }
+  // Filter pills, in the order of the design. Multi-select: within a group any, across groups all.
+  // `always` pills show even with 0 matches; the rest appear only when the data has them.
+  var PILLS = [
+    { k: 'type', v: 'Feature launch', label: 'Feature launches', always: true },
+    { k: 'type', v: 'Announcement', always: true },
+    { k: 'type', v: 'Customer story', always: true },
+    { k: 'type', v: 'Interview', always: true },
+    { k: 'type', v: 'Conference', always: true },
+    { k: 'type', v: 'Versus', always: true },
+    { k: 'type', v: 'Educational', always: true },
+    { k: 'type', v: 'Ads', always: true },
+    { k: 'type', v: 'Promo', always: true },
+    { k: 'type', v: 'Demo', always: true },
+    { k: 'type', v: 'Explainer' },
+    { k: 'industry', v: 'Finance', always: true },
+    { k: 'industry', v: 'Tech', always: true },
+    { k: 'industry', v: 'AI', always: true },
+    { k: 'industry', v: 'SaaS', always: true },
+    { k: 'discipline', v: '2D', always: true },
+    { k: 'discipline', v: '3D', always: true },
+    { k: 'type', v: 'Case study', always: true }
   ];
 
   root.innerHTML =
-    '<div class="scd-sections" role="tablist"></div>' +
-    '<div class="scd-toolbar"><div class="scd-row">' +
-      '<label class="scd-search">' + ICON.search + '<input type="search" placeholder="Search title, client, tag…" autocomplete="off" aria-label="Search"><kbd>/</kbd></label>' +
-      '<span class="scd-dds" style="display:contents"></span>' +
-      '<span class="scd-spacer"></span>' +
-      '<select class="scd-sort" aria-label="Sort"><option value="new">Newest</option><option value="old">Oldest</option><option value="az">A–Z</option></select>' +
-    '</div><div class="scd-active"></div></div>' +
-    '<div class="scd-meta"><span>Showing <b class="scd-shown">0</b> of <span class="scd-total">0</span></span><span class="scd-logic">Within a group: any · Across groups: all</span></div>' +
+    '<div class="scd-toolbar">' +
+      '<div class="scd-pills" role="group" aria-label="Filters"></div>' +
+      '<label class="scd-search">' + ICON.search + '<input type="search" placeholder="Search title, client, tag…" autocomplete="off" aria-label="Search"></label>' +
+    '</div>' +
     '<div class="scd-grid"><div class="scd-empty"><p>Loading…</p></div></div>';
 
   var $ = function (s) { return root.querySelector(s); };
   var grid = $('.scd-grid'), input = $('.scd-search input'), toolbar = $('.scd-toolbar');
-  $('.scd-sections').addEventListener('click', function (e) {
-    var b = e.target.closest('[data-sec]'); if (!b) return;
-    var sec = SECTIONS[+b.getAttribute('data-sec')];
-    state.sel.type = {}; if (sec.type) state.sel.type[sec.type] = 1;
-    render();
+  $('.scd-pills').addEventListener('click', function (e) {
+    var b = e.target.closest('[data-p]'); if (!b) return;
+    var i = b.getAttribute('data-p');
+    if (i === 'all') { GROUPS.forEach(function (g) { state.sel[g.key] = {}; }); render(); return; }
+    var p = PILLS[+i]; toggle(p.k, p.v);
   });
 
   fetch(dataUrl, { cache: 'no-cache' })
@@ -185,8 +187,6 @@
       if (g.key === 'client') opts.sort(function (a, b) { return a.localeCompare(b); });
       g.list = opts;
     });
-    buildDropdowns();
-    $('.scd-total').textContent = DATA.length;
     render();
     // Vimeo thumbnails via oEmbed (CORS-enabled)
     DATA.forEach(function (d) {
@@ -251,27 +251,35 @@
     return '<img src="' + esc(d.thumbnail) + '" alt="" loading="lazy" onload="' + onload + '" onerror="' + fallback + '">';
   }
 
-  function tagsHTML(d, max) {
+  function tagsHTML(d, max, noMore) {
     var all = [];
     TAG_KEYS.forEach(function (k) { d[k].forEach(function (v) { all.push([k, v]); }); });
-    var extra = all.length > max ? all.length - max : 0;
+    var extra = !noMore && all.length > max ? all.length - max : 0;
     return all.slice(0, max).map(function (t) {
       return '<button type="button" class="scd-tag' + (state.sel[t[0]][t[1]] ? ' hit' : '') + '" data-k="' + t[0] + '" data-v="' + esc(t[1]) + '">' + esc(t[1]) + '</button>';
     }).join('') + (extra ? '<span class="scd-tag more">+' + extra + '</span>' : '');
   }
 
-  function renderSections() {
-    var sel = Object.keys(state.sel.type), base = DATA.filter(function (d) { return matches(d, 'type'); });
-    $('.scd-sections').innerHTML = SECTIONS.map(function (sec, i) {
-      var n = sec.type ? base.filter(function (d) { return d.type.indexOf(sec.type) > -1; }).length : base.length;
-      if (sec.type && !n && !sec.always) return '';
-      var on = sec.type ? (sel.length === 1 && sel[0] === sec.type) : !sel.length;
-      return '<button type="button" role="tab" aria-selected="' + on + '" class="scd-sec' + (on ? ' on' : '') + '" data-sec="' + i + '">' + esc(sec.label) + '<span>' + n + '</span></button>';
-    }).join('');
+  function renderPills() {
+    var any = GROUPS.some(function (g) { return Object.keys(state.sel[g.key]).length; });
+    var html = '<button type="button" class="scd-pill' + (any ? '' : ' on') + '" data-p="all" aria-pressed="' + !any + '">All<span>' + DATA.filter(matchesQuery).length + '</span></button>';
+    PILLS.forEach(function (p, i) {
+      var n = DATA.filter(function (d) { return matches(d, p.k) && vals(d, p.k).indexOf(p.v) > -1; }).length;
+      var has = DATA.some(function (d) { return vals(d, p.k).indexOf(p.v) > -1; });
+      if (!p.always && !has) return;
+      var on = !!state.sel[p.k][p.v];
+      html += '<button type="button" class="scd-pill' + (on ? ' on' : '') + '" data-p="' + i + '" aria-pressed="' + on + '">' + esc(p.label || p.v) + '<span>' + n + '</span></button>';
+    });
+    $('.scd-pills').innerHTML = html;
+  }
+  function matchesQuery(d) {
+    var q = state.q.trim().toLowerCase(); if (!q) return true;
+    var hay = [d.title, d.client, d.source, d.year, d.description].concat(d.type, d.discipline, d.industry, d.tool).join(' ').toLowerCase();
+    return q.split(/\s+/).every(function (w) { return hay.indexOf(w) > -1; });
   }
 
   function render() {
-    renderSections();
+    renderPills();
     root.querySelectorAll('.scd-dd').forEach(function (dd) {
       var key = dd.getAttribute('data-key'), g = GROUPS.filter(function (x) { return x.key === key; })[0], s = state.sel[key];
       var base = DATA.filter(function (d) { return matches(d, key); });
@@ -283,13 +291,6 @@
       b.classList.toggle('has', count > 0); b.querySelector('.scd-n').textContent = count;
     });
 
-    var chips = '';
-    GROUPS.forEach(function (g) { Object.keys(state.sel[g.key]).forEach(function (v) {
-      chips += '<span class="scd-chip"><small>' + g.label + '</small>' + esc(v) + '<button type="button" data-k="' + g.key + '" data-v="' + esc(v) + '" aria-label="Remove ' + esc(v) + '">' + ICON.x + '</button></span>';
-    }); });
-    if (chips || state.q || Object.keys(state.sel.type).length) chips += '<button type="button" class="scd-clear">Clear all</button>';
-    $('.scd-active').innerHTML = chips;
-
     visible = DATA.filter(function (d) { return matches(d); });
     visible.sort(function (a, b) {
       if (state.sort === 'az') return a.title.localeCompare(b.title);
@@ -297,7 +298,6 @@
       var r = ka < kb ? -1 : ka > kb ? 1 : a.i - b.i;
       return state.sort === 'new' ? -r || a.i - b.i : r;
     });
-    $('.scd-shown').textContent = visible.length;
 
     if (!DATA.length) { grid.innerHTML = '<div class="scd-empty"><h3>Nothing here yet.</h3><p>New work is on its way.</p></div>'; return; }
     if (!visible.length) { grid.innerHTML = '<div class="scd-empty"><h3>Nothing matches — yet.</h3><p>Try removing a filter or searching for something broader.</p><button type="button" class="scd-clear-all">Clear filters</button></div>'; return; }
@@ -308,7 +308,7 @@
           '<div class="scd-shade"></div>' + (d.duration ? '<span class="scd-dur">' + esc(d.duration) + '</span>' : '') +
           '<span class="scd-play">' + (PLAYABLE[d.source] ? ICON.play : ICON.arrow) + '</span></div>' +
         '<div><div class="scd-title">' + esc(d.title) + '</div>' + (d.client ? '<div class="scd-client">' + esc(d.client) + '</div>' : '') + '</div>' +
-        '<div class="scd-tags">' + tagsHTML(d, 2) + '</div></article>';
+        '<div class="scd-tags">' + tagsHTML(d, 1, true) + '</div></article>';
     }).join('');
   }
   // keep the real image above the generated art
@@ -328,7 +328,6 @@
     if (e.key === 'Enter' && e.target.classList && e.target.classList.contains('scd-card')) openLB(+e.target.getAttribute('data-i'));
   });
   input.addEventListener('input', function () { state.q = input.value; render(); });
-  $('.scd-sort').addEventListener('change', function (e) { state.sort = e.target.value; render(); });
 
   // keep the sticky toolbar below the site's navbar when it is visible
   var nav = document.querySelector('.navbar.w-nav, .navbar');
