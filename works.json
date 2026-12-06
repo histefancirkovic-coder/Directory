@@ -4080,5 +4080,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-chatgpt-voice-is-now-in-finances-63pc",
+    "title": "ChatGPT Voice is now in Finances",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=63pcV4z0DwI",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:52",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
