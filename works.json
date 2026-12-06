@@ -4029,5 +4029,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-captions-in-elevencreative-teom",
+    "title": "Introducing Captions in ElevenCreative",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=tEOMPQ5xFUs",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:31",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
