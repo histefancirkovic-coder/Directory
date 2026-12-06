@@ -4012,5 +4012,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-collaborate-on-artifacts-in-claude-kja3",
+    "title": "Collaborate on artifacts in Claude",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=kJA3fQnntpY",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "2:40",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
