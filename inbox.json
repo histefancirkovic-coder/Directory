@@ -3240,8 +3240,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "elevenlabs-candid-health-automates-payer-calls-with-elevenag-92sf",
