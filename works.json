@@ -3893,5 +3893,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-elevenagents-campaign-manager-iytq",
+    "title": "Introducing ElevenAgents Campaign Manager",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=iYTqtJlfbqU",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:24",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
