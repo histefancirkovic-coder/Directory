@@ -4097,5 +4097,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-setup-the-figma-github-app-for-your-organization-9nit",
+    "title": "Setup the Figma GitHub app for your organization",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=9NItpKWsqPg",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "2:49",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
