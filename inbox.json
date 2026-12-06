@@ -2494,7 +2494,7 @@
     "duration": "1:28",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -2502,8 +2502,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-how-figma-is-building-self-serve-analytics-with-opena-44gb",
