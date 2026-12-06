@@ -3263,8 +3263,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "elevenlabs-losing-his-voice-to-als-anibal-is-preserving-it-f-a3fm",
