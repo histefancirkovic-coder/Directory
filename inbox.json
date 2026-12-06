@@ -3217,8 +3217,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "miro-6-miro-ai-features-that-save-hours-of-work-gzj4",
