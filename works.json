@@ -4233,5 +4233,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-chatgpt-enterprise-at-zendesk-putting-company-data-to-l6pz",
+    "title": "ChatGPT Enterprise at Zendesk: Putting Company Data to Work",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=L6pzlo1QvoM",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:56",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
