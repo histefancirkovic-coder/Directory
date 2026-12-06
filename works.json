@@ -3927,5 +3927,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-lifeval-measuring-ai-progress-on-the-tasks-that-matte-hjow",
+    "title": "LifeVal: Measuring AI progress on the tasks that matter in everyday life.",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=hJOwOkLHRN0",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:05",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
