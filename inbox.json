@@ -2887,14 +2887,17 @@
     "type": [
       "Other"
     ],
-    "discipline": [],
+    "discipline": [
+      "Illustration"
+    ],
     "industry": [
       "AI"
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-how-gen-uses-chatgpt-work-to-turn-data-into-decisions-oi9d",
