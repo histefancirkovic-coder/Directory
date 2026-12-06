@@ -3286,8 +3286,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-api-credits-now-in-chatgpt-pro-and-business-plans-ujmy",
