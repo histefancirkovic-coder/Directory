@@ -3194,8 +3194,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "figma-config-india-2026-the-work-has-to-leave-the-file-with--9xp_",
