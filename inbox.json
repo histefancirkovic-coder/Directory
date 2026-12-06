@@ -1581,8 +1581,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-la-cousinade-sonl",
