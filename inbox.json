@@ -1512,8 +1512,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-faster-fraud-response-for-safer-shopping-revoluts-dav--o0t",
