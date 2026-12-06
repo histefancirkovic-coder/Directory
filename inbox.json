@@ -2134,8 +2134,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-lifeval-measuring-ai-progress-on-the-tasks-that-matte-hjow",
