@@ -4199,5 +4199,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claudes-new-mobile-app-updates-are-here-skpw",
+    "title": "Claude's new mobile app updates are here",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=SkpwzfR4A1E",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "2:33",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
