@@ -1628,8 +1628,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "replit-how-a-sales-tool-built-entirely-on-replit-automated-t-2ncp",
