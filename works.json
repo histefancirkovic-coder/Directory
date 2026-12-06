@@ -3995,5 +3995,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-introducing-chatgpt-images-26-bjld",
+    "title": "Introducing ChatGPT Images 2.6",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=bJldMYfRvMQ",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:35",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
