@@ -1459,7 +1459,7 @@
     "duration": "2:43",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -1467,8 +1467,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-how-one-engineer-built-a-code-review-service-with-cod-r_sl",
