@@ -4063,5 +4063,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-gpt-image-26-faster-image-generation-with-flare-and-s-9zxc",
+    "title": "GPT-Image-2.6: Faster image generation with Flare and Sunburst",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=9ZxCOHkfn_8",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:28",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
