@@ -2249,8 +2249,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "anthropic-introducing-personal-finance-in-claude-utub",
