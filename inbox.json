@@ -1904,8 +1904,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-greg-brockman-on-how-openai-uses-frontier-models-for--vdeg",
