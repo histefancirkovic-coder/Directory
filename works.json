@@ -3859,5 +3859,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-kuken-industries-searches-70-years-of-drawings-in-min-fntz",
+    "title": "Kuken Industries searches 70 years of drawings in minutes",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=FNTz0CdqL6g",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "3:00",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
