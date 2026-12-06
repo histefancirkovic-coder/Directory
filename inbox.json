@@ -3025,7 +3025,7 @@
     "duration": "3:44",
     "description": "",
     "type": [
-      "Customer story"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -3033,8 +3033,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "anthropic-claudes-new-mobile-app-updates-are-here-skpw",
