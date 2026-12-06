@@ -4216,5 +4216,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-sfx-v3-o466",
+    "title": "Introducing SFX v3",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=O4662zuKj2A",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:46",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
