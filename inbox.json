@@ -1766,8 +1766,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "replit-why-the-layoffs-arent-about-ai-replits-michele-catast-fal9",
