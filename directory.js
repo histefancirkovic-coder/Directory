@@ -33,7 +33,7 @@
   // Filter groups. `opts` sets the preferred order; any extra values found in the data are appended automatically.
   var GROUPS = [
     { key: 'type',       label: 'Type',       opts: ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Ads', 'Promo', 'Demo', 'Explainer', 'Case study', 'Social'] },
-    { key: 'discipline', label: 'Discipline', opts: ['Logo animation', 'Web motion', '3D', '2D', 'Editing', 'Storytelling'] },
+    { key: 'discipline', label: 'Discipline', opts: ['Logo animation', 'Web motion', '3D', '2D', 'Illustration', 'Editing', 'Storytelling'] },
     { key: 'industry',   label: 'Industry',   opts: ['Finance', 'Tech', 'AI', 'SaaS'] },
     { key: 'tool',       label: 'Tool',       opts: ['After Effects', 'Lottie', 'Cavalry', 'Spline', 'Cinema 4D'] },
     { key: 'client',     label: 'Company',    opts: [] },
@@ -139,6 +139,7 @@
     { k: 'industry', v: 'SaaS', always: true },
     { k: 'discipline', v: '2D', always: true },
     { k: 'discipline', v: '3D', always: true },
+    { k: 'discipline', v: 'Illustration', always: true },
     { k: 'type', v: 'Case study', always: true }
   ];
 
