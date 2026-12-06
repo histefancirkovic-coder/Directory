@@ -2203,8 +2203,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "figma-speed-up-design-system-documentation-with-the-figma-ag-dklg",
