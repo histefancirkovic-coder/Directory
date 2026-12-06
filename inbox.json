@@ -2364,8 +2364,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "slack-slack-helps-the-national-weather-service-turn-forecast-9ndl",
