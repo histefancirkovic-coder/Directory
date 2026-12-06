@@ -3825,5 +3825,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-greg-brockman-on-how-openai-uses-frontier-models-for--vdeg",
+    "title": "Greg Brockman on how OpenAI uses frontier models for cyber defense",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=vdEGZYIvFiI",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:58",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
