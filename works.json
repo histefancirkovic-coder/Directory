@@ -3655,5 +3655,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-revoluts-lean-teams-take-on-bigger-challenges-wit-zipm",
+    "title": "How Revolut’s lean teams take on bigger challenges with OpenAI",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=ZIpm-0RczCk",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "2:43",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
