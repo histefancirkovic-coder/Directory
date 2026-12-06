@@ -3774,5 +3774,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-your-apps-have-moved-into-claude-gy1j",
+    "title": "Your apps have moved into Claude",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Gy1jSeSzAhk",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:01",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
