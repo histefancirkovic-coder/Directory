@@ -2778,8 +2778,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-coinbase-on-openai-private-intelligence-amm9",
