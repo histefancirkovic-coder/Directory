@@ -3102,8 +3102,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "elevenlabs-how-ai-is-changing-content-and-advertising-in-ind-bwyx",
