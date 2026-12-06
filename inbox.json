@@ -1881,8 +1881,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-introducing-businesses-in-chatgpt-in-beta-z9k5",
