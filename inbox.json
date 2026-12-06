@@ -1965,7 +1965,7 @@
     "duration": "3:00",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -1973,8 +1973,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "anthropic-claude-fable-52-designs-a-working-voice-assistant--vdyy",
