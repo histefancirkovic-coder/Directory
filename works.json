@@ -3757,5 +3757,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-claude-whiteboards-sheets-and-data-yewa",
+    "title": "Introducing Claude Whiteboards, Sheets, and Data",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=YewAJPawE7I",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:58",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
