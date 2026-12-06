@@ -2479,8 +2479,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-gpt-image-26-faster-image-generation-with-flare-and-s-9zxc",
