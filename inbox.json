@@ -1651,8 +1651,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "replit-2026-web-summit-recap-replit-live-kfew",
