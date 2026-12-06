@@ -3944,5 +3944,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-speed-up-design-system-documentation-with-the-figma-ag-dklg",
+    "title": "Speed up design system documentation with the Figma agent",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=DkLg3FtrQe4",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "3:20",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
