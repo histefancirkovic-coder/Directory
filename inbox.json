@@ -3301,7 +3301,7 @@
     "duration": "2:26",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -3309,8 +3309,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-why-merge-ceo-shensi-ding-stays-hands-on-with-codex-6ep8",
