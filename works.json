@@ -3876,5 +3876,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-claude-fable-52-6a1q",
+    "title": "Introducing Claude Fable 5.2",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=6a1QSJlsYpU",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:19",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
