@@ -2724,7 +2724,7 @@
     "duration": "0:52",
     "description": "",
     "type": [
-      "Other"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [
@@ -2732,8 +2732,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-glean-on-privacy-and-openai-private-intelligence-2h16",
