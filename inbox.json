@@ -2065,8 +2065,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "replit-replit-monitoring-agent-your-on-call-engineer-9kd0",
