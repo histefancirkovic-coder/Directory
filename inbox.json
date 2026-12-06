@@ -2287,7 +2287,7 @@
     "duration": "4:12",
     "description": "",
     "type": [
-      "Feature launch"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [
@@ -2295,8 +2295,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "elevenlabs-gemini-omni-flash-12-is-live-on-elevencreative-kw9y",
