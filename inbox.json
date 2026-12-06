@@ -3010,8 +3010,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "miro-claude-miro-automatically-visualize-changes-in-your-rep-v_cs",
