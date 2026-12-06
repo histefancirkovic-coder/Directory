@@ -2456,8 +2456,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "elevenlabs-flux-3-max-is-75-off-in-elevencreative-8jl5",
