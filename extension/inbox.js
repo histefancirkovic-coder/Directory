@@ -13,7 +13,7 @@
   var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Ads', 'Promo', 'Demo', 'Explainer', 'Other'];
   var SAVE_DELAY = 1200; // ms after the last decision
 
-  var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, filter: 'All', company: '', saving: false, unsaved: 0 };
+  var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, ill: {}, filter: 'All', company: '', saving: false, unsaved: 0 };
   var el = document.createElement('div');
   el.id = 'scd-ib';
   el.innerHTML =
@@ -36,7 +36,7 @@
           '<button class="ib-skip">Skip <kbd>X</kbd></button>' +
           '<button class="ib-keep">Keep <kbd>K</kbd></button>' +
         '</div>' +
-        '<p class="ib-help">Picking a category keeps the video in it and saves. ← → previous / next · U undo (before it saves) · Esc close. Click outside the video for the keys to work again.</p>' +
+        '<p class="ib-help">Picking a category keeps the video in it and saves. ← → previous / next · I Illustration tag · U undo (before it saves) · Esc close. Click outside the video for the keys to work again.</p>' +
       '</section>' +
     '</div>' +
     '<div class="ib-login" hidden>' +
@@ -76,6 +76,7 @@
   /* ---------- helpers ---------- */
   function ytId(u) { var m = String(u).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; }
   function norm(u) { var y = ytId(u); return y ? 'yt:' + y : String(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').toLowerCase(); }
+  function illOf(x) { return x.id in S.ill ? S.ill[x.id] : (x.discipline || []).indexOf('Illustration') > -1; }
   function catOf(x) { return S.cat[x.id] || (x.type && x.type[0]) || 'Other'; }
   function pending() { return S.items.filter(function (x) { return x.status === 'pending'; }); }
   function byCompany() { return pending().filter(function (x) { return !S.company || x.client === S.company; }); }
@@ -150,7 +151,8 @@
     $('.ib-meta').textContent = [x.client, x.segment, x.published || x.added, x.duration].filter(Boolean).join(' · ');
     $('.ib-yt').href = x.url;
     var c = catOf(x);
-    $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '">' + (i < 10 ? '<kbd>' + ((i + 1) % 10) + '</kbd>' : '') + t + '</button>'; }).join('');
+    $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '">' + (i < 10 ? '<kbd>' + ((i + 1) % 10) + '</kbd>' : '') + t + '</button>'; }).join('') +
+      '<span class="ib-sep"></span><button data-ill class="ib-ill' + (illOf(x) ? ' on' : '') + '" title="Adds the Illustration tag on top of the type"><kbd>I</kbd>Illustration</button>';
     var d = S.decision[x.id];
     $('.ib-keep').classList.toggle('on', d === 'keep');
     $('.ib-skip').classList.toggle('on', d === 'skip');
@@ -183,11 +185,19 @@
   var saveTimer = null;
   function scheduleSave() { clearTimeout(saveTimer); saveTimer = setTimeout(function () { if (S.saving) scheduleSave(); else save(); }, SAVE_DELAY); }
 
+  // Illustration is a tag on top of the type: toggling it keeps the video here and keeps it
+  function toggleIll() {
+    var x = visible()[S.cur]; if (!x) return;
+    S.ill[x.id] = !illOf(x);
+    if (!S.decision[x.id]) S.unsaved++;
+    S.decision[x.id] = 'keep';
+    scheduleSave(); render(); show();
+  }
   /* ---------- save ---------- */
   function save() {
     if (S.saving || !Object.keys(S.decision).length) return Promise.resolve();
     S.saving = true; render(); msg('Saving…');
-    var decision = Object.assign({}, S.decision), cats = Object.assign({}, S.cat), today = new Date().toISOString().slice(0, 10);
+    var decision = Object.assign({}, S.decision), cats = Object.assign({}, S.cat), ills = Object.assign({}, S.ill), today = new Date().toISOString().slice(0, 10);
     function attempt() {
       return Promise.all([getFile('works.json'), getFile('inbox.json')]).then(function (r) {
         var works = r[0].data, inbox = r[1].data, added = 0;
@@ -195,6 +205,7 @@
           var d = decision[x.id]; if (!d || x.status !== 'pending') return;
           var cat = cats[x.id] || (x.type && x.type[0]) || 'Other';
           x.status = d === 'keep' ? 'added' : 'skipped'; x.reviewed = today; x.type = [cat];
+          if (x.id in ills) { x.discipline = (x.discipline || []).filter(function (v) { return v !== 'Illustration'; }); if (ills[x.id]) x.discipline.push('Illustration'); }
           if (d !== 'keep' || works.some(function (w) { return norm(w.url) === norm(x.url); })) return;
           var id = x.id, n = 2; while (works.some(function (w) { return w.id === id; })) id = x.id + '-' + n++;
           var w = { id: id, title: x.title, client: x.client, url: x.url, year: x.year, added: today };
@@ -209,7 +220,7 @@
     }
     return attempt().catch(function (e) { if (e.status === 409) return attempt(); throw e; }).then(function (res) {
       var curId = (visible()[S.cur] || {}).id;
-      Object.keys(decision).forEach(function (k) { delete S.decision[k]; delete S.cat[k]; });
+      Object.keys(decision).forEach(function (k) { delete S.decision[k]; delete S.cat[k]; delete S.ill[k]; });
       S.unsaved = Object.keys(S.decision).length;
       S.items = res.inbox; S.sha = res.sha; S.saving = false;
       var v = visible(), i = v.findIndex(function (x) { return x.id === curId; });
@@ -223,7 +234,10 @@
   $('.ib-filters').onclick = function (e) { var b = e.target.closest('[data-f]'); if (!b) return; S.filter = b.getAttribute('data-f'); S.cur = 0; render(); show(); };
   $('.ib-company').onchange = function (e) { S.company = e.target.value; S.cur = 0; render(); show(); };
   $('.ib-list').onclick = function (e) { var b = e.target.closest('[data-i]'); if (b) go(+b.getAttribute('data-i')); };
-  $('.ib-cats').onclick = function (e) { var b = e.target.closest('[data-c]'); if (b) setCat(b.getAttribute('data-c')); };
+  $('.ib-cats').onclick = function (e) {
+    if (e.target.closest('[data-ill]')) return toggleIll();
+    var b = e.target.closest('[data-c]'); if (b) setCat(b.getAttribute('data-c'));
+  };
   $('.ib-keep').onclick = function () { decide('keep'); };
   $('.ib-skip').onclick = function () { decide('skip'); };
   $('.ib-save').onclick = save;
@@ -238,6 +252,7 @@
     else if (k === 'arrowright' || k === 'arrowdown' || k === 'j') { e.preventDefault(); go(S.cur + 1); }
     else if (k === 'arrowleft' || k === 'arrowup') { e.preventDefault(); go(S.cur - 1); }
     else if (k === 'u') { var x = visible()[S.cur]; if (x && S.decision[x.id]) { delete S.decision[x.id]; S.unsaved--; render(); show(); } }
+    else if (k === 'i') { e.preventDefault(); toggleIll(); }
     else if (k === 'escape') close();
     else if (/^[0-9]$/.test(k)) setCat(TYPES[k === '0' ? 9 : +k - 1]);
   });
