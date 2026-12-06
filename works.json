@@ -4046,5 +4046,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-direct-ai-voices-with-audio-tags-and-voice-change-eksv",
+    "title": "Direct AI Voices with Audio Tags and Voice Changer (Full Tutorial)",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=eKSVnRvBTXc",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "4:39",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
