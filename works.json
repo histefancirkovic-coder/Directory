@@ -3672,5 +3672,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-making-marketing-feel-local-across-40-markets-revolut-xkex",
+    "title": "Making marketing feel local across 40 markets | Revolut’s Kim Maniovich",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=xkeXefmxArU",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "2:09",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
