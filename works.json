@@ -3706,5 +3706,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-mariko-moris-world-of-radiant-light-2_z9",
+    "title": "Mariko Mori's world of radiant light",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=2_z9c-6AOSc",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:59",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
