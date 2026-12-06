@@ -1689,7 +1689,7 @@
     "duration": "1:59",
     "description": "",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -1697,8 +1697,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "openai-what-codex-unlocks-for-holiday-extras-vu3y",
