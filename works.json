@@ -3808,5 +3808,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-introducing-businesses-in-chatgpt-in-beta-z9k5",
+    "title": "Introducing Businesses in ChatGPT in beta",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Z9k5oI3Paoc",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "0:49",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
