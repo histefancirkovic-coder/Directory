@@ -4114,5 +4114,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "miro-text-prompt-to-working-prototype-in-real-time-cucx",
+    "title": "Text Prompt to Working Prototype in Real Time",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=CUcx7Xx2n1Y",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:52",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
