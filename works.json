@@ -4131,5 +4131,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-there-are-many-futures-which-do-you-want-to-build-o4d1",
+    "title": "There are many futures. Which do you want to build?",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=o4D1J1YWjhg",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:17",
+    "type": [],
+    "discipline": [
+      "Illustration"
+    ],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
