@@ -3961,5 +3961,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-personal-finance-in-claude-utub",
+    "title": "Introducing Personal Finance in Claude",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=UTubvRLX2j4",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:32",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
