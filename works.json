@@ -3740,5 +3740,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-chatgpt-images-three-ways-to-get-started-crrp",
+    "title": "ChatGPT Images: Three Ways to Get Started",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=CrrpfvbNyMw",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "2:51",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
