@@ -4148,5 +4148,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-gen-uses-chatgpt-work-to-turn-data-into-decisions-oi9d",
+    "title": "How Gen uses ChatGPT Work to turn data Into decisions | OpenAI",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Oi9DHk57KeQ",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "1:04",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
