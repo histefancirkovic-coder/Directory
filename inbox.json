@@ -2918,8 +2918,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "replit-how-clarisse-saved-her-finance-team-150-hours-a-year-iz3q",
