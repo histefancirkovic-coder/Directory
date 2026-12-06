@@ -4182,5 +4182,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "miro-claude-miro-automatically-visualize-changes-in-your-rep-v_cs",
+    "title": "Claude + Miro: Automatically Visualize Changes in Your Repo",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=V_cSO5xOlWM",
+    "year": 2026,
+    "added": "2026-12-06",
+    "duration": "3:44",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
