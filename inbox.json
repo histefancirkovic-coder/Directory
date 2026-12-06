@@ -1858,8 +1858,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-06"
   },
   {
     "id": "elevenlabs-seedream-55-is-here-everything-you-need-to-know-gl2g",
