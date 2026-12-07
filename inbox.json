@@ -1,5 +1,137 @@
 [
   {
+    "id": "google-rentokil-ai-boost-bites-build-a-due-diligence-gem-humh",
+    "title": "Rentokil: AI Boost Bites: Build a Due Diligence Gem",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=HUMhubChs_8",
+    "year": 2026,
+    "added": "2026-12-07",
+    "published": "2026-12-07",
+    "duration": "2:04",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "sap-how-aeropuertos-argentina-uses-ai-to-improve-airport-saf-vw5f",
+    "title": "How Aeropuertos Argentina Uses AI to Improve Airport Safety with SAP",
+    "client": "SAP",
+    "url": "https://www.youtube.com/watch?v=vw5fqJoD0h4",
+    "year": 2026,
+    "added": "2026-12-07",
+    "published": "2026-12-07",
+    "duration": "2:06",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-miro-spaces-setup-tutorial-consolidate-all-your-boards-dy2l",
+    "title": "Miro Spaces Setup Tutorial | Consolidate All Your Boards",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=DY2ltOcoS3s",
+    "year": 2026,
+    "added": "2026-12-07",
+    "published": "2026-12-07",
+    "duration": "3:10",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-brings-legal-work-into-your-inbox-ws0u",
+    "title": "How Harvey Brings Legal Work Into Your Inbox",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=Ws0U2KXZIO0",
+    "year": 2026,
+    "added": "2026-12-07",
+    "published": "2026-12-07",
+    "duration": "1:05",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "intercom-blueprint-roundtable-b2b-support-leaders-who-made-a-fpee",
+    "title": "Blueprint Roundtable: B2B support leaders who made AI work",
+    "client": "Intercom",
+    "url": "https://www.youtube.com/watch?v=fPEE360TASM",
+    "year": 2026,
+    "added": "2026-12-07",
+    "published": "2026-12-07",
+    "duration": "58:58",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "airwallex-heidi-customer-success-story-79ri",
+    "title": "Heidi | Customer Success Story",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=79rIFjHBxOo",
+    "year": 2026,
+    "added": "2026-12-07",
+    "published": "2026-12-06",
+    "duration": "1:57",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "openai-evolution-of-voice-agents-iuvl",
     "title": "Evolution of voice agents",
     "client": "OpenAI",
