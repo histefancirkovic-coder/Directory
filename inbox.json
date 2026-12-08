@@ -6092,8 +6092,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "anthropic-inside-shopifys-ai-strategy-with-cto-mikhail-parak-9gtc",
