@@ -5977,8 +5977,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-how-sophos-cuts-threat-response-time-by-96-with-opena-muhj",
