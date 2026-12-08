@@ -5083,5 +5083,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-work-with-your-team-in-chatgpt-space-g-9y",
+    "title": "Work with your team in ChatGPT Space",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=G-9Y2xNiDKQ",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "3:24",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
