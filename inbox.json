@@ -3640,7 +3640,7 @@
     "duration": "1:06",
     "description": "",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -3648,8 +3648,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-how-sotira-gives-unsold-inventory-a-second-life-with--c2vd",
