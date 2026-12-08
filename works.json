@@ -4828,5 +4828,39 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-ship-data-backed-websites-with-payload-figma-pott",
+    "title": "Ship data-backed websites with Payload | Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=PoTTuJ39gwA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:40",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
+  },
+  {
+    "id": "ramp-tony-stock-pro-trader-ep-3-pt-1-were-heading-to-the-nys-ypyp",
+    "title": "Tony Stock Pro Trader Ep. 3 pt. 1: We're heading to the NYSE!",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=YPYpkrTcIrA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:35",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
