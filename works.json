@@ -4624,5 +4624,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-how-an-anthropic-engineer-uses-claude-docs-skfm",
+    "title": "How an Anthropic engineer uses Claude Docs",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=SkFmiMHDN38",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:23",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
