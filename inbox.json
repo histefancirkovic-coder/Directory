@@ -3962,7 +3962,7 @@
     "duration": "0:32",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -3970,8 +3970,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "granola-made-in-the-uk-david-mellor-designs-corin-mellor-f_lc",
