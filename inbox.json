@@ -4031,7 +4031,7 @@
     "duration": "0:38",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -4039,8 +4039,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "figma-config-india-2026-what-makes-the-house-of-masaba-feel--oa3x",
