@@ -5117,5 +5117,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-code-review-is-no-longer-the-bottleneck-izxv",
+    "title": "Code review is no longer the bottleneck",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=IZXv6a78NDw",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:22",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
