@@ -5816,8 +5816,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "google-how-an-event-business-founder-gets-the-party-started--kkfn",
@@ -5838,8 +5839,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "google-how-an-iron-foundry-preserves-legacy-knowledge-with-g-erjp",
