@@ -5143,8 +5143,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "google-why-the-future-of-healthcare-is-prevention-dr-eric-to-esgq",
