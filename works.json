@@ -4556,5 +4556,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-claude-duet-fb-6",
+    "title": "Introducing Claude Duet",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Fb-68zqcSVs",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:39",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
