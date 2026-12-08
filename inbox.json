@@ -1,5 +1,533 @@
 [
   {
+    "id": "ramp-ramp-presents-bill-pay-the-west-end-musical-opwz",
+    "title": "Ramp presents Bill Pay: The West End Musical",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=opWZXuMK-JE",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "0:42",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pilot-meridians-branded-client-portal-for-client-requests-fi-bykg",
+    "title": "Meridian's branded client portal: For client requests, files uploads, and follow-through",
+    "client": "Pilot",
+    "url": "https://www.youtube.com/watch?v=bYKgaF56JGs",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "1:56",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-introducing-quickbooks-in-claude-4dns",
+    "title": "Introducing QuickBooks in Claude",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=4DnsjRq1L0Y",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "1:26",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-coffee-shop-saves-hours-on-data-cleanup-using-qui-0ryk",
+    "title": "Coffee shop saves hours on data cleanup using QuickBooks in Claude",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=0RykMRlczz0",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "1:03",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-how-redws-finance-team-closes-three-days-faster-with-b-kca9",
+    "title": "How REDW's finance team closes three days faster with Basis",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=Kca9u2SDmp4",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "1:43",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-la-z-boys-chro-is-using-ai-to-cut-friction-at-wo-9naa",
+    "title": "How La-Z-Boy’s CHRO Is Using AI to Cut Friction at Work - Future of Work",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=9nAap2AvO_w",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "6:27",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-esri-australia-streamlined-contract-management-w-0re9",
+    "title": "How Esri Australia streamlined contract management with Workday | Workday",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=0re9roK4AMQ",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "2:38",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "n26-investing-in-crypto-without-the-hype-n26-dbcp",
+    "title": "Investing in Crypto Without the Hype | N26",
+    "client": "N26",
+    "url": "https://www.youtube.com/watch?v=dbcPTjoyr8c",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "0:54",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Neobank",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-memory-and-routines-in-elevenagents-fs0q",
+    "title": "Introducing Memory and Routines in ElevenAgents",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=FS0qdw5rO4M",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "1:37",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-how-nvidia-uses-perplexity-enterprise-to-maintain-grus",
+    "title": "How NVIDIA uses Perplexity Enterprise to maintain its competitive edge | Customer story",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=GRusZv1M32M",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-08",
+    "duration": "1:55",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "netsuite-how-vatn-uses-netsuite-to-track-undersea-drone-prod-x53_",
+    "title": "How VATN Uses NetSuite to Track Undersea Drone Production Costs",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=X53_2DZwpXA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "2:08",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-episode-eight-the-translators-edge-selling-what-the--5sti",
+    "title": "Episode Eight: The Translator’s Edge: Selling What the Market Is Still Learning",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=5stiqNSU_GA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "22:12",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-switching-gears-from-wall-street-analyst-to-healthca-m_0t",
+    "title": "Switching Gears: From Wall Street Analyst to Healthcare Founder",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=M_0TKTQVflo",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "9:42",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-student-administration-agent-ai-for-higher-e-7e4v",
+    "title": "Workday Student Administration Agent: AI for Higher Education",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=7E4vzKmIlLg",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:35",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-workforce-management-agent-less-admin-work-f-qico",
+    "title": "Workday Workforce Management Agent: Less Admin Work for Frontline Teams",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=QicOipN9kBo",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "0:59",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-agents-build-govern-and-trust-ai-agents-2mls",
+    "title": "Workday Agents: Build, Govern, and Trust AI Agents",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=2MLsagFR4C4",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:11",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-procurement-agent-orchestrate-smarter-source-yzdd",
+    "title": "Workday Procurement Agent: Orchestrate Smarter Source-to-Pay",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=yZddmGdeqJE",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:08",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-faster-decisions-with-governed-answers-you-can-defen-czvd",
+    "title": "Faster Decisions with Governed Answers You Can Defend.",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=CZVdO8-1Myw",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-trusted-agent-platform-govern-every-ai-agent--0sa",
+    "title": "Workday Trusted Agent Platform: Govern Every AI Agent",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=-0sAnBgnNj0",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:03",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-agent-harness-ai-agents-that-get-real-work-d-mbty",
+    "title": "Workday Agent Harness: AI Agents That Get Real Work Done",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=mBTYml4asjI",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:00",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-self-service-agent-hr-answers-and-actions-in-w2zo",
+    "title": "Workday Self-Service Agent: HR Answers and Actions in Seconds",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=W2zOz4AhJO0",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "0:58",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "coupa-connect-coupa-to-erp-systems-and-cut-time-to-go-live-c-djsw",
+    "title": "Connect Coupa to ERP Systems and Cut Time to Go-Live - Coupa Partner Story",
+    "client": "Coupa",
+    "url": "https://www.youtube.com/watch?v=djSWgfcouDg",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:54",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Procurement",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-furtherai-builds-ai-agents-for-insurance-with-gpt-rs0m",
+    "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "1:26",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-happywan-on-pika-grwv",
+    "title": "HappyWan on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=gRWVL_zeRw8",
+    "year": 2026,
+    "added": "2026-12-08",
+    "published": "2026-12-07",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "google-rentokil-ai-boost-bites-build-a-due-diligence-gem-humh",
     "title": "Rentokil: AI Boost Bites: Build a Due Diligence Gem",
     "client": "Google",
