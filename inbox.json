@@ -79,7 +79,7 @@
     "duration": "1:05",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -87,8 +87,9 @@
     ],
     "tool": [],
     "segment": "AI agents",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "intercom-blueprint-roundtable-b2b-support-leaders-who-made-a-fpee",
