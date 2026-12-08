@@ -4284,5 +4284,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-building-the-future-of-legal-work-with-ai-legora-ceo--uofm",
+    "title": "Building the future of legal work with AI | Legora CEO Max Junestrand",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=UOfmD1fY-i8",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "3:42",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
