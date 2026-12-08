@@ -5089,7 +5089,7 @@
     "duration": "0:40",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -5097,8 +5097,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-tony-stock-pro-trader-ep-3-pt-1-were-heading-to-the-nys-ypyp",
@@ -5111,7 +5112,7 @@
     "duration": "1:35",
     "description": "",
     "type": [
-      "Interview"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -5119,8 +5120,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-ramp-product-keynote-onramp-2026-b6b4",
