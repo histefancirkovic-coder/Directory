@@ -5739,7 +5739,7 @@
     "duration": "1:21",
     "description": "",
     "type": [
-      "Interview"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -5747,8 +5747,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-code-review-is-no-longer-the-bottleneck-izxv",
