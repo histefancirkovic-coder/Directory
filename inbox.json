@@ -6207,8 +6207,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-tony-stock-pro-trader-ep-1-press-start-pjl3",
@@ -6221,7 +6222,7 @@
     "duration": "1:38",
     "description": "",
     "type": [
-      "Interview"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -6229,8 +6230,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-onramp-2026-the-smartest-minds-in-finance-eoc7",
