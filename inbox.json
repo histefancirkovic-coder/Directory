@@ -4675,7 +4675,7 @@
     "duration": "2:46",
     "description": "",
     "type": [
-      "Educational"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -4683,8 +4683,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "slack-slack-code-where-your-team-and-agents-build-together-jaal",
