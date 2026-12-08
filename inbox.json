@@ -4062,8 +4062,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "anthropic-how-factory-is-building-autonomous-software-with-c-n6fk",
