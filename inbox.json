@@ -5250,7 +5250,7 @@
     "duration": "0:51",
     "description": "",
     "type": [
-      "Announcement"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -5258,8 +5258,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "elevenlabs-introducing-instant-soundtracks-wtpi",
