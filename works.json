@@ -4352,5 +4352,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-sotira-gives-unsold-inventory-a-second-life-with--c2vd",
+    "title": "How Sotira Gives Unsold Inventory a Second Life with Codex",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=C2vdw5GSTQo",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:43",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
