@@ -3878,8 +3878,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-higgsfield-takes-ai-video-from-1-minute-to-over-10-inry",
