@@ -4292,8 +4292,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "vercel-fireside-chat-meta-superintelligence-labs-vercel-pxwl",
@@ -4314,8 +4315,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "vercel-fireside-chat-notion-vercel-lkp9",
