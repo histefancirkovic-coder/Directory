@@ -110,8 +110,9 @@
     ],
     "tool": [],
     "segment": "AI agents",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "airwallex-heidi-customer-success-story-79ri",
