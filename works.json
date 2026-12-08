@@ -5185,5 +5185,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-claude-dashboards-and-claude-motion-en0g",
+    "title": "Introducing Claude Dashboards and Claude Motion",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=en0GuyhieQk",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:22",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
