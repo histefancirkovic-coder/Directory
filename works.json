@@ -4505,5 +4505,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-eleven-realtime-a-simpler-way-to-buil-bwz8",
+    "title": "Introducing Eleven Realtime: a simpler way to build natural voice agents",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=bwZ82ef77Y8",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:12",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
