@@ -4488,5 +4488,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "google-bridge-code-and-agentic-collaboration-with-markdown-s-mvgo",
+    "title": "Bridge code and agentic collaboration with Markdown support in Docs and Drive",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=mVGozyWtgjY",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:38",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
