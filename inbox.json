@@ -4821,8 +4821,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-conversation-with-shaun-white-by-eric-glyman-skv1",
