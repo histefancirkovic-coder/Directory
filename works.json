@@ -4437,5 +4437,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-higgsfield-takes-ai-video-from-1-minute-to-over-10-inry",
+    "title": "Higgsfield takes AI video from 1 minute to over 10",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=inrYeej3Big",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:27",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
