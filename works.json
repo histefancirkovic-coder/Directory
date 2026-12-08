@@ -4522,5 +4522,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "vercel-the-third-customer-a-fireside-with-tobi-lutke-and-gui-p7ah",
+    "title": "The Third Customer: A Fireside with Tobi Lütke and Guillermo Rauch",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=p7AhQO3Y-GY",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "29:29",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
