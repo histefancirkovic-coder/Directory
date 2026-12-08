@@ -5204,7 +5204,7 @@
     "duration": "2:34",
     "description": "",
     "type": [
-      "Demo"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -5212,8 +5212,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "miro-martin-szugat-turned-an-ai-strategy-into-software-with--fmyf",
