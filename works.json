@@ -4777,5 +4777,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-shared-context-with-figma-specs-figma-wej2",
+    "title": "Shared context with Figma Specs | Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=WEJ2cZBT3PA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:41",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
