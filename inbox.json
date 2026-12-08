@@ -3855,8 +3855,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-stack-overflow-for-agents-triples-signups-with-chatgp-8fp-",
