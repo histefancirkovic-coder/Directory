@@ -6161,8 +6161,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "figma-figma-motion-build-a-better-motion-design-workflow-sho-ijto",
