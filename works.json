@@ -4743,5 +4743,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "ramp-introducing-ramp-for-canada-sili",
+    "title": "Introducing Ramp for Canada",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=siLimv2o1wY",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:39",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
