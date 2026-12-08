@@ -5253,5 +5253,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claude-for-google-workspaceTM-idjq",
+    "title": "Claude for Google Workspace™",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=idJQMJwHtyM",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:00",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
