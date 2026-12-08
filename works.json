@@ -4675,5 +4675,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "slack-slack-code-where-your-team-and-agents-build-together-jaal",
+    "title": "Slack Code: Where Your Team and Agents Build Together",
+    "client": "Slack",
+    "url": "https://www.youtube.com/watch?v=JAaL94e-rgA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:11",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
