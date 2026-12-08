@@ -4008,7 +4008,7 @@
     "duration": "2:55",
     "description": "",
     "type": [
-      "Demo"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -4016,8 +4016,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "google-bridge-code-and-agentic-collaboration-with-markdown-s-mvgo",
