@@ -4514,7 +4514,7 @@
     "duration": "2:14",
     "description": "",
     "type": [
-      "Interview"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -4522,8 +4522,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "anthropic-how-an-anthropic-engineer-uses-claude-docs-skfm",
