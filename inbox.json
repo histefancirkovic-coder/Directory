@@ -4867,8 +4867,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "elevenlabs-chroma-awards-season-2-official-launch-trailer-xvfp",
