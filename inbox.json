@@ -5350,8 +5350,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "canva-how-to-create-launch-and-learn-from-linkedin-ads-with--du5z",
