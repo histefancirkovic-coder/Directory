@@ -3533,8 +3533,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-how-legora-is-transforming-legal-work-with-openai-yjxz",
@@ -3555,8 +3556,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "canva-how-virgin-voyages-built-an-ai-powered-sales-force-tha-rah5",
