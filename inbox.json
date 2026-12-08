@@ -5043,7 +5043,7 @@
     "duration": "0:24",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -5051,8 +5051,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "figma-code-layers-collaborate-with-code-on-the-canvas-figma-umdu",
