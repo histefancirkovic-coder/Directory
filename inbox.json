@@ -4982,8 +4982,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "replit-made-on-replit-how-kelly-turned-spelling-into-a-game-hfpa",
