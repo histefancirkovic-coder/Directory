@@ -4318,5 +4318,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-getting-a-head-start-with-codex-mitchell-hashimoto-lpzq",
+    "title": "Getting a Head Start with Codex | Mitchell Hashimoto",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=lPZQrVFcz3c",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:46",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
