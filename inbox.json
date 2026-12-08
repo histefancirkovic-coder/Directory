@@ -5670,7 +5670,7 @@
     "duration": "3:24",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -5678,8 +5678,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-block-on-finding-and-fixing-security-risks-with-opena-n6k_",
