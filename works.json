@@ -4267,5 +4267,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-from-legal-bottleneck-to-business-partner-legoras-emm-m2oa",
+    "title": "From legal bottleneck to business partner | Legora’s Emma Kadri Bergström",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=M2Oa42hF67E",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "4:02",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
