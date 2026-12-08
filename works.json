@@ -4879,5 +4879,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-put-your-dot-on-call-gboz",
+    "title": "Put your dot on call",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=GBOZIRK1ujw",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:38",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
