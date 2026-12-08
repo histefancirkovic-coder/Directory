@@ -3717,8 +3717,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "replit-the-self-driving-company-anyone-can-contribute-to-the-nxdd",
