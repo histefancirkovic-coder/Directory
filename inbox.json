@@ -3740,8 +3740,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "figma-explore-shaders-and-motion-with-the-figma-agent-i-figm-bs-n",
