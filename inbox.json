@@ -5954,8 +5954,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-set-up-your-dot-in-the-chatgpt-mobile-app-p5kx",
