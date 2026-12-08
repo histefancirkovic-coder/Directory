@@ -4476,8 +4476,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-v7-cuts-costs-78-while-boosting-accuracy-with-gpt56-l-20ir",
