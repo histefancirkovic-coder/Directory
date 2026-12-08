@@ -4692,5 +4692,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "slack-introducing-slack-frontline-for-non-desk-workers-mfka",
+    "title": "Introducing Slack Frontline For Non-Desk Workers",
+    "client": "Slack",
+    "url": "https://www.youtube.com/watch?v=mFKATSZkOgA",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:22",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
