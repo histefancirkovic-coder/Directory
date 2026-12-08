@@ -5603,8 +5603,9 @@
     ],
     "tool": [],
     "segment": "CRM & GTM",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "anthropic-coding-on-the-go-with-claude-code--oh1",
