@@ -4964,5 +4964,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-gpt-live-11-has-new-voices-and-better-accents-gyo8",
+    "title": "GPT-Live-1.1 has new voices and better accents.",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=GyO8Ao7yKJc",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:41",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
