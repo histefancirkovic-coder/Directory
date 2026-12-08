@@ -4454,5 +4454,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-gpt-61-terra-is-now-in-orbit-ttuk",
+    "title": "GPT-6.1 Terra is now in orbit",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=tTuk4pGnT0A",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:32",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
