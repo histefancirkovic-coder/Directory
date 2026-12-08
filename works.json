@@ -4386,5 +4386,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-explore-shaders-and-motion-with-the-figma-agent-i-figm-bs-n",
+    "title": "Explore Shaders and Motion with the Figma agent I Figma on Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=BS-N-AM5ql4",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "5:01",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
