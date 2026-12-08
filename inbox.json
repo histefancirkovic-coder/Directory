@@ -5770,8 +5770,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "google-how-small-teams-build-big-brands-with-gemini-in-works-fsag",
