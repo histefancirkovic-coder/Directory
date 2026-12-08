@@ -3801,7 +3801,7 @@
     "duration": "7:58",
     "description": "",
     "type": [
-      "Interview"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -3809,8 +3809,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "google-whats-new-in-google-accessibility-episode-13-ll7l",
