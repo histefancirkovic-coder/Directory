@@ -4947,5 +4947,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-build-more-personal-sites-with-codex-kj_7",
+    "title": "Build more personal sites with Codex",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=KJ_7KPKlO_Q",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:21",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
