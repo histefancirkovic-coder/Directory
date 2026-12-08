@@ -4811,5 +4811,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-code-layers-collaborate-with-code-on-the-canvas-figma-umdu",
+    "title": "Code Layers: Collaborate with code on the canvas | Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=UMDUAHmhkT8",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:35",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
