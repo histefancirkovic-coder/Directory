@@ -5066,7 +5066,7 @@
     "duration": "0:35",
     "description": "",
     "type": [
-      "Customer story"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -5074,8 +5074,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "figma-ship-data-backed-websites-with-payload-figma-pott",
