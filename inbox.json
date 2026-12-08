@@ -18,8 +18,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "sap-how-aeropuertos-argentina-uses-ai-to-improve-airport-saf-vw5f",
