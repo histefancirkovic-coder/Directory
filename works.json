@@ -5236,5 +5236,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-rd-part-2-n5kt",
+    "title": "R&D Part 2",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=N5kTmoCKbe0",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:22",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
