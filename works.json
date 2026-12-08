@@ -5168,5 +5168,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-getting-started-with-claude-code-projects-omih",
+    "title": "Getting started with Claude Code Projects",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=omihvjf0A2k",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "4:33",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
