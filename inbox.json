@@ -4246,8 +4246,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "vercel-the-third-customer-a-fireside-with-tobi-lutke-and-gui-p7ah",
