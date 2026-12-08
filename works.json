@@ -4794,5 +4794,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-more-control-over-your-design-systems-figma-thxr",
+    "title": "More control over your design systems | Figma",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=ThXrNXxpS-o",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:24",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
