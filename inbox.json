@@ -4261,7 +4261,7 @@
     "duration": "29:29",
     "description": "",
     "type": [
-      "Interview"
+      "Conference"
     ],
     "discipline": [],
     "industry": [
@@ -4269,8 +4269,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "vercel-fast-ai-panel-a-conversation-with-cerebras-typesafe-a-vol-",
