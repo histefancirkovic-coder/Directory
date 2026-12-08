@@ -4658,5 +4658,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "slack-perplexity-builds-computer-in-slack-developer-story-mxbw",
+    "title": "Perplexity builds “Computer” in Slack | Developer Story",
+    "client": "Slack",
+    "url": "https://www.youtube.com/watch?v=MXBWWkBzCtM",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:46",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
