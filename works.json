@@ -4896,5 +4896,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-teams-can-automate-recurring-tasks-with-chatgpt-omxe",
+    "title": "How teams can automate recurring tasks with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=OMxEUdIgsQc",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:34",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
