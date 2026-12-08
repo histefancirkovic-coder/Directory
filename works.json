@@ -4930,5 +4930,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-instant-soundtracks-wtpi",
+    "title": "Introducing Instant Soundtracks",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=WtPiZ0ym13k",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:31",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
