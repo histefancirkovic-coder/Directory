@@ -6360,7 +6360,7 @@
     "duration": "1:00",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -6368,8 +6368,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-onramp-keynote-in-99-seconds-negq",
