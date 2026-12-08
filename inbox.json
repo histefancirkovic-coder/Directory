@@ -5580,8 +5580,9 @@
     ],
     "tool": [],
     "segment": "CRM & GTM",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "attio-introducing-the-architecture-for-agentic-revenue-6qqw",
