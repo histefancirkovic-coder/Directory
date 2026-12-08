@@ -41,8 +41,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "miro-miro-spaces-setup-tutorial-consolidate-all-your-boards-dy2l",
