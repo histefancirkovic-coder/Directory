@@ -5151,5 +5151,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-how-oracle-uses-codex-to-help-business-users-get-answ-ju-j",
+    "title": "How Oracle Uses Codex to Help Business Users Get Answers",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Ju-JyxDgV7g",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:10",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
