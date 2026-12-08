@@ -3893,7 +3893,7 @@
     "duration": "1:27",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -3901,8 +3901,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-how-sullivan-cromwell-builds-legal-tools-with-codex-o-creh",
