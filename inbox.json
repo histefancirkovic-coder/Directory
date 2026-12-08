@@ -3993,8 +3993,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "canva-how-to-develop-a-meta-catalog-product-video-in-canva-gqad",
