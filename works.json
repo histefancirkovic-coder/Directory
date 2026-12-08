@@ -4726,5 +4726,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "ramp-from-construction-to-tokens-new-on-ramp-q3-2026-9y38",
+    "title": "From construction to tokens | New on Ramp | Q3 2026",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=9y38ooAbWx8",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:49",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
