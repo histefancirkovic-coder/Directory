@@ -3755,7 +3755,7 @@
     "duration": "5:01",
     "description": "",
     "type": [
-      "Interview"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -3763,8 +3763,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "elevenlabs-mati-staniszewski-on-voice-ai-in-india-elevenlabs-hy5x",
