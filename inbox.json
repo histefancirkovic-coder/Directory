@@ -5511,8 +5511,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "elevenlabs-how-india-is-putting-voice-ai-agents-into-product-nxpe",
