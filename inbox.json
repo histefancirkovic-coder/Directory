@@ -3824,7 +3824,7 @@
     "duration": "7:58",
     "description": "",
     "type": [
-      "Interview"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -3832,8 +3832,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-amp-puts-ai-agents-to-work-beyond-code-with-openai-mo-zuyb",
