@@ -133,8 +133,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-evolution-of-voice-agents-iuvl",
