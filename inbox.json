@@ -5724,8 +5724,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-tony-stock-pro-trader-ep-2-getting-snaked--tkj",
