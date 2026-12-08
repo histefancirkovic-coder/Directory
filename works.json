@@ -4335,5 +4335,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-from-ideas-to-prototypes-with-codex-shopifys-mikhail--cflb",
+    "title": "From Ideas to Prototypes with Codex | Shopify’s Mikhail Parakhin",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=cflbzHRvGvg",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "1:06",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
