@@ -4760,5 +4760,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-cooking-with-codex-ep-1-dqht",
+    "title": "Cooking with Codex: Ep. 1",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=DQHtmW9ZlIs",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "9:08",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
