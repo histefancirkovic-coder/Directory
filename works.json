@@ -4607,5 +4607,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "granola-for-context-episode-1-ft-max-tatton-brown-orbit-zdqu",
+    "title": "For Context: Episode 1 (ft. Max Tatton-Brown, Orbit)",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=ZdQuA1xqPrg",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "2:14",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
