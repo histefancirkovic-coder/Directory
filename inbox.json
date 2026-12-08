@@ -5442,8 +5442,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "miro-miro-ai-features-that-save-hours-of-work--i6o",
@@ -5464,8 +5465,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "elevenlabs-how-razorpay-and-cars24-became-ai-native-companie-wrhe",
