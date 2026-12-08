@@ -4537,7 +4537,7 @@
     "duration": "1:23",
     "description": "",
     "type": [
-      "Customer story"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -4545,8 +4545,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-serving-clients-with-efficiency-accountant-spotlight-da-eg3x",
