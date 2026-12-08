@@ -4422,7 +4422,7 @@
     "duration": "1:58",
     "description": "",
     "type": [
-      "Other"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -4430,8 +4430,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-introducing-ramp-for-accounting-firms-9hqx",
