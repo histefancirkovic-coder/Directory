@@ -4698,7 +4698,7 @@
     "duration": "2:11",
     "description": "",
     "type": [
-      "Educational"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -4706,8 +4706,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "slack-introducing-slack-frontline-for-non-desk-workers-mfka",
