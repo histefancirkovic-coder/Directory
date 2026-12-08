@@ -3502,7 +3502,7 @@
     "duration": "3:42",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -3510,8 +3510,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "openai-faster-contract-review-broader-legal-analysis-legoras-z-wz",
