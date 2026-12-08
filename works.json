@@ -5032,5 +5032,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-recast-in-elevencreative-ivml",
+    "title": "Introducing Recast in ElevenCreative",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=iVml2v458AQ",
+    "year": 2026,
+    "added": "2026-12-08",
+    "duration": "0:32",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
