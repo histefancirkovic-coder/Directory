@@ -4591,8 +4591,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-08"
   },
   {
     "id": "ramp-hingham-institution-for-savings-saved-150k-with-one-pla-gfyp",
