@@ -302,7 +302,7 @@ async function checkSites() {
           const label = ent((blk.match(/aria-label="([^"]*)"/) || [])[1]);
           const ps = [...blk.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1]));
           const img = (blk.match(/<img[^>]+src="([^"]+)"/) || [])[1];
-          const name = (ps[0] || label).replace(/\s*\((pre-seed|seed|series [a-h]|yc[^)]*)\)\s*$/i, '');
+          const name = (ps[0] || label).replace(/^case study\s+/i, '').replace(/\s*\((pre-seed|seed|series [a-h]|yc[^)]*)\)\s*$/i, '');
           const xid = (url.match(/status\/(\d+)/) || [])[1];
           const published = xid ? new Date(Number((BigInt(xid) >> 22n) + 1288834974657n)).toISOString().slice(0, 10) : '';
           links.set(normUrl(url), { url, title: name + (ps[1] ? ' – ' + ps[1] : ''), description: ps[1] || '', thumbnail: img ? abs(img, page) : '', published, card: true });
