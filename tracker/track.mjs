@@ -30,6 +30,12 @@ const companies = read('tracker/companies.json', []);
 const works = read('works.json', []);
 const inbox = read('inbox.json', []);
 const seen = read('tracker/seen.json', {});
+// state.backfilled: YouTube channels whose last year of uploads has already been pulled in.
+// A channel added to companies.json later gets that backfill automatically on its first run.
+// state.pages: case-study / work URLs already taken from studio websites (never re-added).
+const state = read('tracker/state.json', { backfilled: {}, pages: {} });
+state.backfilled = state.backfilled || {}; state.pages = state.pages || {};
+const NEW_CHANNEL_DAYS = cfg.newChannelBackfillDays || 365;
 
 const ytId = u => (String(u).match(/(?:v=|youtu\.be\/|shorts\/|embed\/)([\w-]{11})/) || [])[1];
 const known = new Set([...works, ...inbox].map(w => ytId(w.url)).filter(Boolean));
@@ -153,10 +159,12 @@ function wanted(c) {
 }
 async function listUploads(channelId, sinceIso) {
   const out = [];
+  if (!YT_KEY) return null;
   let token = '';
   for (let page = 0; page < 60; page++) {
     const url = 'https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails&maxResults=50&playlistId=UU' + channelId.slice(2) + (token ? '&pageToken=' + token : '') + '&key=' + YT_KEY;
-    const r = await fetch(url);
+    let r;
+    try { r = await fetch(url); } catch (e) { console.log('Uploads list failed for', channelId, e.message); return null; }
     if (!r.ok) { console.log('Uploads list failed for', channelId, r.status, (await r.text()).slice(0, 160)); break; }
     const j = await r.json();
     let older = false;
@@ -171,6 +179,161 @@ async function listUploads(channelId, sinceIso) {
     token = j.nextPageToken;
   }
   return out;
+}
+
+/* ---------- studio websites: case studies and work pages ---------- */
+// companies.json entries can have "site": { "kind": ..., "index": [urls], "match": "regex for paths" }
+//   kind "links":  every link on the index pages whose path matches → one case study each (title, text, image from the page)
+//   kind "anyway": Anyway Studio's /works grid (Vimeo videos) plus links matching "match"
+//   kind "cards":  a grid of cards linking out (Skale: X posts, client pages); title and text from the card
+// The first run takes everything that is listed; later runs only what is new.
+const normUrl = u => {
+  const s = String(u || '');
+  const y = ytId(s); if (y) return 'yt:' + y;
+  const v = s.match(/vimeo\.com\/(?:video\/)?(\d+)/); if (v) return 'vm:' + v[1];
+  const x = s.match(/(?:x|twitter)\.com\/\w+\/status\/(\d+)/); if (x) return 'x:' + x[1];
+  return s.replace(/^https?:\/\/(www\.)?/, '').replace(/[?#].*$/, '').replace(/\/$/, '').toLowerCase();
+};
+const knownUrls = new Set([...works, ...inbox].map(w => normUrl(w.url)));
+const ent = s => unxml(String(s || '').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([\da-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16))).replace(/&nbsp;/g, ' ').replace(/&rsquo;|&#8217;/g, '’').replace(/&ndash;|&#8211;/g, '–').replace(/&mdash;|&#8212;/g, '—')).replace(/\s+/g, ' ').trim();
+const strip = s => ent(String(s || '').replace(/<[^>]+>/g, ' '));
+const meta = (h, k) => { const m = h.match(new RegExp('<meta[^>]+(?:property|name)=["\']' + k + '["\'][^>]*content=["\']([^"\']*)', 'i')) || h.match(new RegExp('<meta[^>]+content=["\']([^"\']*)["\'][^>]*(?:property|name)=["\']' + k + '["\']', 'i')); return m ? ent(m[1]) : ''; };
+const abs = (u, base) => { try { return new URL(ent(u).replace(/\\\//g, '/'), base).href; } catch (e) { return ''; } };
+const yearFrom = s => { const m = String(s || '').match(/\/(?:uploads|storage\/uploads)\/(20\d\d)\/(\d\d)\//); return m ? { year: +m[1], published: m[1] + '-' + m[2] + '-01' } : null; };
+function cleanTitle(t, studio) {
+  let s = ent(t);
+  const parts = s.split(/\s+[|–—-]\s+/).map(x => x.trim()).filter(Boolean);
+  const sn = studio.toLowerCase().replace(/^studio\s+/, '');
+  const keep = parts.filter(x => !x.toLowerCase().includes(sn) && !/^(case stud(y|ies)|work|portfolio)$/i.test(x));
+  if (keep.length) s = keep.slice(0, 2).join(' – ');
+  return s.replace(/^case stud(y|ies)\s*[:|–-]\s*/i, '').trim();
+}
+const siteSeen = (key, url) => knownUrls.has(key) || state.pages[key] || state.pages[normUrl(url)];
+
+const slugTitle = url => { const p = new URL(url).pathname.replace(/\/$/, '').split('/').pop(); return p.replace(/-/g, ' ').replace(/\b\w/g, m => m.toUpperCase()); };
+async function casePage(url, c, base = {}) {
+  const h = await get(url);
+  if (!h) return null;
+  let raw = meta(h, 'og:title') || strip((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1]);
+  let title = raw && raw !== base.title ? cleanTitle(raw, c.name) : slugTitle(url);
+  let desc = meta(h, 'og:description') || meta(h, 'description');
+  if (desc && desc === base.desc) desc = '';
+  const h1 = strip((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]);
+  if (!desc || /creates bespoke identities|^Studio Dumbar/i.test(desc)) desc = h1 && h1 !== title ? h1 : '';
+  if (desc.toLowerCase().startsWith(title.toLowerCase() + ' ')) desc = desc.slice(title.length).replace(/^\s*[-–—|:]\s*/, '');
+  let img = meta(h, 'og:image') || base.card_img || '';
+  if (!img) { const m = h.match(/(?:src|srcset|content)=["']([^"' ]+\.(?:jpe?g|png|webp))/i) || h.match(/(https?:\\?\/\\?\/[^"' ]+\/media\/pages\/[^"' ]+\.(?:jpe?g|png|webp))/i); if (m) img = m[1]; }
+  img = img ? abs(img, url) : '';
+  if (!/\.(jpe?g|png|webp|gif|avif)(\?|$)/i.test(img)) img = '';
+  const yp = yearFrom(img) || yearFrom(h.match(/\/(?:uploads|storage\/uploads)\/20\d\d\/\d\d\//) || '');
+  return { title, description: desc.slice(0, 300), thumbnail: img, ...(yp || {}) };
+}
+
+async function vimeoInfo(id) {
+  try {
+    const r = await fetch('https://vimeo.com/api/oembed.json?url=' + encodeURIComponent('https://vimeo.com/' + id));
+    if (!r.ok) return null;
+    const j = await r.json();
+    return { seconds: +j.duration || 0, published: (j.upload_date || '').slice(0, 10), thumbnail: j.thumbnail_url || '', title: j.title || '' };
+  } catch (e) { return null; }
+}
+
+function siteItem(c, o) {
+  const slug = (c.name + '-' + o.title).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-').slice(0, 60);
+  const key = normUrl(o.url);
+  return {
+    id: slug + '-' + key.replace(/[^a-z0-9]/g, '').slice(-4),
+    title: o.title, client: c.name, url: o.url,
+    year: o.year || (o.published ? +o.published.slice(0, 4) : null),
+    added: today, published: o.published || '',
+    duration: o.seconds ? fmt(o.seconds) : '',
+    description: o.description || '',
+    thumbnail: o.thumbnail || '',
+    type: [o.type || 'Case study'], discipline: [], industry: c.industry || [], tool: [],
+    segment: c.segment, status: 'pending', via: 'tracker'
+  };
+}
+
+async function pool(items, n, fn) {
+  const out = []; let i = 0;
+  await Promise.all(Array.from({ length: n }, async () => { while (i < items.length) { const k = i++; out[k] = await fn(items[k]); } }));
+  return out;
+}
+
+async function checkSites() {
+  const found = [];
+  for (const c of companies.filter(x => x.active !== false && x.site)) {
+    const S = c.site, pages = [].concat(S.index || []);
+    const re = S.match ? new RegExp(S.match, 'i') : null;
+    const exclude = new Set((S.exclude || []).map(x => x.toLowerCase()));
+    const links = new Map();   // url -> extra fields
+    let ok = 0, base = {};
+    for (const page of pages) {
+      const h = await get(page);
+      if (!h) { console.log(`Site failed: ${c.name} ${page}`); continue; }
+      if (!ok) base = { title: meta(h, 'og:title') || strip((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1]), desc: meta(h, 'og:description') || meta(h, 'description') };
+      ok++;
+      if (re) for (const m of h.matchAll(/href=["']([^"'#]+)["']/gi)) {
+        const u = abs(m[1], page); if (!u) continue;
+        let path; try { const U = new URL(u); if (U.hostname.replace(/^www\./, '') !== new URL(page).hostname.replace(/^www\./, '')) continue; path = U.pathname; } catch (e) { continue; }
+        if (!re.test(path) || exclude.has(path.replace(/\/$/, '').toLowerCase())) continue;
+        const clean = u.replace(/[?#].*$/, '');
+        // the card's own image on the index page (used when the case page has no og:image)
+        let after = h.slice(m.index + m[0].length, m.index + 2500); const nx = after.search(/href=/i); if (nx > 0) after = after.slice(0, nx);
+        const ci = (after.match(/(?:poster|data-src|src|srcset)=["']([^"' ]+\.(?:jpe?g|png|webp|avif)[^"' ]*)/i) || [])[1];
+        const prev = links.get(normUrl(clean));
+        if (!prev) links.set(normUrl(clean), { url: clean, card_img: ci ? abs(ci, page) : '' });
+        else if (!prev.card_img && ci) prev.card_img = abs(ci, page);
+      }
+      if (S.kind === 'anyway') {
+        for (const blk of h.split(/class="video-item /).slice(1)) {
+          const vid = (blk.match(/data-video-src="[^"]*vimeo\.com\/video\/(\d+)/) || [])[1];
+          const title = ent((blk.match(/data-title="([^"]*)"/) || [])[1]);
+          if (!vid || !title) continue;
+          const img = (blk.match(/<img[^>]+src="([^"]+)"/) || [])[1];
+          links.set('vm:' + vid, { url: 'https://vimeo.com/' + vid, title, thumbnail: img ? abs(img, page) : '', video: vid });
+        }
+      }
+      if (S.kind === 'cards') {
+        for (const blk of h.split(/<div class="card-in/).slice(1)) {
+          const href = (blk.match(/<a[^>]+href="([^"]+)"/) || [])[1];
+          if (!href) continue;
+          const url = abs(href, page);
+          const label = ent((blk.match(/aria-label="([^"]*)"/) || [])[1]);
+          const ps = [...blk.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1]));
+          const img = (blk.match(/<img[^>]+src="([^"]+)"/) || [])[1];
+          const name = (ps[0] || label).replace(/\s*\((pre-seed|seed|series [a-h]|yc[^)]*)\)\s*$/i, '');
+          const xid = (url.match(/status\/(\d+)/) || [])[1];
+          const published = xid ? new Date(Number((BigInt(xid) >> 22n) + 1288834974657n)).toISOString().slice(0, 10) : '';
+          links.set(normUrl(url), { url, title: name + (ps[1] ? ' – ' + ps[1] : ''), description: ps[1] || '', thumbnail: img ? abs(img, page) : '', published, card: true });
+        }
+      }
+    }
+    if (!ok) continue;
+    const fresh = [...links.entries()].filter(([k, o]) => !siteSeen(k, o.url));
+    const items = await pool(fresh, 4, async ([k, o]) => {
+      let d = { ...o };
+      if (o.video) {
+        const vi = await vimeoInfo(o.video);
+        if (vi) d = { ...d, seconds: vi.seconds, published: vi.published, thumbnail: d.thumbnail || vi.thumbnail };
+        d.type = ruleCategory({ title: d.title, description: '' });
+        if (d.type === 'Other') d.type = 'Promo';
+      } else if (o.card) {
+        d.type = ruleCategory({ title: d.title, description: d.description || '' });
+        if (d.type === 'Other' || d.type === 'Customer story') d.type = 'Feature launch';
+      } else {
+        const p = await casePage(o.url, c, { ...base, card_img: o.card_img });
+        if (!p || !p.title) return null;
+        d = { ...d, ...p, type: 'Case study' }; delete d.card_img;
+      }
+      state.pages[k] = today;
+      return siteItem(c, d);
+    });
+    const got = items.filter(Boolean);
+    console.log(`Site ${c.name}: ${links.size} listed, ${fresh.length} new, ${got.length} added`);
+    found.push(...got);
+  }
+  return found;
 }
 
 /* ---------- run ---------- */
@@ -189,9 +352,13 @@ if (BACKFILL.length) {
 async function worker() {
   while (queue.length) {
     const { c, ch } = queue.shift();
-    let entries;
+    let entries, full = !!BACKFILL.length;
     if (BACKFILL.length) {
       entries = await listUploads(ch, BACKFILL_SINCE);
+    } else if (YT_KEY && !state.backfilled[ch]) {
+      full = true;
+      entries = await listUploads(ch, new Date(Date.now() - NEW_CHANNEL_DAYS * 864e5).toISOString());
+      if (entries) { state.backfilled[ch] = today; console.log(`New channel ${c.name}: ${entries.length} uploads in the last ${NEW_CHANNEL_DAYS} days`); }
     } else {
       const xml = await get('https://www.youtube.com/feeds/videos.xml?channel_id=' + ch);
       entries = xml ? parseFeed(xml) : null;
@@ -200,7 +367,7 @@ async function worker() {
     checked++;
     for (const v of entries) {
       if (!v.id || known.has(v.id) || seen[v.id]) continue;
-      if (!BACKFILL.length && new Date(v.published).getTime() < since) continue;
+      if (!full && new Date(v.published).getTime() < since) continue;
       seen[v.id] = today;
       if (SKIP_SHORTS && v.href.includes('/shorts/')) continue;
       if (SKIP_RE.test(v.title)) continue;
@@ -260,6 +427,9 @@ kept.forEach((v, i) => {
   });
 });
 
+const siteItems = await checkSites();
+out.push(...siteItems);
+
 console.log(`Channels checked: ${checked}${failed.length ? ', failed: ' + failed.join(', ') : ''}`);
 console.log(`New in feeds: ${candidates.length}, after filters: ${out.length}${ai ? ' (AI classified)' : ''}${YT_KEY ? '' : ' (no YOUTUBE_API_KEY: length/language filters off)'}`);
 if (recheckDropped) console.log(`Removed ${recheckDropped} older pending videos that fail the filters`);
@@ -269,8 +439,9 @@ if (!DRY) {
   // keep reviewed items for 90 days so they are never re-added, then drop them
   const cutoff = new Date(Date.now() - 90 * 864e5).toISOString().slice(0, 10);
   const pruned = inbox.filter(x => x.status === 'pending' || (x.reviewed || x.added) >= cutoff);
-  out.sort((a, b) => b.published.localeCompare(a.published));
+  out.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
   write('inbox.json', [...out, ...pruned]);
   const seenCut = new Date(Date.now() - 180 * 864e5).toISOString().slice(0, 10);
+  write('tracker/state.json', state);
   write('tracker/seen.json', Object.fromEntries(Object.entries(seen).filter(([, d]) => d >= seenCut)));
 }

@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "directory-tracker"
           git config user.email "actions@users.noreply.github.com"
-          git add inbox.json tracker/seen.json
+          git add inbox.json tracker/seen.json tracker/state.json
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           n=$(node -e "console.log(require('./inbox.json').filter(x=>x.status==='pending').length)")
           git commit -m "Tracker: inbox now has $n pending"

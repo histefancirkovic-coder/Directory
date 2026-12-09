@@ -1184,5 +1184,97 @@
     "youtube": [
       "UCXe1qKfGweMKTnmRrMw9yOg"
     ]
+  },
+  {
+    "name": "Studio Size",
+    "segment": "Design studio",
+    "active": true,
+    "youtube": [
+      "UCPDIYipxi45Sr01xf6SQ_6g"
+    ],
+    "site": {
+      "kind": "links",
+      "index": [
+        "https://studio-size.com/work/"
+      ],
+      "match": "^/work/[a-z0-9-]+/?$"
+    }
+  },
+  {
+    "name": "Studio Dumbar",
+    "segment": "Design studio",
+    "active": true,
+    "youtube": [],
+    "site": {
+      "kind": "links",
+      "index": [
+        "https://studiodumbar.com/work"
+      ],
+      "match": "^/work/[a-z0-9-]+/?$"
+    }
+  },
+  {
+    "name": "Illo",
+    "segment": "Design studio",
+    "active": true,
+    "youtube": [],
+    "site": {
+      "kind": "links",
+      "index": [
+        "https://illo.tv/"
+      ],
+      "match": "^/[a-z0-9-]+/?$",
+      "exclude": [
+        "/studio",
+        "/contact",
+        "/special-projects",
+        "/newsletter",
+        "/team",
+        "/prova-2",
+        "/privacy-policy",
+        "/cookie-policy"
+      ]
+    }
+  },
+  {
+    "name": "Motto",
+    "segment": "Design studio",
+    "active": true,
+    "youtube": [
+      "UCU1FS17Ll8pSF8pmaOtcdIQ"
+    ],
+    "site": {
+      "kind": "links",
+      "index": [
+        "https://wearemotto.com/work"
+      ],
+      "match": "^/portfolio/[a-z0-9-]+/?$"
+    }
+  },
+  {
+    "name": "Skale",
+    "segment": "Design studio",
+    "active": true,
+    "youtube": [],
+    "site": {
+      "kind": "cards",
+      "index": [
+        "https://skale.solutions/portfolio"
+      ]
+    }
+  },
+  {
+    "name": "Anyway Studio",
+    "segment": "Design studio",
+    "active": true,
+    "youtube": [],
+    "site": {
+      "kind": "anyway",
+      "index": [
+        "https://www.anywaystudio.com/works",
+        "https://www.anywaystudio.com/"
+      ],
+      "match": "^/case-studies/[a-z0-9-]+/?$"
+    }
   }
 ]
