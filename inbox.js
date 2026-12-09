@@ -10,7 +10,7 @@
   if (document.getElementById('scd-ib')) return; // already opened by the other loader (site or extension)
 
   var REPO = 'histefancirkovic-coder/Directory';
-  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Ads', 'Promo', 'Demo', 'Explainer', 'Other'];
+  var TYPES = ['Feature launch', 'Announcement', 'Customer story', 'Interview', 'Conference', 'Versus', 'Educational', 'Ads', 'Promo', 'Demo', 'Explainer', 'Case study', 'Other'];
   var SAVE_DELAY = 1200; // ms after the last decision
 
   var S = { token: '', items: [], sha: null, cur: -1, decision: {}, cat: {}, ill: {}, filter: 'All', company: '', saving: false, unsaved: 0 };
@@ -75,6 +75,10 @@
 
   /* ---------- helpers ---------- */
   function ytId(u) { var m = String(u).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; }
+  function vmId(u) { var m = String(u).match(/vimeo\.com\/(?:video\/)?(\d+)/); return m ? m[1] : null; }
+  function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function thumbOf(x) { var y = ytId(x.url); return y ? 'https://i.ytimg.com/vi/' + y + '/mqdefault.jpg' : (x.thumbnail || ''); }
+  function srcName(u) { var h = ''; try { h = new URL(u).hostname.replace(/^www\./, ''); } catch (e) {} return /youtu/.test(h) ? 'YouTube' : /vimeo/.test(h) ? 'Vimeo' : /(^|\.)x\.com$|twitter/.test(h) ? 'X' : 'website'; }
   function norm(u) { var y = ytId(u); return y ? 'yt:' + y : String(u).replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '').toLowerCase(); }
   function illOf(x) { return x.id in S.ill ? S.ill[x.id] : (x.discipline || []).indexOf('Illustration') > -1; }
   function catOf(x) { return S.cat[x.id] || (x.type && x.type[0]) || 'Other'; }
@@ -127,7 +131,7 @@
     $('.ib-list').innerHTML = v.length ? v.map(function (x, i) {
       var y = ytId(x.url), d = S.decision[x.id] || '';
       return '<button class="ib-row ' + d + (i === S.cur ? ' cur' : '') + '" data-i="' + i + '">' +
-        '<span class="ib-th">' + (y ? '<img loading="lazy" src="https://i.ytimg.com/vi/' + y + '/mqdefault.jpg" alt="">' : '') + (x.duration ? '<i>' + x.duration + '</i>' : '') + '</span>' +
+        '<span class="ib-th">' + (thumbOf(x) ? '<img loading="lazy" src="' + esc(thumbOf(x)) + '" alt="">' : '') + (x.duration ? '<i>' + x.duration + '</i>' : '') + '</span>' +
         '<span class="ib-rt"><b></b><small></small></span><span class="ib-mark"></span></button>';
     }).join('') : '<div class="ib-empty">Nothing left here 🎉</div>';
     v.forEach(function (x, i) {
@@ -144,12 +148,15 @@
     if (!x) { $('.ib-player').innerHTML = ''; shownId = null; return; }
     if (shownId !== x.id) {
       var y = ytId(x.url);
-      $('.ib-player').innerHTML = y ? '<iframe src="https://www.youtube-nocookie.com/embed/' + y + '?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>' : '';
+      var vm = vmId(x.url);
+      $('.ib-player').innerHTML = y ? '<iframe src="https://www.youtube-nocookie.com/embed/' + y + '?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
+        : vm ? '<iframe src="https://player.vimeo.com/video/' + vm + '?autoplay=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>'
+        : '<a class="ib-still" href="' + esc(x.url) + '" target="_blank" rel="noopener">' + (x.thumbnail ? '<img src="' + esc(x.thumbnail) + '" alt="">' : '') + (x.description ? '<span>' + esc(x.description) + '</span>' : '') + '</a>';
       shownId = x.id;
     }
     $('.ib-title').textContent = x.title;
     $('.ib-meta').textContent = [x.client, x.segment, x.published || x.added, x.duration].filter(Boolean).join(' · ');
-    $('.ib-yt').href = x.url;
+    $('.ib-yt').href = x.url; $('.ib-yt').textContent = 'Open on ' + srcName(x.url) + ' ↗';
     var c = catOf(x);
     $('.ib-cats').innerHTML = TYPES.map(function (t, i) { return '<button data-c="' + t + '" class="' + (t === c ? 'on' : '') + '">' + (i < 10 ? '<kbd>' + ((i + 1) % 10) + '</kbd>' : '') + t + '</button>'; }).join('') +
       '<span class="ib-sep"></span><button data-ill class="ib-ill' + (illOf(x) ? ' on' : '') + '" title="Adds the Illustration tag on top of the type"><kbd>I</kbd>Illustration</button>';
@@ -210,6 +217,8 @@
           var id = x.id, n = 2; while (works.some(function (w) { return w.id === id; })) id = x.id + '-' + n++;
           var w = { id: id, title: x.title, client: x.client, url: x.url, year: x.year, added: today };
           if (x.duration) w.duration = x.duration;
+          if (x.thumbnail) w.thumbnail = x.thumbnail;
+          if (x.description) w.description = x.description;
           w.type = cat === 'Other' ? [] : [cat]; w.discipline = x.discipline || []; w.industry = x.industry || []; w.tool = x.tool || [];
           works.push(w); added++;
         });
