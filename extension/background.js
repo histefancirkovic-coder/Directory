@@ -1,6 +1,5 @@
 // Opens the full-screen inbox on stefancirkovic.com/directory.
-// The inbox code ships inside the extension and is injected once the directory page (not the password page) has loaded,
-// so it never depends on the site's cached scripts. The token goes to that tab's sessionStorage only.
+// Once the directory page (not the password page) has loaded, it switches the page to #inbox and the page loads the newest inbox code. The token goes to that tab's sessionStorage only.
 const FULL_URL = 'https://stefancirkovic.com/directory';
 const waiting = new Map(); // tabId -> token
 
@@ -21,8 +20,11 @@ chrome.tabs.onUpdated.addListener(async (tabId, info) => {
     });
     if (!r || !r.result) return; // still on the password page — wait for the next load
     waiting.delete(tabId);
-    await chrome.scripting.insertCSS({ target: { tabId }, files: ['inbox.css'] });
-    await chrome.scripting.executeScript({ target: { tabId }, files: ['inbox.js'] });
+    // the page loads the newest inbox code from the repo on #inbox (directory.js), so inbox fixes never need an extension update
+    await chrome.scripting.executeScript({ target: { tabId }, world: 'MAIN', func: () => {
+      if (window.__scdInbox) { window.__scdInbox.open(); return; }
+      if (location.hash === '#inbox') window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = '#inbox';
+    } });
   } catch (e) {}
 });
 chrome.tabs.onRemoved.addListener(id => waiting.delete(id));
