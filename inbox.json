@@ -1,5 +1,137 @@
 [
   {
+    "id": "netsuite-how-vatn-uses-netsuite-to-cut-financial-close-and-f-v12t",
+    "title": "How VATN Uses NetSuite to Cut Financial Close and Forecasting Time",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=V12t9yvtLOM",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "2:08",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "doss-stockouts-vs-excess-inventory-days-on-hand-turnover-in--diwe",
+    "title": "Stockouts vs. Excess Inventory: Days on Hand & Turnover in DOSS",
+    "client": "Doss",
+    "url": "https://www.youtube.com/watch?v=dIweEG9wfJk",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:15",
+    "description": "",
+    "type": [
+      "Versus"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "doss-multi-warehouse-order-routing-for-cpg-brands-doss-4rny",
+    "title": "Multi-Warehouse Order Routing for CPG Brands | DOSS",
+    "client": "Doss",
+    "url": "https://www.youtube.com/watch?v=4RNy16It4Nw",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:24",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "doss-which-skus-to-liquidate-bundle-or-kill-before-year-end-js1r",
+    "title": "Which SKUs to liquidate, bundle, or kill before year-end",
+    "client": "Doss",
+    "url": "https://www.youtube.com/watch?v=js1r8Aj5_QI",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:54",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-build-decision-workflows-with-decisions-api-8goa",
+    "title": "Build decision workflows with Decisions API",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:09",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-introducing-explore-fufe",
+    "title": "Introducing Explore",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "0:57",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "illo-foodora-illustration-system-stem",
     "title": "Foodora – Illustration system",
     "client": "Illo",
