@@ -1,5 +1,555 @@
 [
   {
+    "id": "google-meet-the-gemini-agent-in-google-workspace-punn",
+    "title": "Meet the Gemini agent in Google Workspace",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=PuNNzJUFQGs",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "0:28",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-2026-year-in-search-ibsx",
+    "title": "2026 — Year in Search",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=iBSXzLx78f4",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "3:01",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "relay-how-this-professional-organizer-turned-a-natural-talen-0jnd",
+    "title": "How This Professional Organizer Turned a Natural Talent Into a Business | Self Made Stories",
+    "client": "Relay",
+    "url": "https://www.youtube.com/watch?v=0Jndhkb4k0s",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "3:06",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Business banking",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-quick-tips-service-requests-planning-adnd",
+    "title": "Odoo Quick Tips - Service requests [Planning]",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=AdNDT1BzNiI",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-how-vanair-used-odoo-to-connect-their-operations-and-sc-cmvq",
+    "title": "How VanAir Used Odoo to Connect Their Operations and Scale Manufacturing",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=cMvQVKqIC-0",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "3:35",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-strada-bringing-benefits-home-the-innovation-rvpo",
+    "title": "Workday + Strada: Bringing Benefits Home - The Innovation Exchange Podcast",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=rvPo5eKF8Go",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "31:23",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-functional-consulting-management-at-workday-meet-rut-dhlc",
+    "title": "Functional Consulting Management at Workday | Meet Ruth",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=dhlceVQpL8Q",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:05",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-much-autonomy-should-you-give-an-ai-agent-y_qv",
+    "title": "How Much Autonomy Should you Give an AI Agent?",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=y_QVCeKHc5c",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "18:51",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "starling-away-day-spending-starling-and-arsenal-fc-w0gc",
+    "title": "Away day spending | Starling and Arsenal FC",
+    "client": "Starling",
+    "url": "https://www.youtube.com/watch?v=w0GcbDUsER4",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Neobank",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-coding-agents-like-codex-are-expanding-netlifys-a-q3b7",
+    "title": "How coding agents like Codex are expanding Netlify’s audience",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=q3b7xJ_6svY",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:22",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-elevenai-meeting-notes-and-dictation--dbbo",
+    "title": "Introducing ElevenAI: Meeting notes and dictation for teams",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=DBbOIG3m3Sc",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:59",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-introducing-multiplayer-for-teammates-f305",
+    "title": "Introducing Multiplayer for Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=f3051A6RXGU",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-nano-banana-3-on-pika-1jb9",
+    "title": "Nano Banana 3 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=1jb9S9Szpv0",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "0:20",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "ideogram-introducing-ideogram-46-dev-the-most-precise-open-e-jvjw",
+    "title": "Introducing Ideogram 4.6 Dev: The Most Precise Open Edit Model",
+    "client": "Ideogram",
+    "url": "https://www.youtube.com/watch?v=JVjWdP5i2dQ",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:29",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI image",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "canva-meet-cora-your-imagination-has-a-new-assistant-3gz9",
+    "title": "Meet Cora: Your imagination has a new assistant",
+    "client": "Canva",
+    "url": "https://www.youtube.com/watch?v=3GZ951vFSu4",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "1:20",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-for-context-episode-3-ft-techtalk-qhzg",
+    "title": "For Context: Episode 3 (ft. TechTalk)",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=qhZg-iy-0fk",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-09",
+    "duration": "2:52",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-nano-banana-3-has-arrived-in-google-pics-p8lz",
+    "title": "Nano Banana 3 has arrived in Google Pics. 🍌✨",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=P8LZhFWtxlw",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "1:09",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "floqast-what-an-operational-audit-of-ai-looks-like-control-f-oudx",
+    "title": "What an Operational Audit of AI Looks Like | Control Freaks",
+    "client": "FloQast",
+    "url": "https://www.youtube.com/watch?v=OuDXCrIWRkc",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "24:23",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting & close",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "fieldguide-field-auditor-for-sox-a-full-control-test-in-one--w2t5",
+    "title": "Field Auditor for SOX: A Full Control Test in One Conversation",
+    "client": "Fieldguide",
+    "url": "https://www.youtube.com/watch?v=W2t597y82ZQ",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "2:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Audit",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-building-autosave-at-scale-ui-platform-engineering-a-ovl5",
+    "title": "Building Autosave at Scale: UI Platform Engineering at Workday | Meet Giulia",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=Ovl5xF7R5Tw",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "1:57",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-faster-decisions-with-governed-answers-you-can-defen-zzhr",
+    "title": "Faster Decisions with Governed Answers You Can Defend.",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=ZZHra-wG3yw",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "1:30",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-now-available-chatgpt-for-real-estate-5dsb",
+    "title": "Now available: ChatGPT for Real Estate",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "1:06",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-sierra-used-codex-to-test-100-pull-requests-xs5e",
+    "title": "How Sierra used Codex to test 100+ pull requests",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=xs5EmF0Wg_g",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "1:18",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "runway-ml-first-look-at-happywan-runway-r7la",
+    "title": "First Look at HappyWan | Runway",
+    "client": "Runway ML",
+    "url": "https://www.youtube.com/watch?v=r7la6t59MWo",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "4:02",
+    "description": "",
+    "type": [
+      "Versus"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-helps-government-lawyers-keep-up-with-grow-nazs",
+    "title": "How Harvey Helps Government Lawyers Keep Up With Growing Workloads",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=Nazs_BKAROs",
+    "year": 2026,
+    "added": "2026-12-09",
+    "published": "2026-12-08",
+    "duration": "1:44",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "ramp-ramp-presents-bill-pay-the-west-end-musical-opwz",
     "title": "Ramp presents Bill Pay: The West End Musical",
     "client": "Ramp",
