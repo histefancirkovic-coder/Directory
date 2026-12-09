@@ -5287,5 +5287,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-explore-fufe",
+    "title": "Introducing Explore",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=fUFePz0A2bs",
+    "year": 2026,
+    "added": "2026-12-09",
+    "duration": "0:57",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
