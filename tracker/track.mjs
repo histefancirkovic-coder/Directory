@@ -220,7 +220,7 @@ async function casePage(url, c, base = {}) {
   if (desc && desc === base.desc) desc = '';
   const h1 = strip((h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i) || [])[1]);
   if (!desc || /creates bespoke identities|^Studio Dumbar/i.test(desc)) desc = h1 && h1 !== title ? h1 : '';
-  if (desc.toLowerCase().startsWith(title.toLowerCase() + ' ')) desc = desc.slice(title.length).replace(/^\s*[-–—|:]\s*/, '');
+  if (desc.toLowerCase().startsWith(title.toLowerCase() + ' ')) desc = desc.slice(title.length).replace(/^\s*[-–—|:]?\s*/, '');
   let img = meta(h, 'og:image') || base.card_img || '';
   if (!img) { const m = h.match(/(?:src|srcset|content)=["']([^"' ]+\.(?:jpe?g|png|webp))/i) || h.match(/(https?:\\?\/\\?\/[^"' ]+\/media\/pages\/[^"' ]+\.(?:jpe?g|png|webp))/i); if (m) img = m[1]; }
   img = img ? abs(img, url) : '';
@@ -291,7 +291,7 @@ async function checkSites() {
           const title = ent((blk.match(/data-title="([^"]*)"/) || [])[1]);
           if (!vid || !title) continue;
           const img = (blk.match(/<img[^>]+src="([^"]+)"/) || [])[1];
-          links.set('vm:' + vid, { url: 'https://vimeo.com/' + vid, title, thumbnail: img ? abs(img, page) : '', video: vid });
+          if (!links.has('vm:' + vid)) links.set('vm:' + vid, { url: 'https://vimeo.com/' + vid, title, thumbnail: img ? abs(img, page) : '', video: vid });
         }
       }
       if (S.kind === 'cards') {
