@@ -206,13 +206,25 @@ function cleanTitle(t, studio) {
   const sn = studio.toLowerCase().replace(/^studio\s+/, '');
   const keep = parts.filter(x => !x.toLowerCase().includes(sn) && !/^(case stud(y|ies)|work|portfolio)$/i.test(x));
   if (keep.length) s = keep.slice(0, 2).join(' – ');
+  else if (parts.length > 1) s = parts[0];
   return s.replace(/^case stud(y|ies)\s*[:|–-]\s*/i, '').trim();
 }
 const siteSeen = (key, url) => knownUrls.has(key) || state.pages[key] || state.pages[normUrl(url)];
 
 const slugTitle = url => { const p = new URL(url).pathname.replace(/\/$/, '').split('/').pop(); return p.replace(/-/g, ' ').replace(/\b\w/g, m => m.toUpperCase()); };
-async function casePage(url, c, base = {}) {
+// some studio sites sit behind Cloudflare, which can refuse a browser-like request from a server; retry with a plain one
+async function getSite(url) {
   const h = await get(url);
+  if (h) return h;
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': 'directory-tracker/1.0 (+https://github.com/histefancirkovic-coder/Directory)', 'Accept': 'text/html,application/xml;q=0.9,*/*;q=0.8' } });
+    if (r.ok) return await r.text();
+    console.log(`  ${url} answered ${r.status}`);
+  } catch (e) { console.log(`  ${url}: ${e.message}`); }
+  return null;
+}
+async function casePage(url, c, base = {}) {
+  const h = await getSite(url);
   if (!h) return null;
   let raw = meta(h, 'og:title') || strip((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1]);
   let title = raw && raw !== base.title ? cleanTitle(raw, c.name) : slugTitle(url);
@@ -269,11 +281,12 @@ async function checkSites() {
     const links = new Map();   // url -> extra fields
     let ok = 0, base = {};
     for (const page of pages) {
-      const h = await get(page);
+      const h = await getSite(page);
       if (!h) { console.log(`Site failed: ${c.name} ${page}`); continue; }
       if (!ok) base = { title: meta(h, 'og:title') || strip((h.match(/<title[^>]*>([\s\S]*?)<\/title>/i) || [])[1]), desc: meta(h, 'og:description') || meta(h, 'description') };
       ok++;
-      if (re) for (const m of h.matchAll(/href=["']([^"'#]+)["']/gi)) {
+      if (re) for (const m of h.matchAll(/(?:href=["']([^"'#]+)["']|<loc>\s*([^<\s]+)\s*<\/loc>)/gi)) {
+        m[1] = m[1] || m[2];
         const u = abs(m[1], page); if (!u) continue;
         let path; try { const U = new URL(u); if (U.hostname.replace(/^www\./, '') !== new URL(page).hostname.replace(/^www\./, '')) continue; path = U.pathname; } catch (e) { continue; }
         if (!re.test(path) || exclude.has(path.replace(/\/$/, '').toLowerCase())) continue;

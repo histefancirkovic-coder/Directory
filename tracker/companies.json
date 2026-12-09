@@ -1247,7 +1247,8 @@
     "site": {
       "kind": "links",
       "index": [
-        "https://wearemotto.com/work"
+        "https://wearemotto.com/work",
+        "https://wearemotto.com/portfolio-sitemap.xml"
       ],
       "match": "^/portfolio/[a-z0-9-]+/?$"
     }
