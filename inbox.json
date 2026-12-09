@@ -64,8 +64,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-09"
   },
   {
     "id": "doss-which-skus-to-liquidate-bundle-or-kill-before-year-end-js1r",
