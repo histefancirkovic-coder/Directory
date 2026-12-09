@@ -5270,5 +5270,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-build-decision-workflows-with-decisions-api-8goa",
+    "title": "Build decision workflows with Decisions API",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=8Goad9DKtM0",
+    "year": 2026,
+    "added": "2026-12-09",
+    "duration": "1:09",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
