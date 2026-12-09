@@ -1278,5 +1278,16 @@
       ],
       "match": "^/case-studies/[a-z0-9-]+/?$"
     }
+  },
+  {
+    "name": "Wix Studio",
+    "segment": "Design tools",
+    "active": true,
+    "youtube": [
+      "UCdJdISP2jXUxBglXAHdcpSw"
+    ],
+    "industry": [
+      "SaaS"
+    ]
   }
 ]
