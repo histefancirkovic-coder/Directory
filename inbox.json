@@ -1,5 +1,731 @@
 [
   {
+    "id": "apple-the-new-iphone-duo-a-foldable-iphone-with-the-largest--6dpa",
+    "title": "The new iPhone Duo: A foldable iPhone with the largest iPhone display ever",
+    "client": "Apple",
+    "url": "https://www.youtube.com/watch?v=6DPaNzHxq-w",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "0:36",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "linear-orbit-by-linear-keynote-by-karri-saarinen-orny",
+    "title": "Orbit (by Linear) keynote by Karri Saarinen",
+    "client": "Linear",
+    "url": "https://www.youtube.com/watch?v=OrNyBV2QYpE",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "22:32",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "notion-linked-database-views-in-notion-one-source-of-truth-q-j_c3",
+    "title": "Linked Database Views in Notion: One Source of Truth | Quick Tip",
+    "client": "Notion",
+    "url": "https://www.youtube.com/watch?v=j_C3HUOYuTg",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:08",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-catch-up-on-missed-meetings-with-video-recaps-in-goog-jq-j",
+    "title": "Catch up on missed meetings with video recaps in Google Meet",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=JQ-j9-8UrUg",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "0:23",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-how-does-cash-flow-report-automation-work-when-the-dat-h88g",
+    "title": "How does cash flow report automation work when the data sits in several systems?",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=H88ghXu6Res",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "3:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-what-ai-audit-trail-will-our-external-auditors-accept--rymn",
+    "title": "What AI audit trail will our external auditors accept at year-end?",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=RyMnvZaIRnw",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "3:17",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-which-ai-can-run-the-month-end-close-u_ei",
+    "title": "Which AI can run the month-end close?",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=u_EIRMlA-W4",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "3:47",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-numbers-you-can-trust-brad-winters-head-of-finance-bas-emav",
+    "title": "Numbers you can trust: Brad Winters (Head of Finance, Basis) on why finance is an art",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=EMAVQ_NYe2w",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:45",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-workforce-management-driving-frontline-excel-nf50",
+    "title": "Workday Workforce Management: Driving Frontline Excellence",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=NF50LDlo7z0",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:14",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-admin-agent-in-admin-central-your-command-ce-3jk2",
+    "title": "Workday Admin Agent in Admin Central: Your Command Center",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=3Jk2176yaeo",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:17",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-hr-and-payroll-in-one-place-big-impact-witho-_8pl",
+    "title": "Workday HR and Payroll in One Place: Big Impact Without a Big Team",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=_8pLa-GCqDI",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:02",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-workday-finance-in-one-place-confidence-in-every-num-utg5",
+    "title": "Workday Finance in One Place: Confidence in Every Number",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=UtG5lUvLPoI",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:06",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-spotnana-ceo-on-the-future-of-corporate-travel-futur-bvoi",
+    "title": "Spotnana CEO on the Future of Corporate Travel - Future of Work",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=bVoIP_cG5aI",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "15:13",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "tipalti-state-of-ai-in-finance-2026-control-trust-and-roi-ti-dzvk",
+    "title": "State of AI in Finance 2026: Control, Trust, and ROI | Tipalti",
+    "client": "Tipalti",
+    "url": "https://www.youtube.com/watch?v=dzVky7IiiWE",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:14",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "adyen-lucchese-adyen-one-seamless-checkout-across-north-amer-_oad",
+    "title": "Lucchese & Adyen: one seamless checkout across North America",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=_oadeEAK4_o",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "3:03",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "adyen-the-adyen-treasury-circle-real-talk-on-ai-liquidity-an-ireb",
+    "title": "The Adyen Treasury Circle: real talk on AI, liquidity and modern treasury",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=irEbL49RoEQ",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "2:08",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "adyen-the-receipt-ep-1-can-you-reward-a-customer-you-dont-re-cdpq",
+    "title": "The Receipt | Ep 1: Can you reward a customer you don’t recognize?",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=CDpQwtxGP5A",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "5:51",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-what-is-payment-processing-and-why-it-matters-for-you-cgtc",
+    "title": "What Is Payment Processing? And Why It Matters for Your Business",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=cGtcJ-xnMhc",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "4:04",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "robinhood-beyond-the-builders-investing-in-the-full-ai-econo-2t-g",
+    "title": "Beyond the Builders | Investing in the Full AI Economy with iShares by BlackRock",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=2t-GvNtyrLs",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "31:12",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-claude-duet-work-has-a-new-rhythm-egv7",
+    "title": "Claude Duet: Work has a new rhythm",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:37",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-voice-changer-v2-8dmi",
+    "title": "Introducing Voice Changer v2",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=8dmiaYh0cMk",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:15",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-you-dot-ymja",
+    "title": "You & Dot",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:01",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-getting-started-with-chatgpt-space-2jth",
+    "title": "Getting started with ChatGPT Space",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "3:27",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-ai-recruiting-agent-perplexity-teammates-xbbh",
+    "title": "AI Recruiting Agent | Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=xbBHDvygqJc",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "0:37",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-how-to-make-instagram-reels-with-heygen-2-easy-ways-qe7s",
+    "title": "How to Make Instagram Reels with HeyGen (2 Easy Ways)",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=Qe7szj9wbRY",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "4:19",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-magi-2-on-pika-9gug",
+    "title": "Magi-2 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=9GUg5EjPrMA",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "0:39",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "synthesia-free-ai-santa-video-anyone-can-do-this-tutorial-irhc",
+    "title": "FREE AI Santa Video: Anyone Can Do This (Tutorial)",
+    "client": "Synthesia",
+    "url": "https://www.youtube.com/watch?v=IrHcZ4L3sBQ",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "1:12",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-figma-prototyping-updates-with-the-agent-motion-play-o-fgh4",
+    "title": "Figma prototyping updates with the agent, motion play options, and transition variables",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=fGh48uaLH3k",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "4:45",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "canva-made-with-canva-tsu-lange-yor-wj6e",
+    "title": "Made with Canva: TSU LANGE YOR",
+    "client": "Canva",
+    "url": "https://www.youtube.com/watch?v=WJ6eg1FASJM",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "4:19",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "slack-agent-infrastructure-how-slack-helps-you-run-ai-agents-44su",
+    "title": "Agent Infrastructure: How Slack Helps You Run AI Agents Safely at Scale",
+    "client": "Slack",
+    "url": "https://www.youtube.com/watch?v=44SUJwi-YcA",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "3:06",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-hni-uses-harvey-for-first-pass-contract-review-vl90",
+    "title": "How HNI Uses Harvey for First-Pass Contract Review",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=Vl90JZzRO8M",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-10",
+    "duration": "0:54",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "linear-introducing-the-new-linear-cqug",
+    "title": "Introducing the new Linear",
+    "client": "Linear",
+    "url": "https://www.youtube.com/watch?v=cqUgMrqNsog",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-09",
+    "duration": "0:54",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-what-are-the-best-ai-agents-for-finance-teams-across-t-l3wn",
+    "title": "What are the best AI agents for finance teams across the whole month and year?",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=L3wnMq5tuvc",
+    "year": 2026,
+    "added": "2026-12-10",
+    "published": "2026-12-09",
+    "duration": "3:56",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "wix-studio-go-further-with-wix-headless-dev-paths-seo-respon-smsw",
     "title": "Go Further with Wix Headless: Dev Paths, SEO & Responsiveness",
     "client": "Wix Studio",
