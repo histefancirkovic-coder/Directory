@@ -6773,5 +6773,117 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-gloria-oria",
+    "title": "Gloria",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/gloria/",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2025/09/Gloria-%E2%80%94-Cover-01.jpg",
+    "description": "Praise the bubbles",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-spona-pona",
+    "title": "Spona",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/spona/",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2025/09/spona_cover_01.png",
+    "description": "Link that clicks",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-marex-motion-series-ries",
+    "title": "Marex – Motion series",
+    "client": "Illo",
+    "url": "https://illo.tv/marex-motion-series",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2025/09/30/68dbba2e797c7illo_marex_vimeo.jpg",
+    "description": "For Marex, we translated the language of financial services into motion design — a three-part series mixing bold data viz, sleek abstract shapes, and cinematic footage.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-impel-ai-drive-the-future-elai",
+    "title": "Impel AI – Drive the Future",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/impel-ai",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2025/09/26105318/01-IMP-Hero.webp",
+    "description": "Motto partnered with Impel AI on a bold rebrand, positioning Impel as a category leader featuring a new brand identity and website.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-wonder-700k-views-for-a-new-design-tool-2898",
+    "title": "Wonder – 700k+ views for a new design tool",
+    "client": "Skale",
+    "url": "https://x.com/aibek_design/status/1957856991608512898",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/wonder-1.jpg",
+    "description": "700k+ views for a new design tool",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-contra-first-out-of-many-videos-for-contra-5406",
+    "title": "Contra – First out of many videos for Contra",
+    "client": "Skale",
+    "url": "https://x.com/contraben/status/1952725885146075406",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/contra-1.jpg",
+    "description": "First out of many videos for Contra",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-cresta-ai-rebrand-esta",
+    "title": "Cresta AI – Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/cresta",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2025/08/30181137/Cresta-computer.jpg",
+    "description": "Discover how Motto partnered with Cresta, an AI pioneer from Stanford, to design a bold new visual identity that reflects enterprise AI.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
