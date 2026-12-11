@@ -5406,5 +5406,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-getting-started-with-chatgpt-space-2jth",
+    "title": "Getting started with ChatGPT Space",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "3:27",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
