@@ -2189,14 +2189,15 @@
     "description": "380k+ views. Out of stealth with Dream-1",
     "thumbnail": "https://skale.solutions/portfolio/dreamlabs.jpg",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-inflight-450k-views-within-a-day-founder-led-launch-0872",
