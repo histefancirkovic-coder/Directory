@@ -2085,8 +2085,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-google-ai-studio-290k-views-audio-models-in-ai-studio-3657",
