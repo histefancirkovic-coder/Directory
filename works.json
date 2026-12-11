@@ -9697,5 +9697,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-solfeggio-obscuro-2-uro2",
+    "title": "Solfeggio Obscuro 2",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/solfeggio-obscuro-2/",
+    "year": 2020,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2020/03/size_Share.jpg",
+    "description": "Dark evolution",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
