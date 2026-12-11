@@ -2415,8 +2415,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-airwallex-another-video-for-airwallex-3m-views-4550",
