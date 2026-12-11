@@ -5457,5 +5457,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "harvey-how-hni-uses-harvey-for-first-pass-contract-review-vl90",
+    "title": "How HNI Uses Harvey for First-Pass Contract Review",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=Vl90JZzRO8M",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:54",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
