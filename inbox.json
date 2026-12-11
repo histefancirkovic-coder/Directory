@@ -708,8 +708,9 @@
     ],
     "tool": [],
     "segment": "AI agents",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "linear-introducing-the-new-linear-cqug",
