@@ -7221,5 +7221,117 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-monting-ting",
+    "title": "Monting",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/monting/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/09/Monting%E2%80%93Cover_2.jpg",
+    "description": "Web reconstruction",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-bloom-3d-billboard-art-loom",
+    "title": "B(L)OOM! – 3D Billboard Art",
+    "client": "Illo",
+    "url": "https://illo.tv/bloom",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/09/11/66e16077e5aedfaceboook-min.jpg",
+    "description": "We are so excited to see our colorful 3D animation displayed on one of the massive curved screens in New York during the city’s art fair — The Armory Show.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-betr-sports-betting-app-betr",
+    "title": "Betr – Sports Betting App",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/betr",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/09/25103800/motto2jpg.jpg",
+    "description": "Motto® led the rebrand of Betr, the sports betting and media platform founded by Joey Levy and Jake Paul, built for the future of sports fandom.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-klaviyo-rebrand-viyo",
+    "title": "Klaviyo – Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/klaviyo",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/09/25103800/motto2jpg.jpg",
+    "description": "Discover how Motto helped Klaviyo position and brand itself, revealing the other side of data and leading the brand to new heights.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-session-rebrand-sion",
+    "title": "Session Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/session",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/09/13135441/Ses-CaseStudy-R0-090424-08.webp",
+    "description": "Motto® led the rebrand of Session to match their growing ambitions and redefine them as the go-to platform for photographers worldwide.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-tickets-british-cocktail-bar-kets",
+    "title": "Tickets – British Cocktail Bar",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/tickets",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/09/25103800/motto2jpg.jpg",
+    "description": "Tickets is a spirited blend of history and modernity, where each cocktail is a toast to train travel's glorious past.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-manthan-than",
+    "title": "Manthan",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/manthan",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/09/25103800/motto2jpg.jpg",
+    "description": "Situated in the heart of Mayfair in London, Manthan serves innovative Indian food and cocktails in a beautiful, buzzy townhouse setting.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
