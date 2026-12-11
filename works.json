@@ -5975,5 +5975,37 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "anyway-studio-brew-launch-video-4817",
+    "title": "Brew Launch Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1204604817",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:12",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da41bcdc0fe80a840ded68_Brew.png",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-asidehq-15m-organic-views-10k-users-new-investments-8131",
+    "title": "AsideHQ – 1.5m+ organic views. 10k+ users. New investments",
+    "client": "Skale",
+    "url": "https://x.com/hyojun_at/status/2069497198879048131",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/aside.jpg",
+    "description": "1.5m+ organic views. 10k+ users. New investments",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
