@@ -5719,5 +5719,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "illo-bloomberg-tv-everpure-pure",
+    "title": "Bloomberg TV Everpure",
+    "client": "Illo",
+    "url": "https://illo.tv/bloombergtv-everpure",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2026/10/14/6acf908b0c493vimeo.jpg",
+    "description": "In collaboration with Bloomberg Media Studios, we created an abstract visual system for Everpure, exploring how AI is reshaping data storage. Four 30-second hero films for Bloomberg TV and around 100 additional exports translated the complexity of cloud and AI into a cohesive campaign.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
