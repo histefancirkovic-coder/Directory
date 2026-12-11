@@ -11046,8 +11046,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "workday-how-much-autonomy-should-you-give-an-ai-agent-y_qv",
@@ -11068,8 +11069,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "starling-away-day-spending-starling-and-arsenal-fc-w0gc",
@@ -11090,8 +11092,9 @@
     ],
     "tool": [],
     "segment": "Neobank",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "openai-how-coding-agents-like-codex-are-expanding-netlifys-a-q3b7",
