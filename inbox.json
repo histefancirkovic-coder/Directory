@@ -2695,14 +2695,15 @@
     "description": "2.5m+ views + TBPN interview.",
     "thumbnail": "https://skale.solutions/portfolio/taste.jpg",
     "type": [
-      "Interview"
+      "Announcement"
     ],
     "discipline": [],
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-adaline-900k-views-in-person-shoot-4345",
@@ -2722,8 +2723,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-poke-acq-by-cognition-7-videos-made-10m-views-generate-5352",
@@ -2743,8 +2745,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-replit-16m-views-23-video-3613",
@@ -2764,8 +2767,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-google-ai-studio-io-launch-film-workspace-android-and--0661",
@@ -2785,8 +2789,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-replit-700k-views-33-video-3817",
@@ -2806,8 +2811,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "studio-size-farseer-seer",
