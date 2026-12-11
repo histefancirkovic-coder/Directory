@@ -5735,5 +5735,37 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "motto-zenarate-rate",
+    "title": "Zenarate",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/zenarate",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/10/05121058/20-Zenarate-Visual-ID-DT-Web-1024x725.webp",
+    "description": "How Motto® rebranded Zenarate, the AI-powered frontline performance platform, with a clear strategy and bold identity built for enterprise growth.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-interior-architects-rebrand-ia",
+    "title": "Interior Architects Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/ia",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/10/09084551/22-IA-Activation-Tote-scaled.webp",
+    "description": "Motto® partnered with IA to build a brand as ambitious as the spaces they design — uniting a global firm around a single, powerful story.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
