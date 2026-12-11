@@ -9665,5 +9665,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "illo-medable-able",
+    "title": "Medable",
+    "client": "Illo",
+    "url": "https://illo.tv/medable",
+    "year": 2020,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2020/07/10/5f0839d8a72e3medible_header.png",
+    "description": "If you’re working on the next great health app you need to interoperate with the entire health care system. Say goodbye to the sleepless nights spent trying to meet security standards.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
