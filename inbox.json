@@ -1007,8 +1007,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-build-interactive-image-reveal-hotspots-in-minute-yglh",
@@ -1029,8 +1030,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-design-a-split-scroll-layout-that-reacts-on-hover-a49z",
@@ -1051,8 +1053,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-upgrade-mobile-navigation-with-a-hamburger-dropdo-f2fd",
