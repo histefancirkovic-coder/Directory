@@ -41,8 +41,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "notion-linked-database-views-in-notion-one-source-of-truth-q-j_c3",
