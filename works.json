@@ -5423,5 +5423,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "perplexity-ai-recruiting-agent-perplexity-teammates-xbbh",
+    "title": "AI Recruiting Agent | Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=xbBHDvygqJc",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:37",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
