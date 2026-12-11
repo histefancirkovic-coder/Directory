@@ -7761,8 +7761,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-banale-nale",
@@ -7782,8 +7783,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-saniswiss-wiss",
@@ -7803,8 +7805,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-olympics-medal-tracker-pics",
@@ -7824,8 +7827,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-onerent-rent",
@@ -7845,8 +7849,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-phonecom-ecom",
@@ -7866,8 +7871,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-tnt-rica",
@@ -7887,8 +7893,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-brexit-exit",
@@ -7908,8 +7915,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "illo-bloomberg-gadfly-dfly",
