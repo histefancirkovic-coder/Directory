@@ -10709,8 +10709,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "studio-dumbar-european-design-festival-ival",
@@ -10730,8 +10731,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "studio-dumbar-asr-insurances-kasr",
@@ -10751,8 +10753,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "studio-dumbar-tnt-headquarters-fice",
@@ -10772,8 +10775,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "studio-dumbar-delft-city-marketing-ting",
@@ -10793,8 +10797,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-scribe-autocapture-launch-film-in-person-shoot-ment",
@@ -10814,8 +10819,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "anyway-studio-jigcar-gcar",
@@ -10835,8 +10841,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "anyway-studio-lifeflow-flow",
