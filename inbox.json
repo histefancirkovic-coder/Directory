@@ -1835,8 +1835,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-create-cinematic-zoom-through-scroll-transitions--f17m",
@@ -1849,7 +1850,7 @@
     "duration": "3:27",
     "description": "",
     "type": [
-      "Feature launch"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -1857,8 +1858,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-state-of-ai-search-for-a-data-driven-2026-generat-99le",
