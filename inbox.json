@@ -2145,14 +2145,15 @@
     "description": "250k+ views within hours. Flint, their first model",
     "thumbnail": "https://skale.solutions/portfolio/recursive.jpg",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-coco-ai-labs-vyb-36m-views-out-of-stealth-with-vyb-2503",
