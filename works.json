@@ -7429,5 +7429,53 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-umaki-maki",
+    "title": "Umaki",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/umaki/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/06/Umaki_Cover_2.jpg",
+    "description": "Trip for your taste buds",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-viva-brand-identity-viva",
+    "title": "Viva – Brand identity",
+    "client": "Illo",
+    "url": "https://illo.tv/viva",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/06/25/667a7eca395cfbento_D.jpg",
+    "description": "We created a vibrant brand design for Viva, integrating illustration, motion design and a generative design tool, all to promote physical and mental health.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-armitron-heritage-watch-rebrand-tron",
+    "title": "Armitron – Heritage Watch Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/armitron",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/06/17154821/ARM-Static-Posters.webp",
+    "description": "Discover how Motto® led Armitron's comprehensive rebrand, revitalizing the iconic watch brand's tradition.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
