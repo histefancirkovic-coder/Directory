@@ -539,7 +539,7 @@
     "duration": "0:37",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -547,8 +547,9 @@
     ],
     "tool": [],
     "segment": "AI search",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "heygen-how-to-make-instagram-reels-with-heygen-2-easy-ways-qe7s",
