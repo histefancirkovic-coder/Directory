@@ -5703,5 +5703,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-avara-vara",
+    "title": "Avara",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/avara/",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2026/10/Avara-Cover-01.jpg",
+    "description": "Adriatic hideaway",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
