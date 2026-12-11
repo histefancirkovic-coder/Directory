@@ -64,8 +64,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "google-catch-up-on-missed-meetings-with-video-recaps-in-goog-jq-j",
