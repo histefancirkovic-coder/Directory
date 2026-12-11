@@ -9027,5 +9027,37 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-ines-ctrl-ctrl",
+    "title": "Ines Ctrl",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/ines-ctrl/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/Ines_Ctrl.jpg",
+    "description": "Branding an event agency",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-vk-wines-ines",
+    "title": "VK Wines",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/vk-wines/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/VK_Wines_15.jpg",
+    "description": "An A in geometry",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
