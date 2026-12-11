@@ -1812,8 +1812,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-add-visual-depth-with-scroll-fill-reveal-effect-w-w7j-",
