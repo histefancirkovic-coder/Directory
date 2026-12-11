@@ -754,8 +754,9 @@
     ],
     "tool": [],
     "segment": "Accounting (AI)",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-go-further-with-wix-headless-dev-paths-seo-respon-smsw",
