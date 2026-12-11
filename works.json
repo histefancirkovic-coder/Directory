@@ -5831,5 +5831,37 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "motto-bluebear-ai-security-brand-strategy-design-bear",
+    "title": "Bluebear AI Security – Brand Strategy & Design",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/bluebear",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/09/05090424/BLU-Flower.jpg",
+    "description": "See how Motto® rebranded Bluebear as a bold AI security brand around trust, autonomy, and an Idea Worth Rallying Around®: Safe to Imagine.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-bravo-ravo",
+    "title": "Bravo",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/bravo/",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2026/08/Bravo_cover.jpg",
+    "description": "A new frequency",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
