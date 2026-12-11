@@ -777,8 +777,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-designing-repeaters-with-different-item-widths-wi-vdra",
