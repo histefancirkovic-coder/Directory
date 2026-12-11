@@ -5372,5 +5372,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claude-duet-work-has-a-new-rhythm-egv7",
+    "title": "Claude Duet: Work has a new rhythm",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:37",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
