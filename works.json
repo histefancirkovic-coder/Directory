@@ -6630,5 +6630,148 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "anyway-studio-synaps-feature-launch-video-0592",
+    "title": "Synaps Feature Launch Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1132300592",
+    "year": 2025,
+    "added": "2026-12-11",
+    "duration": "1:20",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da30fd05a68ede57ae741a_Synaps.png",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-korey-brand-video-5632",
+    "title": "Korey Brand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1132305632",
+    "year": 2025,
+    "added": "2026-12-11",
+    "duration": "1:12",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da341d6556d3bd19cca21f_Korey.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-lindy-launch-video-4164",
+    "title": "Lindy Launch Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1132304164",
+    "year": 2025,
+    "added": "2026-12-11",
+    "duration": "1:02",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da3e6c08506469c11a811b_Lindy.png",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-notch-otch",
+    "title": "Notch",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/notch/",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2025/10/notch_cover.jpg",
+    "description": "New day for technology",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-natureorg-motion-film-film",
+    "title": "Nature.org – Motion film",
+    "client": "Illo",
+    "url": "https://illo.tv/natureorg-motion-film",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2025/10/29/6901f611713d9illo_the-nature-conservancy_thumb.png",
+    "description": "We crafted a motion design story for The Nature Conservancy, where design meets poetry: narrated by Amanda Gorman and shaped through textures and natural palettes.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-attend-rebrand-tend",
+    "title": "Attend Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/attend",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2025/10/30073732/19-ATT-PresDeck.webp",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-outten-golden-rebrand-lden",
+    "title": "Outten & Golden Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/outten-golden",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2025/10/06100901/OG-Hero-05.jpg",
+    "description": "Motto® led the rebrand of Outten & Golden, a nationally recognized law firm that defends the rights of employees.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-lovable-20-rebrand-video-0411",
+    "title": "Lovable 2.0 Rebrand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1123050411",
+    "year": 2025,
+    "added": "2026-12-11",
+    "duration": "1:20",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da2589dfa6dba0c420bde5_Lovable.png",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-contra-400k-views-product-launch-4134",
+    "title": "Contra – 400k+ views. Product launch",
+    "client": "Skale",
+    "url": "https://x.com/contraben/status/1968717444685394134",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/contra-2.jpg",
+    "description": "400k+ views. Product launch",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
