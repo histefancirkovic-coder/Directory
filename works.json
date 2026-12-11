@@ -6007,5 +6007,101 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "skale-taste-25m-views-tbpn-interview-4945",
+    "title": "Taste – 2.5m+ views + TBPN interview.",
+    "client": "Skale",
+    "url": "https://x.com/thaiscbranco_/status/2066912871649574945",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/taste.jpg",
+    "description": "2.5m+ views + TBPN interview.",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-adaline-900k-views-in-person-shoot-4345",
+    "title": "Adaline – 900k+ views. In person shoot.",
+    "client": "Skale",
+    "url": "https://x.com/arshdilbagi/status/2065826083224834345",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/adaline.jpg",
+    "description": "900k+ views. In person shoot.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-poke-acq-by-cognition-7-videos-made-10m-views-generate-5352",
+    "title": "Poke (acq. by Cognition) – 7 videos made. 10m+ views generated",
+    "client": "Skale",
+    "url": "https://x.com/interaction/status/2062575428213285352",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/poke-launch.jpg",
+    "description": "7 videos made. 10m+ views generated",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-replit-16m-views-23-video-3613",
+    "title": "Replit – 1.6m+ views. 2/3 video.",
+    "client": "Skale",
+    "url": "https://x.com/Replit/status/2060097656207413613",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/replit-2.jpg",
+    "description": "1.6m+ views. 2/3 video.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-google-ai-studio-io-launch-film-workspace-android-and--0661",
+    "title": "Google AI Studio – I/O launch film. Workspace, Android and publish in one cut",
+    "client": "Skale",
+    "url": "https://x.com/GoogleAIStudio/status/2056866651812020661",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/google-io.jpg?v=2",
+    "description": "I/O launch film. Workspace, Android and publish in one cut",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-replit-700k-views-33-video-3817",
+    "title": "Replit – 700k views. 3/3 video.",
+    "client": "Skale",
+    "url": "https://x.com/Replit/status/2053891504989753817",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/replit-3.jpg",
+    "description": "700k views. 3/3 video.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
