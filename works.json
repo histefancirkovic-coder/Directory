@@ -7333,5 +7333,101 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-mother-ther",
+    "title": "Mother",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/mother/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/08/Mother_Poster_Reel.jpg",
+    "description": "Born to create",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-taste-aste",
+    "title": "Taste",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/taste/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/08/00-Taste-Cover.png",
+    "description": "Rhythm and grind",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-ymca-illustration-system-ymca",
+    "title": "YMCA – Illustration system",
+    "client": "Illo",
+    "url": "https://illo.tv/ymca",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/08/05/66b093b274815facebook.png",
+    "description": "We designed more than 65 illustrated characters to enhance the inclusivity of the YMCA’s brand.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-parasail-sail",
+    "title": "Parasail",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/parasail",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/08/04134554/Parasail-social-media.jpg",
+    "description": "Motto rebranded a SaaS platform that enhances brand-customer interactions with personalized, multi-channel engagement.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-vibram-bram",
+    "title": "Vibram",
+    "client": "Illo",
+    "url": "https://illo.tv/vibram",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/07/18/66993821b7747header-min.jpg",
+    "description": "For the \"Repair if you care\" campaign, we created a mixed-technique motion design video for Vibram, combining bold internet culture-inspired designs with with footage of exceptional craftsmanship.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-alterscope-cope",
+    "title": "Alterscope",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/alterscope/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/06/alterscope_cover-1.png",
+    "description": "Web3 risks in real time",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
