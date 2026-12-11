@@ -5389,5 +5389,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-you-dot-ymja",
+    "title": "You & Dot",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:01",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
