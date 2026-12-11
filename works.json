@@ -5440,5 +5440,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "slack-agent-infrastructure-how-slack-helps-you-run-ai-agents-44su",
+    "title": "Agent Infrastructure: How Slack Helps You Run AI Agents Safely at Scale",
+    "client": "Slack",
+    "url": "https://www.youtube.com/watch?v=44SUJwi-YcA",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "3:06",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
