@@ -7477,5 +7477,549 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "anyway-studio-sullyai-brand-video-5763",
+    "title": "Sully.ai Brand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/947315763",
+    "year": 2024,
+    "added": "2026-12-11",
+    "duration": "1:07",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/67563cce7278edf4cf7afae3_675176b4efce74ac3e3ef8a5_Sully_ai.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-swedish-house-mafia-tour",
+    "title": "Swedish House Mafia",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/paradise-again-tour/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/05/SHM_Cover_5.jpg",
+    "description": "The big comeback",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-zembo-latifa-tifa",
+    "title": "Zembo Latifa",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/zembo-latifa/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/05/Zembo_Cover_2.jpg",
+    "description": "Artwork for an upcoming artist",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-jbf19-bf19",
+    "title": "JBF19",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/jbf19/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/05/JBF_19.jpg",
+    "description": "Branding an Alternative music festival",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-solfeggio-ggio",
+    "title": "Solfeggio",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/solfeggio/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/05/Solfeggio_Cover.jpg",
+    "description": "A series of musical events",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-njuskalo-kica",
+    "title": "Njuškalo",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/njuskica/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/05/Njuskica_Cover.jpg",
+    "description": "A Furry photoshoot",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-mcdonalds-motion-graphics-series-alds",
+    "title": "McDonald's – Motion graphics series",
+    "client": "Illo",
+    "url": "https://illo.tv/mcdonalds",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/05/08/663b99eda0e5chedaer_D.png",
+    "description": "We created 4 videos in motion design for a digital ad campaign to share how easy and fast it is to use the McDonald's app.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-incidentio-explainer-video-5038",
+    "title": "incident.io Explainer Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/940805038",
+    "year": 2024,
+    "added": "2026-12-11",
+    "duration": "1:16",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/67563cce4dd54eba3e5fd620_67517ad017bb828b6df849d0_incident_io.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-determ-term",
+    "title": "Determ",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/determ/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/04/Determ-Case-cover.png",
+    "description": "Sensible media monitoring",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-natur-atur",
+    "title": "Nátur",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/natur/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/04/Natur_Cover_4.jpg",
+    "description": "Natural born wine",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-colliers-global-campaign-iers",
+    "title": "Colliers – Global Campaign",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/colliers",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/04/19161157/COL-Casestudy-R0-04112406.jpg",
+    "description": "Motto® led the global campaign for Colliers, a leading global real estate services and investment management company.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-airwallex-motion-design-for-money2020-2020",
+    "title": "Airwallex – Motion design for Money20/20",
+    "client": "Illo",
+    "url": "https://illo.tv/airwallex-money2020",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/03/21/65fc4c63eb24cillo_airwallex_money2020-min.jpg",
+    "description": "We created a promo video in motion design for Airwallex to attend the Money2020 tech conference.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-techtalia-conference-branding-alia",
+    "title": "Techtalia, Conference branding",
+    "client": "Illo",
+    "url": "https://illo.tv/techtalia",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/02/12/65ca36fe8f8f4facebook.jpg",
+    "description": "We created the motion identity of Techtalia mixing typography and symbols blending the world of technology with the enchanting backdrop of Venice.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-hot-type-type",
+    "title": "Hot Type",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/hot-type/",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2024/01/Poster-image.png",
+    "description": "Red hot type animations",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-thousand-currents-ents",
+    "title": "Thousand Currents",
+    "client": "Illo",
+    "url": "https://illo.tv/thousand-currents",
+    "year": 2024,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2024/01/08/659be2c1ec140facebook.jpg",
+    "description": "Motion Design for a good cause: we designed a motion video starring bold colors, hyper-geometric patterns and beautiful characters, all to promote good deeds and social commitment.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-uefa-draw-2024-2024",
+    "title": "UEFA Draw 2024",
+    "client": "Illo",
+    "url": "https://illo.tv/uefa-euro-2024",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2023/12/05/656ef548d678cvimeo.jpg",
+    "description": "A symphony of shapes and colors: our UEFA Draw motion video for EURO 2024",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-materra-erra",
+    "title": "Materra",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/materra/",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2023/10/02_Materra_Thumbnail.jpg",
+    "description": "Wellness & Wholeness Hotel",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-ars-futura-tura",
+    "title": "Ars Futura",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/ars-futura/",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2023/10/07_Arsfutura_Shirt.jpg",
+    "description": "Future starts today",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-alibabacom-illustration-system-baba",
+    "title": "alibaba.com – illustration system",
+    "client": "Illo",
+    "url": "https://illo.tv/alibaba",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2023/10/10/65254814ec93dProve.jpg",
+    "description": "Our illustration system for Alibaba ecommerce app, where dynamic characters meet playful shapes. We embraced outlines, dynamic poses, and the concept of a portal, creating a visual language for B2B businesses that resonate with dynamism without corporate stiffness.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-virgin-voyages-ages",
+    "title": "Virgin Voyages",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/virgin-voyages",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/10/10150735/VIR-CaseStudyy-R0-100923_Website-20-copy-29.webp",
+    "description": "Motto developed a brand strategy for Virgin Voyages to activate the brand internally, enabling staff to deliver an Epic Sea Change For All.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-year-of-small-business-yosb",
+    "title": "Year of Small Business",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/yosb",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/10/10150655/YOS-CaseStudy-R0-102623_Website-31-copy-8.webp",
+    "description": "Motto partnered with Hello Alice to elevate the Year of Small Business (YOSB) initiative and created the branding system.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-brooklyn-brewery-wery",
+    "title": "Brooklyn Brewery",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/brooklyn-brewery",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/10/10150753/BRO-CaseStudy-R0-100323_Website-17-copy.webp",
+    "description": "Meet Brooklyn Brewery, a craft beverage company that makes flavorful beer for flavorful people.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-noovie-branding-ovie",
+    "title": "Noovie – Branding",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/noovie",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/10/18122130/NOO-CaseStudy-R0-110123-83.jpg",
+    "description": "When Noovie, part of NCM, decided to enhance its engagement with moviegoers, it turned to Motto for a full-scale brand overhaul.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-bandana-brand-development-dana",
+    "title": "Bandana Brand Development",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/bandana",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10151208/Ban-Cover1-1024x1024.jpg",
+    "description": "Motto® led Bandana, the worker-first job search platform renewing the belief in the American Dream for hourly workers.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-studio-dado-rebrand-dado",
+    "title": "Studio DADO Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/studio-dado",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/14130515/DAD-Case-Section-35.webp",
+    "description": "Explore the rebrand of Studio Dado, an award-winning hospitality interior design firm.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-solidatus-atus",
+    "title": "Solidatus",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/solidatus",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10150951/Sol-Grid-01-min.jpg",
+    "description": "Intelligent data management that allows organizations to rapidly discover, visualize, and understand how data flows through their system.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-interpat-rpat",
+    "title": "Interpat",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/interpat",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10150955/Int-Grid-04-copy.jpg",
+    "description": "The biopharmaceutical Intellectual Property think tank that supports policy makers and implementors to ensure that the ideas of the future can flourish.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-keetsa-etsa",
+    "title": "Keetsa",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/keetsa",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10150852/Kee-Grid-00.jpg",
+    "description": "Keetsa is a DTC brand with stores in Soho, San Francisco, and Berkeley California. Motto was hired to rebrand the direct-to-consumer brand.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-richoux-houx",
+    "title": "Richoux",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/richoux",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10151019/Ric-Grid-min.jpg",
+    "description": "Brand refresh of London’s iconic Richoux, which has been serving the patrons of London and beyond for over 100 years.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-fern-london-restaurant-brand-fern",
+    "title": "Fern London – Restaurant Brand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/fern",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10150949/Fer-Grid-04-min.jpg",
+    "description": "Branding for Fern, a neighborhood bar & restaurant in East Croydon, located on the ground floor of London skyscraper, Ten Degrees.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-mr-fox-public-house-rfox",
+    "title": "Mr Fox Public House",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/mr-fox",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10151229/Mr-Fox-10.webp",
+    "description": "Mr Fox is London's independent neighborhood public house dishing out seasonal menus and creative cocktails from locally sourced British farms.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-meatstack-branding-tack",
+    "title": "Meat:Stack – Branding",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/meat-stack",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2023/09/10151038/Mea-CaseStudy-03.webp",
+    "description": "Meat:Stack is bringing the cheeseburger back to its American roots of quality, flavor, and simplicity to deliver the best burger in the UK.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-first-family-ugv-0582",
+    "title": "First Family UGV",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/854400582",
+    "year": 2023,
+    "added": "2026-12-11",
+    "duration": "1:22",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/67563cd45fd325c80ee81486_654c1743622b5a5f778a8edd_First%2520Family%2520UGV.webp",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-metomic-omic",
+    "title": "Metomic",
+    "client": "Illo",
+    "url": "https://illo.tv/metomic",
+    "year": 2023,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2023/08/28/64ec7d33a4ac1facebook-min.png",
+    "description": "Data security in blurs & vibrant colors: we created a video explainer about sensitive data across the SaaS stack of Metomic.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
