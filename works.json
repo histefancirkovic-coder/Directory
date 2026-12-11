@@ -5474,5 +5474,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "linear-introducing-the-new-linear-cqug",
+    "title": "Introducing the new Linear",
+    "client": "Linear",
+    "url": "https://www.youtube.com/watch?v=cqUgMrqNsog",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:54",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
