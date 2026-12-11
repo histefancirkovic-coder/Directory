@@ -5927,5 +5927,53 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "skale-google-ai-studio-670k-views-custom-urls-launch-7095",
+    "title": "Google AI Studio – 670k+ views. Custom URLs launch",
+    "client": "Skale",
+    "url": "https://x.com/GoogleAIStudio/status/2075595994327077095",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/google-urls.jpg?v=2",
+    "description": "670k+ views. Custom URLs launch",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-lovable-feature-launch-video-4440",
+    "title": "Lovable Feature Launch Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1204604440",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:54",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da2d095b70982e0c9fa4c8_Lovable_design.png",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-lovable-x-google-announcement-video-4724",
+    "title": "Lovable x Google Announcement Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1204604724",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:46",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6a3e532f5ffba272f321434d_Lovable_x_google.jpg",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
