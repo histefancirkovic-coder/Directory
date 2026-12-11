@@ -340,8 +340,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "adyen-the-adyen-treasury-circle-real-talk-on-ai-liquidity-an-ireb",
