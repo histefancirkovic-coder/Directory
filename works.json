@@ -5799,5 +5799,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-size-assets-studio-size-sets",
+    "title": "Size Assets",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/size-assets/",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2026/09/Assets-Cover-01.png",
+    "description": "Timeless digital assets",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
