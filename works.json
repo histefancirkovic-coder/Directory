@@ -6295,5 +6295,340 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "skale-poke-acq-by-cognition-drones-flamethrower-california-8123",
+    "title": "Poke (acq. by Cognition) – Drones + Flamethrower + California",
+    "client": "Skale",
+    "url": "https://x.com/interaction/status/2034713714415608123",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/poke-irl.jpg",
+    "description": "Drones + Flamethrower + California",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-fizzi-izzi",
+    "title": "Fizzi",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/fizzi/",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2026/03/Cover-01.jpg",
+    "description": "Make it fizz",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-lexroom-motion-design-sign",
+    "title": "Lexroom – Motion design",
+    "client": "Illo",
+    "url": "https://illo.tv/lexroom-motion-design",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2026/03/03/69a6fdb6686fdvimeo.jpg",
+    "description": "We created two motion videos for Lexroom — AI legal platform — to help establish presence and clarify purpose, starting from their fresh rebrand.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-barz-illustration-system-stem",
+    "title": "Barz – Illustration system",
+    "client": "Illo",
+    "url": "https://illo.tv/bazr-illustration-system",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2026/03/23/69c10a35992c3illo_bazr_illustration_system_all_reaction_3.gif",
+    "description": "We crafted for Bazr, live commerce platform, a bold illustration system, combining reactions and expressive visuals to bring energy to live interactions.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-protege-tege",
+    "title": "Protege",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/protege",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/03/03111202/PRO-Cover.webp",
+    "description": "Protege’s rebrand by Motto® positions the company as the trusted marketplace for AI-ready, real-world human data and expertise.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-work-louder-bootstrapped-not-a-single-prompt-has-been--8759",
+    "title": "Work Louder (Bootstrapped) – Not a single prompt has been used",
+    "client": "Skale",
+    "url": "https://x.com/MarkKnd/status/2022261281114468759",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/work-louder.jpg",
+    "description": "Not a single prompt has been used",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-blacksmith-brand-video-9693",
+    "title": "Blacksmith Brand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1161259693",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:18",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da34e0025be27c5b3d3087_Blacksmith.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-joy-brand-video-5411",
+    "title": "Joy_ Brand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1161255411",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:51",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da424a18e12a93e64befbe_Joy_.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-superscale-product-video-6963",
+    "title": "Superscale Product Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1161256963",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:40",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da46d5e534894fe019e542_Superscale.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-zencoder-brand-video-7229",
+    "title": "Zencoder Brand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1161257229",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:54",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69dea7568bcbe56359d54f37_Zencoder.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-luminovo-brand-video-4353",
+    "title": "Luminovo Brand Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1161264353",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:25",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da49b3adb9418e0466b808_Luminovo.png",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-ivoai-legal-tech-rebrand-ivo",
+    "title": "Ivo.ai – Legal Tech Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/ivo",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/02/10183638/16_Website.webp",
+    "description": "Rebranding Ivo.ai to lead the contract intelligence category with human-centered AI built to empower modern in-house legal teams.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-route-oute",
+    "title": "Route",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/route",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/02/02190912/ROU-Nike-Hitops.jpg",
+    "description": "Redesigning Route.com and its ecommerce platform to reflect category leadership through premium UX, modular architecture, and intelligent digital storytelling.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-listenlabs-1m-views-in-24-hours-4774",
+    "title": "ListenLabs – 1m+ views in 24 hours.",
+    "client": "Skale",
+    "url": "https://x.com/itsalfredw/status/2011469284749594774",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/listenlabs.jpg",
+    "description": "1m+ views in 24 hours.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-emilie-aubry-ubry",
+    "title": "Emilie Aubry",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/emilie-aubry/",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2026/01/videoframe_0-1.png",
+    "description": "Director's cut",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-essilor-luxottica-motion-series-ries",
+    "title": "Essilor Luxottica – Motion series",
+    "client": "Illo",
+    "url": "https://illo.tv/essilor-motion-series",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2026/01/20/696f4a6abebbeimage-10.png",
+    "description": "We teamed up with Essilor Luxottica to turn complex vision topics into a motion series people actually want to watch.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-goodvets-employer-brand-vets",
+    "title": "GoodVets – Employer Brand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/goodvets",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/01/10120732/Elegant_Spaniel_in_Sunlit_Minimalist_Interior.jpg",
+    "description": "Motto® partnered with GoodVets to create a modern recruitment experience that attracts top veterinary talent and strengthens brand connection.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-uefa-2028-brand-story-video-ideo",
+    "title": "UEFA 2028 – Brand story video",
+    "client": "Illo",
+    "url": "https://illo.tv/uefa-2028-brand-story-video",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2025/12/10/6939442b9f788image-149.png",
+    "description": "Building on the brand identity crafted by VML, we transformed the UEFA EURO 2028 story into motion — through expressive soundwave lines, kinetic typography and a seamless interplay with live-action moments.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-nfl-super-bowl-53-wl53",
+    "title": "NFL Super Bowl 53",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/nfl-superbowl-53",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2025/12/08143702/NFL-02.jpg",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-saastanak-anak",
+    "title": "SaaStanak",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/saastanak/",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2025/11/saastanak_cover_4x3-1024x768.png",
+    "description": "Sun. Sea. Saas.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-croai-roai",
+    "title": "CroAi",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/croai/",
+    "year": 2025,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2025/11/CroAi_Cover.jpg",
+    "description": "Creative Intelligence",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
