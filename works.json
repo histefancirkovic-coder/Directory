@@ -8916,5 +8916,116 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-freiluaf-luaf",
+    "title": "Freiluaf",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/freiluaf/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/Freilauf.jpg",
+    "description": "Illusions about wine",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-cera-cera",
+    "title": "Cera",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/cera/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/Cera.jpg",
+    "description": "Branding a homecare service",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-myzone-zone",
+    "title": "MyZone",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/myzone/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/MyZone.jpg",
+    "description": "A series of events",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-bornfight-ight",
+    "title": "Bornfight",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/bornfight/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/Bornfight.jpg",
+    "description": "Shooting corporate affairs",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-jbf18-bf18",
+    "title": "JBF18",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/jbf-18/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/JBF_18.jpg",
+    "description": "Branding an Alternative music festival",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-adobe-xd-bexd",
+    "title": "Adobe XD",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/adobe-xd/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/Adobe_XD.jpg",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-size-pravi-partner-tner",
+    "title": "Pravi Partner",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/pravipartner/",
+    "year": 2021,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2021/09/Pravi_Partner.jpg",
+    "description": "A sexy vacum cleaning campaign",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
