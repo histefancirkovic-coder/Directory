@@ -9713,5 +9713,389 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-dumbar-apple-pple",
+    "title": "Apple",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/apple",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/apple/759284395c-1780383043/thumbnail-thumb.jpg",
+    "description": "Football Design System",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-meta-connect-nect",
+    "title": "Meta Connect",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/meta-connect",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/meta-connect/d63663a43a-1761667018/thumbnail-thumb.jpg",
+    "description": "An identity for Meta's flagship event of the year",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-utah-jazz-2526",
+    "title": "Utah Jazz",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/utah-jazz-25-26",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/utah-jazz-25-26/5c999f595d-1764946884/thumbnail-thumb.jpg",
+    "description": "Reclaiming the iconic mountains",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-openai-devday25-2025",
+    "title": "OpenAI DevDay25",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/openai-devday-2025",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/openai-devday-2025/9aaf95b354-1769076762/thumbnail-thumb.jpg",
+    "description": "The global event for developers",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-transavia-airlines-avia",
+    "title": "Transavia airlines",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/transavia",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/transavia/9fd4af10c5-1761033486/thumbnail-thumb.jpg",
+    "description": "Refreshing the positioning and identity of a fast growing love brand",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-aithyra-hyra",
+    "title": "Aithyra",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/aithyra",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/aithyra/95ce6a2b0b-1754033069/thumbnail-thumb.jpg",
+    "description": "Designing a European AI-revolution in biomedical sciences",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-openai-film",
+    "title": "OpenAI",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/openai-brand-film",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/openai-brand-film/33e737eb30-1769610733/thumbnail-thumb.jpg",
+    "description": "Bringing the brand to life through sound and motion",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-comedy-central-idents-tral",
+    "title": "Comedy Central idents",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/comedy-central",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/comedy-central/b374a70589-1760353241/thumbnail-thumb.jpg",
+    "description": "Expressing the brand mission: make life funnier",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-demo-2025-2025",
+    "title": "DEMO 2025",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/demo-2025",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/demo-2025/98a03c55f9-1741965752/thumbnail-thumb.jpg",
+    "description": "The largest motion design festival in the world is going global",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-ruhrtriennale-nale",
+    "title": "Ruhrtriennale",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/ruhrtriennale",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/ruhrtriennale/a02d3edf59-1758093540/thumbnail-thumb.jpg",
+    "description": "An identity for a one-of-a-kind cultural festival",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-modyfi-dyfi",
+    "title": "Modyfi",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/modyfi",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/modyfi/8feb8cb07b-1749136768/thumbnail-thumb.jpg",
+    "description": "Dynamic strategy and identity for the pioneering online design platform",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-feyenoord-oord",
+    "title": "Feyenoord",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/feyenoord",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/feyenoord/8e1b9b4de2-1741689602/thumbnail-thumb.jpg",
+    "description": "Refreshing the identity for one of Dutch football’s biggest, most ambitious clubs",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-openai-enai",
+    "title": "OpenAI",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/openai",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/openai/2693a6cd59-1744966313/thumbnail-thumb.jpg",
+    "description": "Ongoing collaboration",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-msi-24league-of-legends-si24",
+    "title": "MSI 24/League of Legends",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/msi-24",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/msi-24/93fbdc92d2-1727077164/thumbnail-thumb.jpg",
+    "description": "Expansive, electrifying identity and motion for the global esports phenomenon",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-utah-jazz-zz50",
+    "title": "Utah Jazz",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/utah-jazz-50",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/utah-jazz-50/3cd98b3347-1710250260/thumbnail-thumb.jpg",
+    "description": "An expanded motion system celebrates 50 years of Jazz basketball",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-instagram-gram",
+    "title": "Instagram",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/instagram",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/instagram/68b1bf0405-1710176357/thumbnail-thumb.jpg",
+    "description": "Creating a vibrant, all-encompassing motion identity system",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-google-sans-flex-flex",
+    "title": "Google Sans Flex",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/google-sans-flex",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/google-sans-flex/de96d05c51-1711019868/thumbnail-thumb.jpg",
+    "description": "Pushing the boundaries of a font",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-into-into",
+    "title": "INTO",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/into",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/into/b60098af0d-1724171562/thumbnail-thumb.jpg",
+    "description": "Branding a meditative innovation",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-demo-2022-2022",
+    "title": "DEMO 2022",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/demo-2022",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/demo-2022/3af71e8cdd-1683638242/thumbnail-thumb.jpg",
+    "description": "Our festival of motion design returns… bigger and better",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-inbo-inbo",
+    "title": "INBO",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/inbo",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/inbo/8cdaa2b256-1723705061/thumbnail-thumb.jpg",
+    "description": "Showing more clarity and pride for the leading architecture firm",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-nn-north-sea-jazz-festival-jazz",
+    "title": "NN North Sea Jazz Festival",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/north-sea-jazz",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/north-sea-jazz/1b3509ee9f-1683640208/thumbnail-thumb.jpg",
+    "description": "Bringing rhythm into design",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-postnl-stnl",
+    "title": "PostNL",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/postnl",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/postnl/40027b1cbb-1693226709/thumbnail-thumb.jpg",
+    "description": "Refreshing the identity of a household name",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-mtv-vmas-2022-2022",
+    "title": "MTV VMAs 2022",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/mtv-vmas-2022",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/mtv-vmas-2022/02b4cf091f-1683639886/thumbnail-thumb.jpg",
+    "description": "An immersive motion campaign for the iconic awards",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-utah-jazz-tion",
+    "title": "Utah Jazz",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/utah-jazz-brand-in-motion",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/utah-jazz-brand-in-motion/8175424a7d-1684870711/thumbnail-thumb.jpg",
+    "description": "Bringing a new identity to life through animation and socials",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
