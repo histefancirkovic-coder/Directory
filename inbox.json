@@ -317,8 +317,9 @@
     ],
     "tool": [],
     "segment": "AP / AR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "adyen-lucchese-adyen-one-seamless-checkout-across-north-amer-_oad",
