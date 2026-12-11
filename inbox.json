@@ -2057,14 +2057,15 @@
     "description": "$500M Series A at $3.5B. Announcement film",
     "thumbnail": "https://skale.solutions/portfolio/genesis.jpg",
     "type": [
-      "Announcement"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-google-ai-studio-190k-views-custom-domains-launch-5003",
