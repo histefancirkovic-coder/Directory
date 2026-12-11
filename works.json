@@ -5591,5 +5591,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "skale-baseten-animated-launch-film-for-baseten-grid-0170",
+    "title": "Baseten – Animated launch film for Baseten Grid",
+    "client": "Skale",
+    "url": "https://x.com/baseten/status/2118068540704260170",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/baseten-grid.jpg",
+    "description": "Animated launch film for Baseten Grid",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
