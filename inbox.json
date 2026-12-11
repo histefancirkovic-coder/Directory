@@ -1781,7 +1781,7 @@
     "duration": "1:30",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -1789,8 +1789,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "wix-studio-dont-ignore-your-footer-build-this-interactive-la-ehvm",
