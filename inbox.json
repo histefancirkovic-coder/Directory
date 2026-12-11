@@ -570,8 +570,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "pika-magi-2-on-pika-9gug",
@@ -592,8 +593,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "synthesia-free-ai-santa-video-anyone-can-do-this-tutorial-irhc",
