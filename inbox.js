@@ -75,6 +75,7 @@
 
   /* ---------- helpers ---------- */
   function ytId(u) { var m = String(u).match(/(?:youtu\.be\/|[?&]v=|\/embed\/|\/shorts\/)([\w-]{11})/); return m ? m[1] : null; }
+  function xId(u) { var m = String(u).match(/(?:x|twitter)\.com\/[^\/]+\/status\/(\d+)/); return m ? m[1] : null; }
   function vmId(u) { var m = String(u).match(/vimeo\.com\/(?:video\/)?(\d+)/); return m ? m[1] : null; }
   function esc(s) { return String(s || '').replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function thumbOf(x) { var y = ytId(x.url); return y ? 'https://i.ytimg.com/vi/' + y + '/mqdefault.jpg' : (x.thumbnail || ''); }
@@ -131,7 +132,7 @@
     $('.ib-list').innerHTML = v.length ? v.map(function (x, i) {
       var y = ytId(x.url), d = S.decision[x.id] || '';
       return '<button class="ib-row ' + d + (i === S.cur ? ' cur' : '') + '" data-i="' + i + '">' +
-        '<span class="ib-th">' + (thumbOf(x) ? '<img loading="lazy" src="' + esc(thumbOf(x)) + '" alt="">' : '') + (x.duration ? '<i>' + x.duration + '</i>' : '') + '</span>' +
+        '<span class="ib-th">' + (thumbOf(x) ? '<img loading="lazy" src="' + esc(thumbOf(x)) + '" alt="" onerror="this.remove()">' : '') + (x.duration ? '<i>' + x.duration + '</i>' : '') + '</span>' +
         '<span class="ib-rt"><b></b><small></small></span><span class="ib-mark"></span></button>';
     }).join('') : '<div class="ib-empty">Nothing left here 🎉</div>';
     v.forEach(function (x, i) {
@@ -150,8 +151,9 @@
       var y = ytId(x.url);
       var vm = vmId(x.url);
       $('.ib-player').innerHTML = y ? '<iframe src="https://www.youtube-nocookie.com/embed/' + y + '?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'
+        : xId(x.url) ? '<iframe src="https://platform.twitter.com/embed/Tweet.html?id=' + xId(x.url) + '&theme=dark&hideThread=true&dnt=true" allow="autoplay; fullscreen" allowfullscreen></iframe>'
         : vm ? '<iframe src="https://player.vimeo.com/video/' + vm + '?autoplay=1" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>'
-        : '<a class="ib-still" href="' + esc(x.url) + '" target="_blank" rel="noopener">' + (x.thumbnail ? '<img src="' + esc(x.thumbnail) + '" alt="">' : '') + (x.description ? '<span>' + esc(x.description) + '</span>' : '') + '</a>';
+        : '<a class="ib-still" href="' + esc(x.url) + '" target="_blank" rel="noopener">' + (x.thumbnail ? '<img src="' + esc(x.thumbnail) + '" alt="" onerror="this.remove()">' : '') + (x.description ? '<span>' + esc(x.description) + '</span>' : '') + '</a>';
       shownId = x.id;
     }
     $('.ib-title').textContent = x.title;
