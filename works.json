@@ -9681,5 +9681,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "illo-tarot-o-bot-obot",
+    "title": "Tarot-o-bot",
+    "client": "Illo",
+    "url": "https://illo.tv/tarot-o-bot",
+    "year": 2020,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2020/04/28/5ea7f9cce51a4illo_Tarotobot_vimeo.jpg",
+    "description": "We celebrated our 7th anniversary as a studio with a special project: we created our very own tarot deck and designed a special tarot-reader to help us predict the future of the creative industry.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
