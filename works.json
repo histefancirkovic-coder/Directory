@@ -5304,5 +5304,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "linear-orbit-by-linear-keynote-by-karri-saarinen-orny",
+    "title": "Orbit (by Linear) keynote by Karri Saarinen",
+    "client": "Linear",
+    "url": "https://www.youtube.com/watch?v=OrNyBV2QYpE",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "22:32",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
