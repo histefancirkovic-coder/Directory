@@ -5863,5 +5863,53 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "illo-araldica-motion-system-lkit",
+    "title": "Araldica – Motion system",
+    "client": "Illo",
+    "url": "https://illo.tv/araldica-motion-toolkit",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2026/08/25/6a8d4ade1ab02illo_araldica_cover-video.jpg",
+    "description": "We built a sound-reactive motion system around heraldry, starting as internal R&D, designed to scale across formats and stay in tune with the music, or even create it.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-madethis-creative-launch-video-for-a-new-startup-1354",
+    "title": "MadeThis – Creative launch video for a new startup",
+    "client": "Skale",
+    "url": "https://x.com/jehovahscript/status/2082868450847031354",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/madethis.jpg?v=2",
+    "description": "Creative launch video for a new startup",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-pilot-protocol-600k-views-within-24h-0657",
+    "title": "Pilot Protocol – 600k+ views within 24h",
+    "client": "Skale",
+    "url": "https://x.com/razvanr/status/2081756497814720657",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/pilot.jpg",
+    "description": "600k+ views within 24h",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
