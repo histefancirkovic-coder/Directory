@@ -616,8 +616,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "figma-figma-prototyping-updates-with-the-agent-motion-play-o-fgh4",
