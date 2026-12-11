@@ -731,8 +731,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "basis-what-are-the-best-ai-agents-for-finance-teams-across-t-l3wn",
