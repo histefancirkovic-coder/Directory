@@ -685,8 +685,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "harvey-how-hni-uses-harvey-for-first-pass-contract-review-vl90",
