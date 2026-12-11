@@ -2167,14 +2167,15 @@
     "description": "3.6m+ views. Out of stealth with Vyb",
     "thumbnail": "https://skale.solutions/portfolio/cocoai.jpg",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "skale-dream-labs-380k-views-out-of-stealth-with-dream-1-8801",
