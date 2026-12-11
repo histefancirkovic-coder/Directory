@@ -6103,5 +6103,197 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-size-farseer-seer",
+    "title": "Farseer",
+    "client": "Studio Size",
+    "url": "https://studio-size.com/work/farseer/",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://studio-size.com/wp-content/uploads/2026/05/Farseer_Cover.jpg",
+    "description": "Get sheet done",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-amp-z-rebrand-ampz",
+    "title": "AMP Z Rebrand",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/amp-z",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/05/27163331/22-AMP-Site-Vis-Facade.webp",
+    "description": "Discover the Amp Z rebrand by Motto®, positioning an AI-era data center infrastructure company for growth, relevance, and market leadership.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "motto-performance-golf-golf",
+    "title": "Performance Golf",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/performance-golf",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2026/05/06070313/01-Hero-1024x826.webp",
+    "description": "See how Motto transformed Performance Golf's positioning, visual identity, and market to connect with modern players and drive growth.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-replit-13-videos-immediate-success-with-over-a-million-6245",
+    "title": "Replit – 1/3 videos. Immediate success with over a million views",
+    "client": "Skale",
+    "url": "https://x.com/Replit/status/2049160182488576245",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/replit-1.jpg",
+    "description": "1/3 videos. Immediate success with over a million views",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-bevel-700k-views-third-video-1746",
+    "title": "Bevel – 700k views. Third video.",
+    "client": "Skale",
+    "url": "https://x.com/greynguyen/status/2048799663638171746",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/bevel.jpg",
+    "description": "700k views. Third video.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-buds-700k-organic-views-yc-launch-video-9800",
+    "title": "Buds – 700k+ organic views. YC Launch video",
+    "client": "Skale",
+    "url": "https://x.com/budapp/status/2046605073741119800",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/buds.jpg",
+    "description": "700k+ organic views. YC Launch video",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-wonder-12m-views-for-a-new-design-tool-2272",
+    "title": "Wonder – 1.2m+ views for a new design tool",
+    "client": "Skale",
+    "url": "https://x.com/usewonder/status/2044099145997402272",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/wonder-2.jpg",
+    "description": "1.2m+ views for a new design tool",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-lovable-brand-commercial-3600",
+    "title": "Lovable Brand Commercial",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1182073600",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:33",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da2b91e12f117225efc259_Lovable_2.png",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-n8n-feature-launch-video-7530",
+    "title": "n8n Feature Launch Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1182057530",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "1:11",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/69da2f693c2d616deb8e518c_n8n.png",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-browserbase-17m-views-in-person-shoot-branding-video-6632",
+    "title": "BrowserBase – 1.7M+ views. In person shoot. Branding video.",
+    "client": "Skale",
+    "url": "https://x.com/pk_iv/status/2041518621290266632",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/browserbase.jpg",
+    "description": "1.7M+ views. In person shoot. Branding video.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "illo-youtube-studio-moments-ents",
+    "title": "YouTube Studio – Moments",
+    "client": "Illo",
+    "url": "https://illo.tv/youtube-studio-moments",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://admin.illo.tv/storage/uploads/2026/04/13/69dcaf2860f48og-image.png",
+    "description": "From signals to language — a motion-driven visual system for YouTube Studio Moments, where luminance, color and animation shape expressive product experiences.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-boltnew-6th-video-for-bolt-0972",
+    "title": "Bolt.new – 6th video for Bolt",
+    "client": "Skale",
+    "url": "https://x.com/boltdotnew/status/2039024467846860972",
+    "year": 2026,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/bolt.jpg",
+    "description": "6th video for Bolt",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
