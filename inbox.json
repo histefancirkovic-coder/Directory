@@ -662,8 +662,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "slack-agent-infrastructure-how-slack-helps-you-run-ai-agents-44su",
