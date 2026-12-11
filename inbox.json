@@ -225,8 +225,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "workday-workday-hr-and-payroll-in-one-place-big-impact-witho-_8pl",
