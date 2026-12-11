@@ -10849,5 +10849,117 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-dumbar-randstad-global-hr-services-stad",
+    "title": "Randstad global HR services",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/randstad",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/randstad/c48cf90258-1682344692/randstad-11-375x.webp",
+    "description": "Setting the international benchmark in staffing and HR",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-european-design-festival-ival",
+    "title": "European Design Festival",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/european-design-festival",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/european-design-festival/ab2cc9b546-1682344696/edfestival-17-375x.webp",
+    "description": "A provocative identity",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-asr-insurances-kasr",
+    "title": "a.s.r. insurances",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/asr",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/asr/0f60c058a0-1682344699/icons-375x.webp",
+    "description": "A platform built for conversation",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-tnt-headquarters-fice",
+    "title": "TNT headquarters",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/tnt-green-office",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/tnt-green-office/2ea9384900-1682344704/tnt-green-office-12-375x.webp",
+    "description": "Designing sustainable signage",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "studio-dumbar-delft-city-marketing-ting",
+    "title": "Delft City Marketing",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/delft-city-marketing",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/delft-city-marketing/956b50aafb-1682344708/delft-09-375x.webp",
+    "description": "Bringing together heritage and innovation",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "skale-scribe-autocapture-launch-film-in-person-shoot-ment",
+    "title": "Scribe – Autocapture launch film. In person shoot.",
+    "client": "Skale",
+    "url": "https://scribe.com/library/autocapture-announcement",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://skale.solutions/portfolio/scribe.jpg",
+    "description": "Autocapture launch film. In person shoot.",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-jigcar-gcar",
+    "title": "Jigcar",
+    "client": "Anyway Studio",
+    "url": "https://www.anywaystudio.com/case-studies/jigcar",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://cdn.prod.website-files.com/653902f99248a0b45e6b57c9/6758b8631a93a5f8c93455de_2.png",
+    "description": "is operational software for the automotive logistics industry, designed to optimize operations for dealer groups and transport providers.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
