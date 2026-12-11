@@ -10961,5 +10961,54 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "anyway-studio-lifeflow-flow",
+    "title": "Lifeflow",
+    "client": "Anyway Studio",
+    "url": "https://www.anywaystudio.com/case-studies/lifeflow",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://cdn.prod.website-files.com/653902f99248a0b45e6b57c9/6758b89a367026e8923ed4f9_3.png",
+    "description": "Liveflow, an intelligent finance and accounting automation platform, recently raised $13.5M in Series A funding and launched Liveflow Next to revolutionize accounting.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "anyway-studio-colleva-leva",
+    "title": "Colleva",
+    "client": "Anyway Studio",
+    "url": "https://www.anywaystudio.com/case-studies/colleva",
+    "year": null,
+    "added": "2026-12-11",
+    "thumbnail": "https://cdn.prod.website-files.com/653902f99248a0b45e6b57c9/675a20a360a404448eef5b15_logo-white.png",
+    "description": "Liveflow, an intelligent finance and accounting automation platform, recently raised $13.5M in Series A funding and launched Liveflow Next to revolutionize accounting.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
+  },
+  {
+    "id": "google-meet-the-gemini-agent-in-google-workspace-punn",
+    "title": "Meet the Gemini agent in Google Workspace",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=PuNNzJUFQGs",
+    "year": 2026,
+    "added": "2026-12-11",
+    "duration": "0:28",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
