@@ -2591,8 +2591,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "anyway-studio-lovable-feature-launch-video-4440",
@@ -2612,8 +2613,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "anyway-studio-lovable-x-google-announcement-video-4724",
@@ -2633,8 +2635,9 @@
     "industry": [],
     "tool": [],
     "segment": "Design studio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "anyway-studio-brew-launch-video-4817",
