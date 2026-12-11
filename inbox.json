@@ -294,8 +294,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-11"
   },
   {
     "id": "tipalti-state-of-ai-in-finance-2026-control-trust-and-roi-ti-dzvk",
