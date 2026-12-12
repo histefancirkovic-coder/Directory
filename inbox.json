@@ -1,5 +1,93 @@
 [
   {
+    "id": "anthropic-get-the-most-out-of-claude-duet-gdha",
+    "title": "Get the most out of Claude Duet",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+    "year": 2026,
+    "added": "2026-12-12",
+    "published": "2026-12-12",
+    "duration": "3:10",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-gpt-63-astra-at-work-jgpr",
+    "title": "GPT-6.3 Astra at work",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+    "year": 2026,
+    "added": "2026-12-12",
+    "published": "2026-12-11",
+    "duration": "0:26",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-keep-exploring-keep-discovering-keep-thinking-oytd",
+    "title": "Keep exploring. Keep discovering. Keep thinking.",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=oYTDHC3gqug",
+    "year": 2026,
+    "added": "2026-12-12",
+    "published": "2026-12-11",
+    "duration": "1:00",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-pipeline-teammate-perplexity-teammates-fiis",
+    "title": "Pipeline Teammate | Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=FIIsZwJ5h4A",
+    "year": 2026,
+    "added": "2026-12-12",
+    "published": "2026-12-11",
+    "duration": "0:37",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "payhawk-zero-touch-onkosten-nul-reisadministratie-payhawk-wi-m2zd",
     "title": "Zero-touch onkosten, nul reisadministratie | Payhawk Winter '26",
     "client": "Payhawk",
