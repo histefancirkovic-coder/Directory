@@ -11010,5 +11010,20 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "brands-in-motion-reactive-grid",
+    "title": "Reactive Grid",
+    "client": "Brands In Motion",
+    "url": "https://www.brandsinmotion.xyz/resource/reframe",
+    "year": 2026,
+    "added": "2026-12-12",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "thumbnail": "thumbs/brands-in-motion-reactive-grid.jpg"
   }
 ]
