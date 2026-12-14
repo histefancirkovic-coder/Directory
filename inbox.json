@@ -1,5 +1,354 @@
 [
   {
+    "id": "notion-from-codebase-to-customer-how-juicebox-scales-product-jewg",
+    "title": "From codebase to customer: How Juicebox scales product expertise",
+    "client": "Notion",
+    "url": "https://www.youtube.com/watch?v=jewgi5rRZWg",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "4:38",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-small-businesses-move-fast-gemini-in-google-workspace-7uyj",
+    "title": "Small businesses move fast. Gemini in Google Workspace moves with them.",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=7UYjB_AxeXA",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "0:31",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-redw-vp-of-finance-michelle-burdett-90-of-journal-entr-dl_b",
+    "title": "REDW VP of Finance Michelle Burdett: 90% of journal entries on Basis",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=dL_BAdBHwUI",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "1:53",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-capri-sun-simplifies-everyday-work-for-global-te-vxe9",
+    "title": "How Capri Sun Simplifies Everyday Work for Global Teams | Workday",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=Vxe9_8I9rPE",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "2:08",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "coupa-direct-procurement-outside-the-erp-99-catalog-purchasi-jtzv",
+    "title": "Direct Procurement Outside the ERP: 99% Catalog Purchasing - Coupa Partner Story",
+    "client": "Coupa",
+    "url": "https://www.youtube.com/watch?v=JTZvGjpWH-g",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "2:14",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Procurement",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "adyen-my-star-at-adyen-diane-t-f_",
+    "title": "My Star at Adyen: Diane",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=T-f_4EvtGUY",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "1:30",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "adyen-the-adyen-treasury-circle-real-talk-on-ai-liquidity-an-i3ie",
+    "title": "The Adyen Treasury Circle: real talk on AI, liquidity and modern treasury",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=I3IEp8wKlLc",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "2:08",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-meet-skydive-in-chatgpt-ptub",
+    "title": "Meet Skydive in ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "2:20",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-introducing-widgets-on-android-_t-8",
+    "title": "Introducing widgets on Android",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=_T-8fcJO9K8",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "0:41",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-introducing-widgets-on-ios-vyf_",
+    "title": "Introducing widgets on iOS",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "0:45",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-running-an-alaskan-fishing-business-with-ai-z8ze",
+    "title": "Running an Alaskan fishing business with AI",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Z8ZEPCJ1wMk",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "2:18",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-whats-new-in-elevenagents-architect-xwx-",
+    "title": "What's new in ElevenAgents Architect",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=xWX-tEisn6M",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "1:56",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-i-made-this-animated-short-in-chatgpt-without-drawing-ezse",
+    "title": "I Made This Animated Short in ChatGPT Without Drawing a Thing",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=EZsEMPfQsGU",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-14",
+    "duration": "6:06",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anyway-studio-augustus-brand-film-4585",
+    "title": "Augustus Brand Film",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1252524585",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-12-03",
+    "duration": "0:50",
+    "description": "",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6b204dbc4039ed1f94f1b9b4_augustus.jpg",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anyway-studio-lovable-ctv-ads-9597",
+    "title": "Lovable CTV Ads",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1219719597",
+    "year": 2026,
+    "added": "2026-12-14",
+    "published": "2026-08-19",
+    "duration": "0:30",
+    "description": "",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6a3e608c1a546affe4a413fa_Lovable_CTV_Ads.jpg",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "studio-dumbar-north-sea-jazz-50-zz50",
+    "title": "North Sea Jazz 50",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/north-sea-jazz-50",
+    "year": null,
+    "added": "2026-12-14",
+    "published": "",
+    "duration": "",
+    "description": "Celebrating 50 years through motion and sound",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/north-sea-jazz-50/e73df51713-1794323845/thumbnail-thumb.jpg",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "anthropic-get-the-most-out-of-claude-duet-gdha",
     "title": "Get the most out of Claude Duet",
     "client": "Anthropic",
