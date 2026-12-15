@@ -12603,5 +12603,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-salesforce-in-claude-t6z0",
+    "title": "Salesforce in Claude",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=t6z0Ea0GwSk",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:24",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
