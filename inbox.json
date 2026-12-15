@@ -20260,7 +20260,7 @@
     "duration": "4:26",
     "description": "",
     "type": [
-      "Educational"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -20268,8 +20268,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-making-sure-ai-chips-dont-overheat-in-space-ktdb",
