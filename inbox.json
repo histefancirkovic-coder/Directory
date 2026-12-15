@@ -22315,8 +22315,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-how-to-spot-scam-messages-with-chatgpt-openai-academy-wy_p",
@@ -22337,8 +22338,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-chatgpt-privacy-what-not-to-share-and-when-to-double--dfaz",
@@ -22359,8 +22361,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-create-a-coloring-page-with-chatgpt-openai-academy-4gyj",
@@ -22381,8 +22384,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-assess-usage-and-value-of-chatgpt-work-ize2",
