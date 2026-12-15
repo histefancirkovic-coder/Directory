@@ -12952,8 +12952,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "runway-ml-first-look-at-happywan-runway-r7la",
@@ -12974,8 +12975,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "harvey-how-harvey-helps-government-lawyers-keep-up-with-grow-nazs",
