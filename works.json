@@ -11991,5 +11991,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-the-all-new-codex-cloud-7bv6",
+    "title": "Meet the all new Codex Cloud",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=7Bv68f5szSU",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "3:24",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
