@@ -21663,7 +21663,7 @@
     "duration": "3:45",
     "description": "",
     "type": [
-      "Announcement"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -21671,8 +21671,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "ramp-introducing-ramp-accounting-bench-hrkp",
