@@ -11770,5 +11770,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "workday-workday-agent-harness-ai-agents-that-get-real-work-d-mbty",
+    "title": "Workday Agent Harness: AI Agents That Get Real Work Done",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=mBTYml4asjI",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:00",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
