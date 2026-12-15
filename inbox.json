@@ -21234,8 +21234,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-sheets-canvas-turn-project-trackers-into-dynamic-kanb-lxuw",
@@ -21256,8 +21257,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-create-hd-videos-at-no-cost-with-gemini-in-google-vid-lzmd",
