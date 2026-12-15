@@ -544,8 +544,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-zero-reporting-manuel-zero-changement-dentite-payhaw-bihm",
@@ -566,8 +567,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-de-la-demande-dachat-au-paiement-en-pilote-automatiq-csnv",
@@ -588,8 +590,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-notes-de-frais-zero-touch-zero-gestion-des-voyages-p-e1ty",
