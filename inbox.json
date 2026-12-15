@@ -950,7 +950,7 @@
     "duration": "0:30",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -958,8 +958,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anaplan-anaplan-ai-gateway-jul8",
