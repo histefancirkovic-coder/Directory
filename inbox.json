@@ -24377,7 +24377,7 @@
     "duration": "1:26",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -24385,8 +24385,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-claude-fable-51-runs-the-forecast-overnight-s9ij",
