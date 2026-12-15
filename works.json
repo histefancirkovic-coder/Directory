@@ -11226,5 +11226,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-gpt-63-astra-at-work-jgpr",
+    "title": "GPT-6.3 Astra at work",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:26",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
