@@ -12875,5 +12875,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claude-fable-51-runs-the-forecast-overnight-s9ij",
+    "title": "Claude Fable 5.1 runs the forecast overnight",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=S9IJ1GgAAxE",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:15",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
