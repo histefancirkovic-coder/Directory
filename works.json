@@ -11532,5 +11532,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "perplexity-introducing-multiplayer-for-teammates-f305",
+    "title": "Introducing Multiplayer for Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=f3051A6RXGU",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:53",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
