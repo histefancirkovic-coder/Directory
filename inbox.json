@@ -1073,8 +1073,9 @@
     ],
     "tool": [],
     "segment": "Tax",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-what-could-ai-help-us-discover-eog1",
