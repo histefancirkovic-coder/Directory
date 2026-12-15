@@ -20950,7 +20950,7 @@
     "duration": "1:43",
     "description": "",
     "type": [
-      "Educational"
+      "Ads"
     ],
     "discipline": [],
     "industry": [
@@ -20958,8 +20958,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "paypal-hotelplanner-x-paypal-gkd4",
