@@ -12806,7 +12806,7 @@
     "duration": "1:09",
     "description": "",
     "type": [
-      "Other"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -12814,8 +12814,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "floqast-what-an-operational-audit-of-ai-looks-like-control-f-oudx",
