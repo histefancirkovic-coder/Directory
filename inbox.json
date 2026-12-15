@@ -444,7 +444,7 @@
     "duration": "0:37",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -452,8 +452,9 @@
     ],
     "tool": [],
     "segment": "AI search",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-zero-touch-onkosten-nul-reisadministratie-payhawk-wi-m2zd",
