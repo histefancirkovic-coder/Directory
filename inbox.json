@@ -12714,7 +12714,7 @@
     "duration": "0:20",
     "description": "",
     "type": [
-      "Other"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -12722,8 +12722,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "ideogram-introducing-ideogram-46-dev-the-most-precise-open-e-jvjw",
