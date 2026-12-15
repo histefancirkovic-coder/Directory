@@ -12365,5 +12365,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-figma-motion-basics-use-shaders-in-your-animations-spmh",
+    "title": "Figma Motion basics: Use shaders in your animations",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=spMhSWAmduw",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:42",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
