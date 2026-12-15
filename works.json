@@ -12433,5 +12433,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-reimagining-it-with-chatgpt-q_me",
+    "title": "Reimagining IT with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Q_MEaNdMpZw",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "3:29",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
