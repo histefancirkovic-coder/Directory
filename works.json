@@ -12484,5 +12484,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claude-cowork-and-chat-are-now-one-claude-qmuf",
+    "title": "Claude Cowork and chat are now one Claude",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=qMUf-jwSpMo",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:12",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
