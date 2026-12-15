@@ -13090,8 +13090,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "basis-how-redws-finance-team-closes-three-days-faster-with-b-kca9",
