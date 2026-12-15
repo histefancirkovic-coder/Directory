@@ -19992,8 +19992,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "miro-inside-one-founders-ai-product-copilot-built-on-miro-mc-boi4",
