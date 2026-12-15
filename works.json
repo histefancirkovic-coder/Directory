@@ -11651,5 +11651,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-now-available-chatgpt-for-real-estate-5dsb",
+    "title": "Now available: ChatGPT for Real Estate",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=5dsbNngehvs",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:06",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
