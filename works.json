@@ -12892,5 +12892,21 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "koto-international-creative-agency",
+    "title": "Koto — International creative agency building impactful brands",
+    "client": "Koto",
+    "url": "https://koto.com/",
+    "year": 2026,
+    "added": "2026-12-15",
+    "description": "Creative studio partnering with brands like Amazon, Instagram and Microsoft — brand, identity and motion.",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "thumbnail": "https://cdn.sanity.io/images/sbsn7wuy/production/5ca8fb4194fcd82fbe6b83b6d701f1f8cfc7f163-1200x630.png"
   }
 ]
