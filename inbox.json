@@ -13228,8 +13228,9 @@
     ],
     "tool": [],
     "segment": "AI search",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "netsuite-how-vatn-uses-netsuite-to-track-undersea-drone-prod-x53_",
