@@ -12008,5 +12008,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-introducing-dots-always-on-agents-built-to-handle-eve-uxsp",
+    "title": "Introducing dots, always-on agents built to handle everything.",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=uXspbC2srEQ",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:28",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
