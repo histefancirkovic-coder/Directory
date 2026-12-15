@@ -21893,7 +21893,7 @@
     "duration": "1:06",
     "description": "",
     "type": [
-      "Educational"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -21901,8 +21901,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-how-life-looks-without-gemini-in-google-drive-3uef",
