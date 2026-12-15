@@ -21134,7 +21134,7 @@
     "duration": "1:16",
     "description": "",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -21142,8 +21142,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-get-stuff-done-with-chatgpt-voice-96og",
