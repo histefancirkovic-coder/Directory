@@ -156,8 +156,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-meet-skydive-in-chatgpt-ptub",
