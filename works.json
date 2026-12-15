@@ -11753,5 +11753,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "workday-workday-student-administration-agent-ai-for-higher-e-7e4v",
+    "title": "Workday Student Administration Agent: AI for Higher Education",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=7E4vzKmIlLg",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:35",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
