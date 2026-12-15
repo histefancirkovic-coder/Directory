@@ -12144,5 +12144,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "vercel-how-rogo-ships-agent-written-code-to-production-in-5--gz_g",
+    "title": "How Rogo ships agent-written code to production in 5 minutes on Vercel",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=GZ_gl6k2HmU",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:11",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
