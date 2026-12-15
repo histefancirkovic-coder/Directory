@@ -13343,8 +13343,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-workday-agents-build-govern-and-trust-ai-agents-2mls",
@@ -13365,8 +13366,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-workday-procurement-agent-orchestrate-smarter-source-yzdd",
