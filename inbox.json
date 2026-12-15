@@ -21694,8 +21694,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-use-chatgpt-work-to-ground-analysis-in-your-semantic--bbnt",
