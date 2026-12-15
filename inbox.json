@@ -23948,8 +23948,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-90-faster-search-how-gemini-enterprise-powers-interna-yped",
@@ -23970,8 +23971,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-how-hr-teams-cut-time-to-hire-by-70-using-gemini-ente-82kq",
@@ -23992,8 +23994,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-from-days-to-minutes-replacing-manual-risk-reviews-wi-mghg",
