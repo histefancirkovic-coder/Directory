@@ -11076,5 +11076,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-skydive-in-chatgpt-ptub",
+    "title": "Meet Skydive in ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:20",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
