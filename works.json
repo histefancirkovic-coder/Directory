@@ -12671,5 +12671,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-data-agent-in-chatgpt-work-msia",
+    "title": "Data agent in ChatGPT Work",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=MSiAd36bGeQ",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:12",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
