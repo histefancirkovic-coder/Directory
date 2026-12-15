@@ -11940,5 +11940,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-telecommunications-support-by-elevenagents-eleven-4yot",
+    "title": "Telecommunications support by ElevenAgents | Eleven v4 Turbo",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=4YOTifamHqE",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:39",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
