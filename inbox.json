@@ -19946,8 +19946,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "figma-teach-figmas-agent-your-design-system-add-guidelines-t-midl",
