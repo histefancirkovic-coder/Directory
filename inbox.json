@@ -21533,8 +21533,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-one-prompt-a-feature-built-and-tested-ramp-gpt-6-astr-p7tj",
@@ -21555,8 +21556,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-a-staff-engineer-collaborator-notions-first-look-at-g-dtnl",
