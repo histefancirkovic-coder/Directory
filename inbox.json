@@ -22039,8 +22039,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-jump-trading-points-gpt-6-astra-to-its-most-ambiguous-s495",
