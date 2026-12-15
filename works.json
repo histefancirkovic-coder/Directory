@@ -12858,5 +12858,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claude-fable-51-builds-the-ops-review-in-slack-g3vw",
+    "title": "Claude Fable 5.1 builds the ops review in Slack",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=G3vwVsh9RtU",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:26",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
