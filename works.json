@@ -11702,5 +11702,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "quickbooks-introducing-quickbooks-in-claude-4dns",
+    "title": "Introducing QuickBooks in Claude",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=4DnsjRq1L0Y",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:26",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
