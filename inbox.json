@@ -1456,7 +1456,7 @@
     "duration": "0:57",
     "description": "",
     "type": [
-      "Demo"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -1464,8 +1464,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "novo-how-to-add-money-to-novo-by-wire-transfer-occj",
