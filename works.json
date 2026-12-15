@@ -11277,5 +11277,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "payhawk-zero-touch-onkosten-nul-reisadministratie-payhawk-wi-m2zd",
+    "title": "Zero-touch onkosten, nul reisadministratie | Payhawk Winter '26",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=m2zdrfjSwY8",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:07",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
