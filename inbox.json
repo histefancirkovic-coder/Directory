@@ -13021,8 +13021,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "pilot-meridians-branded-client-portal-for-client-requests-fi-bykg",
