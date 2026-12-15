@@ -23112,7 +23112,7 @@
     "duration": "0:57",
     "description": "",
     "type": [
-      "Customer story"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -23120,8 +23120,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-gpt-6-astra-first-impressions-from-businesses-n-dq",
