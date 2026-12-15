@@ -22660,8 +22660,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "slack-what-is-conversational-crm-explained-in-60-seconds-sla-uk8h",
