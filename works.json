@@ -11821,5 +11821,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "figma-teach-figmas-agent-your-design-system-add-guidelines-t-midl",
+    "title": "Teach Figma's agent your design system | Add guidelines to your Figma library",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=MidLjQLejyE",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "3:21",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": []
   }
 ]
