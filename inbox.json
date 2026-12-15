@@ -375,7 +375,7 @@
     "duration": "3:10",
     "description": "",
     "type": [
-      "Feature launch"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -383,8 +383,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-gpt-63-astra-at-work-jgpr",
