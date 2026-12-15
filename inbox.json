@@ -22675,7 +22675,7 @@
     "duration": "1:16",
     "description": "",
     "type": [
-      "Educational"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -22683,8 +22683,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-save-time-and-work-smarter-with-gemini-in-google-chat-bwjd",
