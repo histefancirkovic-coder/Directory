@@ -23074,8 +23074,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "paypal-paypal-platform-solutions-explained-4kjj",
