@@ -22085,8 +22085,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "canva-unlock-the-way-you-work-with-aws-elevenlabs-ai-vision--etrb",
@@ -22107,8 +22108,9 @@
     ],
     "tool": [],
     "segment": "Design tools",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-generate-and-edit-graphics-with-google-pics-bxfh",
