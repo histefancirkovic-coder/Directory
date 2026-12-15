@@ -24086,8 +24086,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-introducing-gpt-6-astra-the-most-intelligent-and-alig-1qns",
@@ -24108,8 +24109,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "slack-slack-school-get-started-with-block-kit-builder-zl1i",
