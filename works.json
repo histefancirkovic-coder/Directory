@@ -11906,5 +11906,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-getting-started-with-claude-tag-_f_r",
+    "title": "Getting started with Claude Tag",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=_f_rtbW_uFM",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "3:00",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
