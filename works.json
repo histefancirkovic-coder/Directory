@@ -12688,5 +12688,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-chatgpt-work-now-powered-by-gpt-6-astra-kugj",
+    "title": "ChatGPT Work, now powered by GPT-6 Astra",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=kuGjypoJKwk",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:57",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
