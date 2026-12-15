@@ -12382,5 +12382,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-projects-are-now-a-conversation-with-claude-5qt_",
+    "title": "Projects are now a conversation with Claude",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=5qt_aGyAsKk",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:23",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
