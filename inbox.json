@@ -20053,7 +20053,7 @@
     "duration": "0:33",
     "description": "",
     "type": [
-      "Ads"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -20061,8 +20061,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-meet-the-new-codex-cli-pubc",
