@@ -12501,5 +12501,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-reception-powered-by-elevenagents-3roj",
+    "title": "Introducing Reception, powered by ElevenAgents",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=3RojrjVVFSg",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:33",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
