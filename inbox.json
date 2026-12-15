@@ -973,7 +973,7 @@
     "duration": "0:21",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -981,8 +981,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "robinhood-the-dividend-dilemma-rethinking-investment-income--jrjc",
@@ -1003,8 +1004,9 @@
     ],
     "tool": [],
     "segment": "Investing",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "coinbase-why-does-it-take-so-long-to-get-your-money-zxgn",
