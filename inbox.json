@@ -20015,8 +20015,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-mods-in-claude-code-change-how-claude-code-works-yuuf",
@@ -20037,8 +20038,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-the-search-make-the-worlds-catchiest-ad-100000-co-3wmj",
