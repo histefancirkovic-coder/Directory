@@ -20176,8 +20176,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-how-an-anthropic-designer-uses-claude-slides-bvxi",
