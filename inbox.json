@@ -866,8 +866,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "netsuite-netsuite-quickstart-free-ai-powered-finance-softwar-ezrk",
