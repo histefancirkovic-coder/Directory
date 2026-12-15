@@ -23802,7 +23802,7 @@
     "duration": "2:35",
     "description": "",
     "type": [
-      "Ads"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -23810,8 +23810,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-use-chatgpt-work-to-build-custom-creative-tools-d-qt",
@@ -23832,8 +23833,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-use-chatgpt-images-to-explore-campaign-concepts-ez-a",
