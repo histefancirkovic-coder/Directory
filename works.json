@@ -11957,5 +11957,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-municipal-services-powered-by-elevenagents-eleven-ovvq",
+    "title": "Municipal services powered by ElevenAgents | Eleven v4 Turbo",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=ovVqGCPdcfg",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:24",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
