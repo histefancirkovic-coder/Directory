@@ -12467,5 +12467,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-meet-claude-slides-claude-design-and-claude-docs-to5n",
+    "title": "Meet Claude Slides, Claude Design and Claude Docs",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=To5nrYqvR44",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:35",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
