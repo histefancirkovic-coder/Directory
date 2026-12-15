@@ -22008,7 +22008,7 @@
     "duration": "1:18",
     "description": "",
     "type": [
-      "Customer story"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -22016,8 +22016,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-chatgpt-for-word-is-now-available-lxvm",
