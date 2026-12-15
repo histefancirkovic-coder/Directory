@@ -12586,5 +12586,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-frontier-day-claude-for-startups-lqkc",
+    "title": "Frontier Day | Claude for startups",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=LQkcGtkSLNQ",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:08",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
