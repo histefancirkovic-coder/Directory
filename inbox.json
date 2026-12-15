@@ -1326,8 +1326,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-gpt-63-astra-can-perceive-motion-and-sound-directly-0wpp",
