@@ -240,7 +240,7 @@
     "duration": "2:18",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -248,8 +248,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-whats-new-in-elevenagents-architect-xwx-",
