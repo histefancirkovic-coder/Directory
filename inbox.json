@@ -12837,8 +12837,9 @@
     ],
     "tool": [],
     "segment": "Accounting & close",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "fieldguide-field-auditor-for-sox-a-full-control-test-in-one--w2t5",
