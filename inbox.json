@@ -13389,8 +13389,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-faster-decisions-with-governed-answers-you-can-defen-czvd",
@@ -13411,8 +13412,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-workday-trusted-agent-platform-govern-every-ai-agent--0sa",
