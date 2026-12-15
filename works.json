@@ -12297,5 +12297,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-use-chatgpt-work-to-tailor-dashboards-for-every-stake-wb8m",
+    "title": "Use ChatGPT Work to tailor dashboards for every stakeholder",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Wb8MhkpQpX8",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:10",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
