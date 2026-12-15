@@ -11144,5 +11144,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-whats-new-in-elevenagents-architect-xwx-",
+    "title": "What's new in ElevenAgents Architect",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=xWX-tEisn6M",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:56",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
