@@ -12824,5 +12824,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "google-create-interactive-mini-apps-with-sheets-canvas-qnnn",
+    "title": "Create interactive mini-apps with Sheets canvas",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=qnNn6tsW-2U",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:15",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
