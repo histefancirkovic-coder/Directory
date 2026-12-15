@@ -1533,8 +1533,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "apple-the-new-iphone-duo-a-foldable-iphone-with-the-largest--6dpa",
