@@ -12790,5 +12790,39 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-first-impressions-of-gpt-6-astra-from-developers--tty",
+    "title": "First impressions of GPT-6 Astra from developers",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=-TTyyY3VWh8",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:27",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
+  },
+  {
+    "id": "openai-introducing-gpt-6-astra-the-most-intelligent-and-alig-1qns",
+    "title": "Introducing GPT-6 Astra: the most intelligent and aligned model in the world.",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=1QNsdr-Qx_I",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:43",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
