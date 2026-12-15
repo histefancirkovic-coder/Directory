@@ -13251,8 +13251,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-episode-eight-the-translators-edge-selling-what-the--5sti",
@@ -13273,8 +13274,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-switching-gears-from-wall-street-analyst-to-healthca-m_0t",
