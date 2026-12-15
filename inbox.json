@@ -1410,7 +1410,7 @@
     "duration": "2:25",
     "description": "",
     "type": [
-      "Customer story"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -1418,8 +1418,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "suno-field-trip-to-the-future-suno-x-fwb-fest-gtnw",
