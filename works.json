@@ -11127,5 +11127,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-running-an-alaskan-fishing-business-with-ai-z8ze",
+    "title": "Running an Alaskan fishing business with AI",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Z8ZEPCJ1wMk",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:18",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
