@@ -20398,7 +20398,7 @@
     "duration": "2:39",
     "description": "",
     "type": [
-      "Customer story"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -20406,8 +20406,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-municipal-services-powered-by-elevenagents-eleven-ovvq",
