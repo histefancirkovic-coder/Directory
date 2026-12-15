@@ -11294,5 +11294,39 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "payhawk-van-inkoopaanvraag-tot-betaling-op-de-automatische-p-nzoy",
+    "title": "Van inkoopaanvraag tot betaling, op de automatische piloot | Payhawk Winter '26",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=nzoY0YTr8Ys",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:47",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
+  },
+  {
+    "id": "payhawk-nul-handmatige-rapportage-nul-wisselen-tussen-entite-aps_",
+    "title": "Nul handmatige rapportage, nul wisselen tussen entiteiten | Payhawk Winter '26",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=ApS_jXvGnpc",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:12",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
