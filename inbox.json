@@ -1188,8 +1188,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-eye-vdj-masa-the-dj-who-found-his-singing-voice-i-fx-v",
