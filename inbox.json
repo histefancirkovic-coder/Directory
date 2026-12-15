@@ -13113,8 +13113,9 @@
     ],
     "tool": [],
     "segment": "Accounting (AI)",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-how-la-z-boys-chro-is-using-ai-to-cut-friction-at-wo-9naa",
@@ -13135,8 +13136,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-how-esri-australia-streamlined-contract-management-w-0re9",
