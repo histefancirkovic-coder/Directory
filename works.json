@@ -11464,5 +11464,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-breaking-world-records-with-chatgpt-bh7f",
+    "title": "Breaking world records with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=bh7FcWQdr7A",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:17",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
