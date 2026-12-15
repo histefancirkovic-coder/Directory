@@ -24224,8 +24224,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "cursor-grok-build-nokia-analyzes-50m-lines-of-code-in-two-we-umi2",
@@ -24246,8 +24247,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-translate-static-ads-into-37-languages-with-ai-fu-1nyt",
