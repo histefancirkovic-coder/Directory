@@ -24201,8 +24201,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-use-your-voice-to-get-more-done-in-gmail-docs-and-kee-4p3i",
