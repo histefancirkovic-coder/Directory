@@ -21326,8 +21326,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-claude-opus-55-rebuilds-earthrise-in-3d-down-to-th-ov-b",
