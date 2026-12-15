@@ -20705,8 +20705,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-testing-ai-chips-to-survive-in-space-8npg",
