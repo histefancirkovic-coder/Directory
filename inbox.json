@@ -21456,7 +21456,7 @@
     "duration": "1:25",
     "description": "",
     "type": [
-      "Customer story"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -21464,8 +21464,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "miro-build-a-better-product-workflow-in-miro-8xcb",
