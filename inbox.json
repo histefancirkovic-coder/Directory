@@ -21180,7 +21180,7 @@
     "duration": "2:11",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -21188,8 +21188,9 @@
     ],
     "tool": [],
     "segment": "Dev platform",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "supabase-the-future-of-ai-nfp1",
