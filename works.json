@@ -12722,5 +12722,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-templates-with-chatgpt-images-25--vuk",
+    "title": "Templates with ChatGPT Images 2.5",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=-VukmrOT1eE",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:28",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
