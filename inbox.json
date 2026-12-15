@@ -21717,8 +21717,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-use-chatgpt-work-to-build-dashboards-from-a-business--gzcs",
@@ -21739,8 +21740,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-use-chatgpt-work-to-tailor-dashboards-for-every-stake-wb8m",
