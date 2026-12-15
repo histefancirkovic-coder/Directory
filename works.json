@@ -12399,5 +12399,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-astra-for-law-frontier-intelligence-built-for-your-pr-yeeg",
+    "title": "Astra for Law: Frontier intelligence built for your practice.",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=YeeGHCixr7o",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:18",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
