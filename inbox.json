@@ -1050,8 +1050,9 @@
     ],
     "tool": [],
     "segment": "Crypto",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "avalara-qa-with-customer-rachael-marley-aam0",
