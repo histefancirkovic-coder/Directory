@@ -21579,8 +21579,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-a-jaw-drop-literally-how-cooley-is-reimagining-ipos-w-4swq",
