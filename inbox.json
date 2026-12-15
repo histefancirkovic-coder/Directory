@@ -12698,8 +12698,9 @@
     ],
     "tool": [],
     "segment": "AI search",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "pika-nano-banana-3-on-pika-1jb9",
