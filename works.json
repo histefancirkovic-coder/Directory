@@ -12263,5 +12263,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-which-claude-model-should-you-use-71-8",
+    "title": "Which Claude model should you use?",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=71-8fJIGi34",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "3:45",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
