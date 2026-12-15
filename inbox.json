@@ -21050,8 +21050,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-googles-latest-moonshot-to-put-machine-learning-in-sp-o1jk",
