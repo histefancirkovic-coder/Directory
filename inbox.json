@@ -22468,7 +22468,7 @@
     "duration": "1:24",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -22476,8 +22476,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-create-ai-ads-in-claude-with-elevenlabs-full-tuto-bw3e",
