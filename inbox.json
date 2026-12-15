@@ -467,7 +467,7 @@
     "duration": "2:07",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -475,8 +475,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-van-inkoopaanvraag-tot-betaling-op-de-automatische-p-nzoy",
