@@ -21985,7 +21985,7 @@
     "duration": "1:23",
     "description": "",
     "type": [
-      "Interview"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -21993,8 +21993,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-astra-for-law-frontier-intelligence-built-for-your-pr-yeeg",
