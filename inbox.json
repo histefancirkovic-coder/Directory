@@ -12783,7 +12783,7 @@
     "duration": "2:52",
     "description": "",
     "type": [
-      "Interview"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -12791,8 +12791,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-nano-banana-3-has-arrived-in-google-pics-p8lz",
