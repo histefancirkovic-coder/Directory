@@ -12737,7 +12737,7 @@
     "duration": "1:29",
     "description": "",
     "type": [
-      "Feature launch"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -12745,8 +12745,9 @@
     ],
     "tool": [],
     "segment": "AI image",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "canva-meet-cora-your-imagination-has-a-new-assistant-3gz9",
