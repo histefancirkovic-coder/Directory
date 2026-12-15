@@ -12898,7 +12898,7 @@
     "duration": "1:30",
     "description": "",
     "type": [
-      "Demo"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -12906,8 +12906,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-now-available-chatgpt-for-real-estate-5dsb",
