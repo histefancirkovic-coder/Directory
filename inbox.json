@@ -64,8 +64,9 @@
     ],
     "tool": [],
     "segment": "Accounting (AI)",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-how-capri-sun-simplifies-everyday-work-for-global-te-vxe9",
