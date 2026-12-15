@@ -490,7 +490,7 @@
     "duration": "1:47",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -498,8 +498,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-nul-handmatige-rapportage-nul-wisselen-tussen-entite-aps_",
@@ -512,7 +513,7 @@
     "duration": "1:12",
     "description": "",
     "type": [
-      "Demo"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -520,8 +521,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-welkom-bij-zero-touch-finance-payhawk-winter-26-dn3d",
