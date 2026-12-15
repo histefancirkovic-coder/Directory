@@ -24132,8 +24132,9 @@
     ],
     "tool": [],
     "segment": "Productivity",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-how-microfusion-reclaimed-1140-hours-across-300-store-bsy-",
@@ -24154,8 +24155,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-create-interactive-mini-apps-with-sheets-canvas-qnnn",
