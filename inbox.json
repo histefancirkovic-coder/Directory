@@ -13542,7 +13542,7 @@
     "duration": "0:53",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -13550,8 +13550,9 @@
     ],
     "tool": [],
     "segment": "AI video",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-rentokil-ai-boost-bites-build-a-due-diligence-gem-humh",
