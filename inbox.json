@@ -636,8 +636,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-gastos-zero-touch-y-viajes-sin-papeleo-payhawk-winte-kbeu",
@@ -658,8 +659,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-de-la-solicitud-de-compra-al-pago-en-piloto-automati-am4w",
@@ -680,8 +682,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-sin-informes-manuales-ni-cambios-de-entidad-payhawk--gmj1",
@@ -702,8 +705,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-bienvenido-a-las-finanzas-zero-touch-payhawk-winter--ycz4",
@@ -724,8 +728,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-zero-touch-spesen-null-reiseaufwand-payhawk-winter-2-debk",
@@ -746,8 +751,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-von-der-bestellanforderung-bis-zur-zahlung-automatis-xuvg",
@@ -768,8 +774,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "payhawk-from-purchase-request-to-payment-on-autopilot-payhaw-qiuu",
@@ -790,8 +797,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "moss-how-finance-teams-shaped-the-way-we-build-finance-ai-qzd5",
