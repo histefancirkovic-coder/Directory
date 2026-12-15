@@ -11396,5 +11396,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-what-could-ai-help-us-discover-eog1",
+    "title": "What could AI help us discover?",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "36:05",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
