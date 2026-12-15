@@ -13067,8 +13067,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "quickbooks-coffee-shop-saves-hours-on-data-cleanup-using-qui-0ryk",
