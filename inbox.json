@@ -12929,8 +12929,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-how-sierra-used-codex-to-test-100-pull-requests-xs5e",
