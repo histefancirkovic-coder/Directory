@@ -12450,5 +12450,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "google-generate-and-edit-graphics-with-google-pics-bxfh",
+    "title": "Generate and edit graphics with Google Pics",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=bxFHhzDIZsw",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:04",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
