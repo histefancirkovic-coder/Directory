@@ -11193,5 +11193,21 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "studio-dumbar-north-sea-jazz-50-zz50",
+    "title": "North Sea Jazz 50",
+    "client": "Studio Dumbar",
+    "url": "https://studiodumbar.com/work/north-sea-jazz-50",
+    "year": null,
+    "added": "2026-12-15",
+    "thumbnail": "https://studiodumbar.com/media/pages/work/north-sea-jazz-50/e73df51713-1794323845/thumbnail-thumb.jpg",
+    "description": "Celebrating 50 years through motion and sound",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": []
   }
 ]
