@@ -843,8 +843,9 @@
     ],
     "tool": [],
     "segment": "Spend management",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "moss-why-autonomy-isnt-the-right-promise-for-finance-ai-wlyu",
