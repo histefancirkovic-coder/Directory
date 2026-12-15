@@ -12178,5 +12178,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-claude-opus-55-1f13",
+    "title": "Introducing Claude Opus 5.5",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=1f13Bl1sYkw",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:20",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
