@@ -11209,5 +11209,22 @@
     "discipline": [],
     "industry": [],
     "tool": []
+  },
+  {
+    "id": "anthropic-get-the-most-out-of-claude-duet-gdha",
+    "title": "Get the most out of Claude Duet",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=GdhaI9s6Unc",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "3:10",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
