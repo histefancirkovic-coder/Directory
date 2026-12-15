@@ -24170,7 +24170,7 @@
     "duration": "1:15",
     "description": "",
     "type": [
-      "Other"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -24178,8 +24178,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-need-an-interactive-study-planner-a-drag-and-drop-wed-ge56",
