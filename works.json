@@ -11719,5 +11719,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-memory-and-routines-in-elevenagents-fs0q",
+    "title": "Introducing Memory and Routines in ElevenAgents",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=FS0qdw5rO4M",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:37",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
