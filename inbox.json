@@ -22238,7 +22238,7 @@
     "duration": "0:33",
     "description": "",
     "type": [
-      "Customer story"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -22246,8 +22246,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-meet-chatgpt-ask-your-first-question-openai-academy-4utn",
