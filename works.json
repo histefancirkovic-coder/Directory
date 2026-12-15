@@ -11872,5 +11872,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "google-making-sure-ai-chips-dont-overheat-in-space-ktdb",
+    "title": "Making sure AI chips don’t overheat in space",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=ktdbUIZKeSE",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:13",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
