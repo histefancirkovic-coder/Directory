@@ -11838,5 +11838,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-the-search-make-the-worlds-catchiest-ad-100000-co-3wmj",
+    "title": "The Search: Make the World’s Catchiest Ad | $100,000 Competition",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=3wMjqko_v40",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:33",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
