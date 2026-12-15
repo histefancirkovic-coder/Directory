@@ -20130,8 +20130,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "replit-growing-a-family-run-company-15-made-on-replit-ljzg",
