@@ -21295,7 +21295,7 @@
     "duration": "0:20",
     "description": "",
     "type": [
-      "Feature launch"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -21303,8 +21303,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-gps-explained-by-claude-opus-55-k-pg",
