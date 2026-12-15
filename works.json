@@ -12195,5 +12195,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-claude-opus-55-rebuilds-earthrise-in-3d-down-to-th-ov-b",
+    "title": "Claude Opus 5.5 rebuilds Earthrise in 3D, down to the second",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Ov-B6K1EsaI",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:57",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
