@@ -22545,8 +22545,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-how-data-retention-works-when-using-claude-pqgx",
@@ -22567,8 +22568,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-introducing-voice-music-image-and-video-generatio-vguk",
