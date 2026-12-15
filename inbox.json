@@ -22261,7 +22261,7 @@
     "duration": "1:43",
     "description": "",
     "type": [
-      "Educational"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -22269,8 +22269,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-how-to-ask-chatgpt-better-questions-openai-academy-p-8s",
