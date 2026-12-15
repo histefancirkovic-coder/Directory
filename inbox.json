@@ -23649,8 +23649,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "replit-replit-mcp-project-analytics-database-backups-this-we-xjz7",
@@ -23671,8 +23672,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "ramp-how-daxko-turns-ai-token-spend-management-into-better-m-bzdj",
