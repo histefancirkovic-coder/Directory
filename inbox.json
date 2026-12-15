@@ -20981,8 +20981,9 @@
     ],
     "tool": [],
     "segment": "Payments",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "miro-turn-prds-into-prototypes-in-minutes-with-miro-ai-m2iu",
