@@ -22982,8 +22982,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "canva-what-happens-when-trixie-mattel-kim-chi-rebrand-an-air-_x7r",
