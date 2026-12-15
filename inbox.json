@@ -271,8 +271,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "heygen-i-made-this-animated-short-in-chatgpt-without-drawing-ezse",
