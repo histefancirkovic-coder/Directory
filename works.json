@@ -11549,5 +11549,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "pika-nano-banana-3-on-pika-1jb9",
+    "title": "Nano Banana 3 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=1jb9S9Szpv0",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:20",
+    "type": [
+      "Promo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
