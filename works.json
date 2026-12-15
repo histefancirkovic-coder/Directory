@@ -11093,5 +11093,39 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-introducing-widgets-on-android-_t-8",
+    "title": "Introducing widgets on Android",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=_T-8fcJO9K8",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:41",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
+  },
+  {
+    "id": "anthropic-introducing-widgets-on-ios-vyf_",
+    "title": "Introducing widgets on iOS",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Vyf_xvsn4Os",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:45",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
