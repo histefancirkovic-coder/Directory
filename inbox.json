@@ -1441,8 +1441,9 @@
     ],
     "tool": [],
     "segment": "AI audio",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "novo-how-to-link-stripe-to-novo-to-receive-payouts-novo-boos--aan",
