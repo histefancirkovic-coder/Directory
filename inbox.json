@@ -21272,7 +21272,7 @@
     "duration": "1:07",
     "description": "",
     "type": [
-      "Educational"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -21280,8 +21280,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-introducing-claude-opus-55-1f13",
