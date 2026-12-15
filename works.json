@@ -12229,5 +12229,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "google-ask-gemini-in-google-chat-wsha",
+    "title": "Ask Gemini in Google Chat",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=WshA826u3gU",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:25",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
