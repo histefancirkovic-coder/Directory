@@ -23480,7 +23480,7 @@
     "duration": "0:28",
     "description": "",
     "type": [
-      "Demo"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -23488,8 +23488,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-sketch-with-chatgpt-images-25-impt",
