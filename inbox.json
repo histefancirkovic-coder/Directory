@@ -1272,7 +1272,7 @@
     "duration": "0:41",
     "description": "",
     "type": [
-      "Educational"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -1280,8 +1280,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-audio-and-video-understanding-in-gpt-63-astra-dgdy",
