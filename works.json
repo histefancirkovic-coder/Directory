@@ -12127,5 +12127,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "anthropic-inside-anthropics-molecular-biology-lab-ddce",
+    "title": "Inside Anthropic's molecular biology lab",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=DdCEmlAydcw",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:16",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
