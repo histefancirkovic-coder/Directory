@@ -20674,7 +20674,7 @@
     "duration": "0:14",
     "description": "",
     "type": [
-      "Feature launch"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -20682,8 +20682,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-introducing-eleven-v4-and-eleven-v4-turbo-th_t",
