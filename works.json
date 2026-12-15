@@ -11328,5 +11328,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "payhawk-notes-de-frais-zero-touch-zero-gestion-des-voyages-p-e1ty",
+    "title": "Notes de frais zero-touch, zéro gestion des voyages | Payhawk Winter '26",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=e1TYlH-BDlc",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:07",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
