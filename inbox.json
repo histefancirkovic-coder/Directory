@@ -1479,7 +1479,7 @@
     "duration": "1:10",
     "description": "",
     "type": [
-      "Demo"
+      "Educational"
     ],
     "discipline": [],
     "industry": [
@@ -1487,8 +1487,9 @@
     ],
     "tool": [],
     "segment": "Business banking",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "deel-how-iru-runs-hr-for-350-people-with-a-team-of-two-deel--fpyt",
@@ -1509,8 +1510,9 @@
     ],
     "tool": [],
     "segment": "Payroll & HR",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "replit-did-ai-just-break-encryption-replit-live-sztj",
