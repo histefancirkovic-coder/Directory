@@ -12280,5 +12280,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "ramp-introducing-ramp-accounting-bench-hrkp",
+    "title": "Introducing Ramp Accounting Bench",
+    "client": "Ramp",
+    "url": "https://www.youtube.com/watch?v=hrkp_DIHTk8",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:55",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
