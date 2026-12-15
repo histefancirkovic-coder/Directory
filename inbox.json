@@ -12990,7 +12990,7 @@
     "duration": "1:44",
     "description": "",
     "type": [
-      "Other"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -12998,8 +12998,9 @@
     ],
     "tool": [],
     "segment": "AI agents",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "ramp-ramp-presents-bill-pay-the-west-end-musical-opwz",
