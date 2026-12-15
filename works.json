@@ -11804,5 +11804,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "pika-happywan-on-pika-grwv",
+    "title": "HappyWan on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=gRWVL_zeRw8",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:53",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
