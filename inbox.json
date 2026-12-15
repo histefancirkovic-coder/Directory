@@ -33,7 +33,7 @@
     "duration": "0:31",
     "description": "",
     "type": [
-      "Educational"
+      "Customer story"
     ],
     "discipline": [],
     "industry": [
@@ -41,8 +41,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "basis-redw-vp-of-finance-michelle-burdett-90-of-journal-entr-dl_b",
