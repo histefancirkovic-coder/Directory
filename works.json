@@ -12042,5 +12042,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-eleven-v4-and-eleven-v4-turbo-th_t",
+    "title": "Introducing Eleven v4 and Eleven v4 Turbo",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=th_tXR2QQ6U",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:37",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
