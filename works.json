@@ -11260,5 +11260,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "perplexity-pipeline-teammate-perplexity-teammates-fiis",
+    "title": "Pipeline Teammate | Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=FIIsZwJ5h4A",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:37",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
