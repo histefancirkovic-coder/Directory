@@ -12654,5 +12654,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-music-v25-zxlv",
+    "title": "Introducing Music v2.5",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=zXlVQ8rMJM0",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:40",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
