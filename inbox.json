@@ -927,7 +927,7 @@
     "duration": "0:27",
     "description": "",
     "type": [
-      "Other"
+      "Demo"
     ],
     "discipline": [],
     "industry": [
@@ -935,8 +935,9 @@
     ],
     "tool": [],
     "segment": "FP&A",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anaplan-anaplan-analyst-uo6a",
