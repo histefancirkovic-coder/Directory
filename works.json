@@ -11974,5 +11974,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-openai-devday-2026-keynote-full-fls_",
+    "title": "OpenAI DevDay 2026 Keynote (FULL)",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Fls_onRviPM",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "53:35",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
