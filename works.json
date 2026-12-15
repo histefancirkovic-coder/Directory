@@ -12246,5 +12246,22 @@
       "Tech"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-studio-40-the-agentic-video-editor-in-p-oz",
+    "title": "Introducing Studio 4.0, the agentic video editor in ElevenCreative",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=P-OZwbegYss",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:06",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
