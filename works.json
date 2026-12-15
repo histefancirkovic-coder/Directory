@@ -12518,5 +12518,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-meet-chatgpt-ask-your-first-question-openai-academy-4utn",
+    "title": "Meet ChatGPT: Ask Your First Question | OpenAI Academy",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=4UTn7oWvSJc",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "1:43",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
