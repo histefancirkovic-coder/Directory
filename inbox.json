@@ -20245,8 +20245,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "elevenlabs-eleven-v4-is-here-everything-you-need-to-know-weyi",
