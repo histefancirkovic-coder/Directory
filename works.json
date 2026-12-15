@@ -11787,5 +11787,22 @@
       "Finance"
     ],
     "tool": []
+  },
+  {
+    "id": "workday-workday-self-service-agent-hr-answers-and-actions-in-w2zo",
+    "title": "Workday Self-Service Agent: HR Answers and Actions in Seconds",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=W2zOz4AhJO0",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:58",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": []
   }
 ]
