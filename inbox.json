@@ -13450,7 +13450,7 @@
     "duration": "1:00",
     "description": "",
     "type": [
-      "Other"
+      "Feature launch"
     ],
     "discipline": [],
     "industry": [
@@ -13458,8 +13458,9 @@
     ],
     "tool": [],
     "segment": "ERP",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "workday-workday-self-service-agent-hr-answers-and-actions-in-w2zo",
