@@ -13044,8 +13044,9 @@
     ],
     "tool": [],
     "segment": "Accounting",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "quickbooks-introducing-quickbooks-in-claude-4dns",
