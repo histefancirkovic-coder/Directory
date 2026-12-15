@@ -20797,8 +20797,9 @@
     ],
     "tool": [],
     "segment": "Big tech",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "replit-from-classroom-learning-to-published-app-made-on-repl-0qus",
@@ -20819,8 +20820,9 @@
     ],
     "tool": [],
     "segment": "AI coding",
-    "status": "pending",
-    "via": "tracker"
+    "status": "skipped",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "google-lucas-museum-top-searches-reveal-hidden-narratives-se--uu2",
