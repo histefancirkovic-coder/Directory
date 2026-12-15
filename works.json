@@ -12620,5 +12620,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-introducing-voice-music-image-and-video-generatio-vguk",
+    "title": "Introducing voice, music, image, and video generation in the ElevenLabs MCP",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=vGukGg7Q2_g",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "0:45",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
