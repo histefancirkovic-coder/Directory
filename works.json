@@ -11025,5 +11025,22 @@
     "industry": [],
     "tool": [],
     "thumbnail": "thumbs/brands-in-motion-reactive-grid.jpg"
+  },
+  {
+    "id": "notion-from-codebase-to-customer-how-juicebox-scales-product-jewg",
+    "title": "From codebase to customer: How Juicebox scales product expertise",
+    "client": "Notion",
+    "url": "https://www.youtube.com/watch?v=jewgi5rRZWg",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "4:38",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": []
   }
 ]
