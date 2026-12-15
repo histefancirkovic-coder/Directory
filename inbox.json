@@ -22292,8 +22292,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "openai-use-chatgpt-to-organize-everyday-tasks-openai-academy-gkye",
