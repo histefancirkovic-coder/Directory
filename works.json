@@ -11600,5 +11600,22 @@
       "SaaS"
     ],
     "tool": []
+  },
+  {
+    "id": "granola-for-context-episode-3-ft-techtalk-qhzg",
+    "title": "For Context: Episode 3 (ft. TechTalk)",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=qhZg-iy-0fk",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:52",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
