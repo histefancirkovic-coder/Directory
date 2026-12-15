@@ -12059,5 +12059,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "openai-the-defenders-window-cyber-security-keynote-3jdh",
+    "title": "The Defender's Window: Cyber security keynote",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=3jDhHA9JGUE",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "47:24",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
