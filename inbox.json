@@ -22445,7 +22445,7 @@
     "duration": "2:08",
     "description": "",
     "type": [
-      "Educational"
+      "Promo"
     ],
     "discipline": [],
     "industry": [
@@ -22453,8 +22453,9 @@
     ],
     "tool": [],
     "segment": "AI lab",
-    "status": "pending",
-    "via": "tracker"
+    "status": "added",
+    "via": "tracker",
+    "reviewed": "2026-12-15"
   },
   {
     "id": "anthropic-salesforce-in-claude-t6z0",
