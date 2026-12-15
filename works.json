@@ -11923,5 +11923,22 @@
       "AI"
     ],
     "tool": []
+  },
+  {
+    "id": "elevenlabs-booking-an-appointment-with-elevenagents-eleven-v-zdmq",
+    "title": "Booking an appointment with ElevenAgents | Eleven v4 Turbo",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=zDMQzF-bb_Q",
+    "year": 2026,
+    "added": "2026-12-15",
+    "duration": "2:47",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": []
   }
 ]
