@@ -1,5 +1,313 @@
 [
   {
+    "id": "google-scaling-innovation-empowering-users-inside-air-liquid-p9rn",
+    "title": "Scaling Innovation, empowering users: Inside Air Liquide's AI journey",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=p9rnXqk345c",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "13:40",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-conscious-accounting-ceo-nicole-davis-on-ai-agents-in--mdx8",
+    "title": "Conscious Accounting CEO Nicole Davis on AI agents | In Practice",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=mDX8HeYIQqY",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "55:17",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-wiss-ceo-paul-peterson-on-accountings-third-age-in-pra-8u9h",
+    "title": "Wiss CEO Paul Peterson on accounting's third age | In Practice",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=8u9hQep4GQ4",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "53:26",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "sap-joule-thats-better-the-autonomous-enterprise-rcpj",
+    "title": "Joule: That's Better | The Autonomous Enterprise",
+    "client": "SAP",
+    "url": "https://www.youtube.com/watch?v=RcPJdyn6qRg",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "2:15",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "adyen-the-receipt-ep-2-selling-to-the-algorithm-y0hf",
+    "title": "The Receipt | Ep 2: Selling to the algorithm",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=y0HFJXUOrM0",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "8:41",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "square-how-to-accept-credit-card-payments-without-a-merchant--tm_",
+    "title": "How to Accept Credit Card Payments Without a Merchant Account",
+    "client": "Square",
+    "url": "https://www.youtube.com/watch?v=-Tm_qQG6GRo",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "3:18",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "circle-building-onchain-with-arc-studio-kf3l",
+    "title": "Building Onchain with Arc Studio",
+    "client": "Circle",
+    "url": "https://www.youtube.com/watch?v=Kf3LgkTMPMU",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "13:39",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Crypto",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-breaking-down-language-barriers-deutsche-telekoms-jul-dh-z",
+    "title": "Breaking down language barriers | Deutsche Telekom’s Julia Blankenheim",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=dh-zHx-YEYU",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "2:05",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-making-real-time-translation-feel-natural-deutsche-te-8wvd",
+    "title": "Making real-time translation feel natural | Deutsche Telekom’s Jakub Hermanek",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=8wvDmeVVdVY",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "1:51",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-deutsche-telekom-is-transforming-telecommunicatio-acjd",
+    "title": "How Deutsche Telekom is transforming telecommunications with OpenAI",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=AcJdHN6pkE8",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "3:07",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-bringing-intelligence-into-the-network-deutsche-telek-m3dd",
+    "title": "Bringing intelligence into the network | Deutsche Telekom’s Kartik Sheth",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=M3dDhUOHmF4",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "2:49",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-from-ideas-to-working-prototypes-in-hours-deutsche-te-jgbj",
+    "title": "From ideas to working prototypes in hours | Deutsche Telekom’s Khaoula Ben Chabaane",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=JGBJpRMZ7iQ",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "2:53",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "miro-how-miro-built-connectors-that-bring-your-context-to-ai-zcdv",
+    "title": "How Miro Built Connectors That Bring Your Context to AI",
+    "client": "Miro",
+    "url": "https://www.youtube.com/watch?v=zCdvNcZxIy8",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "4:54",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-gtm-leaders-jason-lemkin-saastr-nol3",
+    "title": "GTM Leaders: Jason Lemkin, SaaStr",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=noL3xRV16FQ",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-16",
+    "duration": "75:57",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "apple-apple-creator-studio-presents-creators-call-edit-video-_qqu",
     "title": "Apple Creator Studio presents Creators Call: Edit Videos Faster in Final Cut Pro with Samba",
     "client": "Apple",
