@@ -1,5 +1,815 @@
 [
   {
+    "id": "apple-apple-creator-studio-presents-creators-call-edit-video-_qqu",
+    "title": "Apple Creator Studio presents Creators Call: Edit Videos Faster in Final Cut Pro with Samba",
+    "client": "Apple",
+    "url": "https://www.youtube.com/watch?v=_QqU9Z6N7ag",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "6:40",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-dolly-parton-the-most-searched-country-icon-year-in-s-f3rk",
+    "title": "Dolly Parton: The most searched country icon | Year in Search",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=F3rkJMdbvjg",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "campfire-this-finance-team-uses-ai-the-way-you-use-excel--687",
+    "title": "This Finance Team Uses AI the Way You Use Excel",
+    "client": "Campfire",
+    "url": "https://www.youtube.com/watch?v=-687yL34f6Y",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "3:05",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting & ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "payhawk-waar-draait-jouw-ai-op-the-future-cfo-talks-amsterda-vcj-",
+    "title": "Waar draait jouw AI op? | The Future CFO Talks, Amsterdam 2026",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=VCj-gaUMKFw",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:18",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "payhawk-wo-liefert-ki-10x-mehrwert-the-future-cfo-talks-munc-f0bv",
+    "title": "Wo liefert KI 10x Mehrwert? | The Future CFO Talks, München 2026",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=f0Bv_hB12aE",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:36",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "payhawk-asi-fue-the-future-cfo-talks-barcelona-2026-payhawk-sj-u",
+    "title": "Así fue The Future CFO Talks, Barcelona 2026 | Payhawk",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=Sj-uDP5Hzog",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:05",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "payhawk-making-payment-data-intelligent-the-future-cfo-talks-tqwe",
+    "title": "Making payment data intelligent | The Future CFO Talks, London 2026",
+    "client": "Payhawk",
+    "url": "https://www.youtube.com/watch?v=TQwE7T32cpI",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:18",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "blackline-sounds-accurate-podcast-ai-doesnt-fail-on-capabili-gytc",
+    "title": "Sounds Accurate Podcast - AI doesn't fail on capability, it fails on trust.",
+    "client": "BlackLine",
+    "url": "https://www.youtube.com/watch?v=gyTC8OVj59g",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "42:42",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting & close",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-how-schneider-downs-uses-basis-to-increase-audit-capac-he7e",
+    "title": "How Schneider Downs uses Basis to increase audit capacity per accountant",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=he7eIB-Sl9k",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:21",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-in-practice-with-kenji-kuramoto-teaser-tunm",
+    "title": "In Practice with Kenji Kuramoto | Teaser",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=TuNm9e5EUM0",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:02",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "sap-how-esri-uk-turned-anid-chaos-into-best-practice-network-umgh",
+    "title": "How ESRI UK Turned ANID Chaos into Best Practice | Network Pulse",
+    "client": "SAP",
+    "url": "https://www.youtube.com/watch?v=UMgHMby2iW8",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "10:48",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "sap-ready-for-the-autonomous-enterprise-scaling-from-pilots--t6re",
+    "title": "Ready for the Autonomous Enterprise? Scaling from Pilots to Business Outcomes | feat. Johannes Euler",
+    "client": "SAP",
+    "url": "https://www.youtube.com/watch?v=t6ReYpVtIkY",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "23:18",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "netsuite-unilogix-cuts-financial-close-time-to-under-10-days-8vlx",
+    "title": "Unilogix Cuts Financial Close Time to Under 10 Days with NetSuite",
+    "client": "NetSuite",
+    "url": "https://www.youtube.com/watch?v=8vLXsK8NjsY",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "2:05",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "public-introducing-public-pro-the-first-ai-native-advanced-t-tjty",
+    "title": "Introducing Public Pro: The First AI-Native Advanced Trading Platform",
+    "client": "Public",
+    "url": "https://www.youtube.com/watch?v=tJTymEDNAzA",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:28",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-closing-day-make-a-day-do-anything-with-chatgpt-offic-v7i4",
+    "title": "Closing Day | Make a Day Do Anything with ChatGPT (Official)",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=v7i4x1S1PqQ",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "2:15",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-make-chatgpt-sound-like-you-f0dq",
+    "title": "Make ChatGPT sound like you",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:10",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-from-notes-to-polished-work-with-chatgpt-k2rb",
+    "title": "From notes to polished work with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=K2RBo4Sety4",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "4:03",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-let-chatgpt-take-on-the-work-you-do-often-uyze",
+    "title": "Let ChatGPT take on the work you do often",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=UyZe41IiQzU",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "3:48",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-connect-chatgpt-to-your-work-likb",
+    "title": "Connect ChatGPT to your work",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=liKb8Gef6F0",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "2:48",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-collaborate-with-your-team-and-chatgpt-o4oo",
+    "title": "Collaborate with your team and ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=o4oo7AF8Jzc",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "2:41",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-get-more-out-of-chatgpt-at-work-w0ha",
+    "title": "Get more out of ChatGPT at work",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=w0HaRg1LqlA",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:44",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-getting-started-with-tax-checkup-in-chatgpt-vlt3",
+    "title": "Getting started with Tax Checkup in ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Vlt3h-Bj8zo",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "3:03",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-a-coderabbit-designer-used-codex-to-ship-on-day-o-fl5g",
+    "title": "How a CodeRabbit designer used Codex to ship on day one",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=FL5Gp-2FZyk",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:34",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-boris-acket-instruments-in-everything-aq1e",
+    "title": "Boris Acket: Instruments in Everything",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Aq1eIkQQNfk",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "4:53",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-eleven-dubbing-v25-6jyg",
+    "title": "Introducing Eleven Dubbing v2.5",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=6jYgX526zS8",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:01",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "retool-introducing-retoolos-plqs",
+    "title": "Introducing RetoolOS",
+    "client": "Retool",
+    "url": "https://www.youtube.com/watch?v=plqsNBeI3XM",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:16",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "canva-meet-the-new-dream-lab-imagine-anything-then-bring-it--_ef7",
+    "title": "Meet the new Dream Lab | Imagine anything. Then bring it to life.",
+    "client": "Canva",
+    "url": "https://www.youtube.com/watch?v=_ef7EFUN0x8",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "1:33",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "figma-from-design-to-code-with-figma-mcp-1jfi",
+    "title": "From Design to Code with Figma MCP",
+    "client": "Figma",
+    "url": "https://www.youtube.com/watch?v=1JFiJnMKF04",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "3:47",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "clay-figmas-ai-sales-playbook-who-to-contact-what-to-say-z1kh",
+    "title": "Figma’s AI Sales Playbook: Who to Contact, What to Say",
+    "client": "Clay",
+    "url": "https://www.youtube.com/watch?v=z1kHkkpLwxc",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "3:31",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "CRM & GTM",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-how-harvey-helps-compliance-teams-get-ahead-of-regula-vog1",
+    "title": "How Harvey Helps Compliance Teams Get Ahead of Regulatory Change",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=Vog1pnDn1eg",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-15",
+    "duration": "2:01",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-steve-way-danny-kurtzman-react-to-skydive-in-chatgpt-hyci",
+    "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=HyCI00V-rDA",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-14",
+    "duration": "4:06",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-how-harvey-counts-on-claude-to-reason-like-a-lawye-aodg",
+    "title": "How Harvey counts on Claude to reason like a lawyer",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=AODgOqW4DGw",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-14",
+    "duration": "1:52",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anyway-studio-liveflow-launch-video-4789",
+    "title": "Liveflow Launch Video",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1252524789",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-12-03",
+    "duration": "1:20",
+    "description": "",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6b2118a0da4efda4f1eb65e4_liveflow.jpg",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anyway-studio-lovable-b2b-campaign-2365",
+    "title": "Lovable B2B Campaign",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1251512365",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-11-30",
+    "duration": "0:30",
+    "description": "",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6b21b79abbded06d5bc02230_lovable_b2b.png",
+    "type": [
+      "Ads"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-create-cinematic-videos-b-roll-with-heygen-zpxi",
+    "title": "Create cinematic videos & B-roll with HeyGen",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=zpXIi9vyTB0",
+    "year": 2026,
+    "added": "2026-12-16",
+    "published": "2026-11-18",
+    "duration": "64:44",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anyway-studio-nuance-labs-series-a-launch-film-8418",
+    "title": "Nuance Labs Series A Launch Film",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1255478418",
+    "year": null,
+    "added": "2026-12-16",
+    "published": "",
+    "duration": "",
+    "description": "",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6b21391043fe6164560b9120_nuancelabs.jpg",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anyway-studio-datology-curation-studio-launch-8713",
+    "title": "Datology Curation Studio Launch",
+    "client": "Anyway Studio",
+    "url": "https://vimeo.com/1255478713",
+    "year": null,
+    "added": "2026-12-16",
+    "published": "",
+    "duration": "",
+    "description": "",
+    "thumbnail": "https://cdn.prod.website-files.com/653b8e33f6934a9e771790db/6b2137a3b9c879252afae28b_datology.jpg",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "notion-from-codebase-to-customer-how-juicebox-scales-product-jewg",
     "title": "From codebase to customer: How Juicebox scales product expertise",
     "client": "Notion",
