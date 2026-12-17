@@ -1,5 +1,181 @@
 [
   {
+    "id": "adyen-why-payments-are-core-infrastructure-for-india-enterpr-a9ev",
+    "title": "Why payments are core infrastructure for India enterprises | GFF 2026",
+    "client": "Adyen",
+    "url": "https://www.youtube.com/watch?v=A9EV5QT4kwQ",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-17",
+    "duration": "4:20",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "revolut-meet-revoluts-crypto-team-voj2",
+    "title": "Meet Revolut’s Crypto team",
+    "client": "Revolut",
+    "url": "https://www.youtube.com/watch?v=VoJ20AfeP6o",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-17",
+    "duration": "1:56",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Neobank",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-perfectted-is-making-ai-everyones-advantage-with--orzf",
+    "title": "How PerfectTed is making AI everyone’s advantage with ChatGPT and Codex",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=orzfno7-BBo",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-17",
+    "duration": "3:22",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-turn-your-google-docs-into-helpful-explainer-videos-w-rcgw",
+    "title": "Turn your Google Docs into helpful explainer videos with Google Vids",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=rCGWglOHZSI",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-16",
+    "duration": "0:48",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "apple-sneaky-sasquatch-now-play-with-friends-80xd",
+    "title": "Sneaky Sasquatch: Now play with friends",
+    "client": "Apple",
+    "url": "https://www.youtube.com/watch?v=80xDmkR7GbA",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-16",
+    "duration": "1:08",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-brex-is-testing-openai-daybreak-to-speed-up-secur-qvjq",
+    "title": "How Brex is testing OpenAI Daybreak to speed up security reviews",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=QVjQIHkpx1I",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-16",
+    "duration": "1:14",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-voice-design-v4-nl2c",
+    "title": "Introducing Voice Design v4",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=nl2CfnVTwtQ",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-16",
+    "duration": "1:00",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-ai-legal-agent-perplexity-teammates-v5jw",
+    "title": "AI Legal Agent | Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=V5JwWKMhN74",
+    "year": 2026,
+    "added": "2026-12-17",
+    "published": "2026-12-16",
+    "duration": "0:40",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "google-scaling-innovation-empowering-users-inside-air-liquid-p9rn",
     "title": "Scaling Innovation, empowering users: Inside Air Liquide's AI journey",
     "client": "Google",
