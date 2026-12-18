@@ -1,5 +1,709 @@
 [
   {
+    "id": "google-course-summary-customer-service-xq88",
+    "title": "Course Summary | Customer Service",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=XQ88LecrwZI",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "0:58",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-build-your-own-ai-support-agent-create-a-custom-escal-ea0p",
+    "title": "Build Your Own AI Support Agent: Create a Custom Escalation Assistant in Gemini | Lesson 3",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=EA0pIHuSRhc",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "2:13",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-create-customer-support-training-with-google-slides-a-qcmo",
+    "title": "Create Customer Support Training with Google Slides AI & Google Vids | Lesson 2",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=qcmof1sIOOU",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "3:48",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-course-summary-hr-g8_y",
+    "title": "Course Summary | HR",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=G8_yxwfHJTs",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "0:42",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-build-your-own-hr-agent-create-a-talent-strategy-advi-nvx6",
+    "title": "Build Your Own HR Agent: Create a Talent Strategy Advisor in Gemini | Lesson 3",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=nVX6P0aDkIo",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "2:29",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-create-ai-hr-onboarding-training-videos-with-google-s-timc",
+    "title": "Create AI HR Onboarding & Training Videos with Google Slides & Google Vids | Lesson 2",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=TiMCS6djXc8",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "4:11",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-how-to-build-an-ai-agent-for-sales-creating-a-gemini--sil0",
+    "title": "How to Build an AI Agent for Sales: Creating a Gemini AI Agent & AI Sales Coach | Lesson 3",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=siL01xib5No",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "3:11",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-quick-tips-return-management-ecommerce-izrw",
+    "title": "Odoo Quick Tips - Return management {eCommerce}",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=izrw-2sbpvI",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-access-your-dot-on-apple-watch-c0ln",
+    "title": "Access your dot on Apple Watch",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "1:52",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-3d-models-on-pika-pptg",
+    "title": "3D Models on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=pptg130z0WE",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-18",
+    "duration": "0:48",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-how-to-use-google-vids-gemini-in-slides-as-an-ai-pitc-hoha",
+    "title": "How to Use Google Vids & Gemini in Slides as an AI Pitch Deck Generator | Lesson 2",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=hoHaI_8Ks5Q",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "3:50",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "campfire-a-year-inside-an-ai-erp-startup-campfire-wrapped-20-oges",
+    "title": "A Year Inside an AI ERP Startup | Campfire Wrapped 2026",
+    "client": "Campfire",
+    "url": "https://www.youtube.com/watch?v=ogesF25CADo",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "3:20",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting & ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-build-or-buy-ai-for-finance-brad-winters-basis-head-of-el7a",
+    "title": "Build or buy AI for finance? Brad Winters, Basis Head of Finance",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=eL7axqe90Xk",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:29",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-quick-tips-duplicate-detection-accounting-v0qy",
+    "title": "Odoo Quick Tips - Duplicate detection [Accounting]",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=v0qy0xZZldo",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-the-odoo-christmas-show-jib1",
+    "title": "The Odoo Christmas Show",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=Jib1pYGVqqo",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "2:32",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-onedigitals-john-bruce-leads-with-decisiveness-a-hy88",
+    "title": "How OneDigital’s John Bruce Leads with Decisiveness and Grace",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=hy88W-rcybo",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:58",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "doss-margin-by-sku-customer-and-channel-in-one-finance-view--mkx9",
+    "title": "Margin by SKU, Customer, and Channel in One Finance View | DOSS",
+    "client": "Doss",
+    "url": "https://www.youtube.com/watch?v=Mkx97GMH6mA",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:51",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-keep-the-day-moving-with-chatgpt-g0-g",
+    "title": "Keep the day moving | with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-make-a-thought-a-thing-with-chatgpt-ag_w",
+    "title": "Make a thought a thing | with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=ag_WUtb08j8",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-closing-day-make-a-day-do-anything-with-chatgpt-vlfg",
+    "title": "Closing Day | Make a Day Do Anything with ChatGPT",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=vLfgtS5Kr7U",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:00",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-calling-your-dot-from-apple-carplay-atve",
+    "title": "Calling your dot from Apple CarPlay",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=ATvEGA9jpeM",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:47",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-coderabbit-tested-gpt-63-astra-on-thousands-of-pu-odtn",
+    "title": "How CodeRabbit tested GPT-6.3 Astra on thousands of pull requests",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=OdtnEOckO10",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:04",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-the-latest-from-our-biology-team-my9l",
+    "title": "The latest from our biology team",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "9:40",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-introducing-claude-conjectures-1tyy",
+    "title": "Introducing Claude Conjectures",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:20",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-eleven-lipsync-bvro",
+    "title": "Introducing Eleven Lipsync",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=BvrOZOhvGhE",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:06",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "cognition-outcome-engineering-a-step-beyond-agent-orchestrat-9xia",
+    "title": "Outcome Engineering: A Step Beyond Agent Orchestration | How to Delegate Entire Areas of Engineering",
+    "client": "Cognition",
+    "url": "https://www.youtube.com/watch?v=9xiA2tOisOs",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "2:58",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-introducing-heygen-identity-vault-protection-for-your-x8d4",
+    "title": "Introducing HeyGen Identity Vault: Protection for Your AI Avatar",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=x8D4-Ky4zig",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:52",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-perplexity-for-engineering-fzc8",
+    "title": "Perplexity for Engineering",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=fzC8oLRmit4",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "1:12",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "higgsfield-itokiri-the-most-gorgeous-anime-made-with-ai-higg-msp-",
+    "title": "ITOKIRI: The Most Gorgeous Anime Made With AI | Higgsfield Kling 4.5",
+    "client": "Higgsfield",
+    "url": "https://www.youtube.com/watch?v=MSP-4RSH1dY",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "4:32",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-happywan-prime-4k-on-pika-k1to",
+    "title": "HappyWan Prime 4k on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=k1tODsTcy-E",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "0:33",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-a-new-app-for-a-new-era-xqh-",
+    "title": "A new app, for a new era",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=Xqh-ILtbEqo",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "2:05",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "slack-slackbot-build-with-ai-together-nmid",
+    "title": "Slackbot: Build with AI, Together",
+    "client": "Slack",
+    "url": "https://www.youtube.com/watch?v=nmIdAUjI22g",
+    "year": 2026,
+    "added": "2026-12-18",
+    "published": "2026-12-17",
+    "duration": "3:08",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "adyen-why-payments-are-core-infrastructure-for-india-enterpr-a9ev",
     "title": "Why payments are core infrastructure for India enterprises | GFF 2026",
     "client": "Adyen",
