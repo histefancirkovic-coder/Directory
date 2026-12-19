@@ -1,5 +1,576 @@
 [
   {
+    "id": "linear-fireside-chat-with-carl-pei-and-karri-saarinen-orbit--su4u",
+    "title": "Fireside chat with Carl Pei and Karri Saarinen | Orbit (by Linear)",
+    "client": "Linear",
+    "url": "https://www.youtube.com/watch?v=Su4UWYGBe5M",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "30:36",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "navan-submit-expenses-with-video-and-your-voice-navan-expens-fcpg",
+    "title": "Submit expenses with video and your voice | Navan Expense",
+    "client": "Navan",
+    "url": "https://www.youtube.com/watch?v=fCPgZv_wlwg",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:29",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "moss-is-this-your-receipt-its-not-magic-its-moss-pb_h",
+    "title": "Is this your receipt? | It's not magic. It's Moss.",
+    "client": "Moss",
+    "url": "https://www.youtube.com/watch?v=Pb_HT6Xq_xM",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "moss-magical-month-end-its-not-magic-its-moss-3v5h",
+    "title": "Magical month-end | It's not magic, it's Moss",
+    "client": "Moss",
+    "url": "https://www.youtube.com/watch?v=3V5hUPJkNp8",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:30",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "sage-sage-intacct-keeps-morning-brew-inc-moving-at-a-two-day-sgrg",
+    "title": "Sage Intacct keeps Morning Brew Inc. moving at a two-day close as it scales",
+    "client": "Sage",
+    "url": "https://www.youtube.com/watch?v=sgrG3gT66RA",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "3:09",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "sage-how-morning-brew-inc-scales-like-a-speedboat-thanks-to--u4ez",
+    "title": "How Morning Brew Inc. scales like a speedboat thanks to data confidence",
+    "client": "Sage",
+    "url": "https://www.youtube.com/watch?v=u4EZ6Uv_40Y",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "3:59",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-how-to-use-the-cash-flow-page-in-quickbooks-onlin-pz3i",
+    "title": "How to use the cash flow page in QuickBooks Online",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=Pz3ICQdJHhc",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "4:52",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-episode-nine-the-translators-edge-selling-what-the-m-icgv",
+    "title": "Episode Nine: The Translator’s Edge: Selling What the Market Is Still Learning",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=ICgVfJ0sqtg",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "20:21",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "odoo-odoo-planning-schedules-shifts-routes-in-one-app-ls0c",
+    "title": "Odoo Planning: Schedules, Shifts & Routes in One App",
+    "client": "Odoo",
+    "url": "https://www.youtube.com/watch?v=lS0chELne14",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "2:59",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "airwallex-intermezzo-airwallex-customer-success-story-ucny",
+    "title": "Intermezzo | Airwallex Customer Success Story",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=UcnYbx_WprA",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "2:13",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "airwallex-airwallex-2026-customer-advisory-board-us-customer-uuxf",
+    "title": "Airwallex 2026 Customer Advisory Board | US Customers",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=uUxfBQn3Dv8",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "2:27",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "airwallex-arngency-airwallex-customer-success-story-xn-k",
+    "title": "ARNGENCY | Airwallex Customer Success Story",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=XN-kYKDuujs",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:42",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "robinhood-under-the-hood-inside-robinhoods-innovation-engine-zbea",
+    "title": "Under the HOOD: Inside Robinhood’s Innovation Engine on AWS | Sponsored by AWS",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=ZbEaXB1hksU",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "31:28",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "kraken-kraken-vip-access-redefined-l4xr",
+    "title": "Kraken VIP - Access redefined.",
+    "client": "Kraken",
+    "url": "https://www.youtube.com/watch?v=l4Xreaze1pM",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:38",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Crypto",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-whats-new-with-gpt-63-astra-2lx_",
+    "title": "What’s new with GPT-6.3 Astra?",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=2Lx_Bgd7ILo",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "4:06",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-5-chatgpt-plugins-from-openais-one-day-hackathon-qpyt",
+    "title": "5 ChatGPT plugins from OpenAI’s one-day hackathon",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=QPYTYjiotXQ",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:30",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-chatgpt-for-marketing-market-beyond-your-means-3zqb",
+    "title": "ChatGPT for Marketing | Market beyond your means",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=3ZQbp3FMCyA",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:10",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-meet-live-video-in-chatgpt-voice-wrar",
+    "title": "Meet Live Video in ChatGPT Voice",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:17",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-gpt-live-12-is-here-gtyz",
+    "title": "GPT-Live 1.2 is here",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:43",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "elevenlabs-introducing-apps-in-elevencreative-fsqr",
+    "title": "Introducing Apps in ElevenCreative",
+    "client": "ElevenLabs",
+    "url": "https://www.youtube.com/watch?v=FsqrvvVH0f8",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:45",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-seedance-26-on-pika-fwea",
+    "title": "Seedance 2.6 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=fwEA1STKJss",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:34",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "suno-inside-spark-meet-the-artists-making-music-with-suno-x3d0",
+    "title": "Inside Spark: Meet the Artists Making Music with Suno",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=x3D0DMIbL10",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:30",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-your-year-in-framer-is-here-published-26-jzxh",
+    "title": "Your Year in Framer Is Here - Published ’26",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=JZxHB3lwU2g",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "0:25",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "raycast-first-look-at-raycast-agents-olb1",
+    "title": "First Look at Raycast Agents",
+    "client": "Raycast",
+    "url": "https://www.youtube.com/watch?v=OlB1Eu1BvTc",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "3:59",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "harvey-harvey-for-patents-more-time-for-strategy--wau",
+    "title": "Harvey for Patents: More Time for Strategy",
+    "client": "Harvey",
+    "url": "https://www.youtube.com/watch?v=-wAuMsdiXIw",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "1:43",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "skale-capy-560k-views-within-a-day-capy-swarms-launch-9693",
+    "title": "Capy – 560k+ views within a day. Capy Swarms launch",
+    "client": "Skale",
+    "url": "https://x.com/capydotai/status/2133972355907309693",
+    "year": 2026,
+    "added": "2026-12-19",
+    "published": "2026-12-18",
+    "duration": "",
+    "description": "560k+ views within a day. Capy Swarms launch",
+    "thumbnail": "https://skale.solutions/portfolio/capy.jpg",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "google-course-summary-customer-service-xq88",
     "title": "Course Summary | Customer Service",
     "client": "Google",
