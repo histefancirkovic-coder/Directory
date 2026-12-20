@@ -1,5 +1,93 @@
 [
   {
+    "id": "suno-how-apro-turns-everyday-sounds-into-dance-music-with-su-oxym",
+    "title": "How APRO Turns Everyday Sounds Into Dance Music With Suno | In The Cut",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=oxYms985mN0",
+    "year": 2026,
+    "added": "2026-12-20",
+    "published": "2026-12-20",
+    "duration": "4:56",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-everything-new-in-claude-this-month-km40",
+    "title": "Everything new in Claude this month",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+    "year": 2026,
+    "added": "2026-12-20",
+    "published": "2026-12-19",
+    "duration": "3:58",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-how-semgrep-teams-build-together-on-replit-made-with--ymm4",
+    "title": "How Semgrep teams build together on Replit | Made with Replit",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=yMm4FmiZGiM",
+    "year": 2026,
+    "added": "2026-12-20",
+    "published": "2026-12-19",
+    "duration": "1:01",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-i-cloned-myself-twice-which-one-looks-more-real-p8ov",
+    "title": "I Cloned Myself Twice. Which One Looks More Real?",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=p8Ov4I2jRFo",
+    "year": 2026,
+    "added": "2026-12-20",
+    "published": "2026-12-19",
+    "duration": "4:21",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "linear-fireside-chat-with-carl-pei-and-karri-saarinen-orbit--su4u",
     "title": "Fireside chat with Carl Pei and Karri Saarinen | Orbit (by Linear)",
     "client": "Linear",
