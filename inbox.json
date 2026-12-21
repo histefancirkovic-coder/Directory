@@ -1,5 +1,93 @@
 [
   {
+    "id": "airwallex-can-ai-make-work-more-human-simon-kos-heidi-health-awby",
+    "title": "Can AI make work more human?  | Simon Kos, Heidi Health on The Airwallex Podcast",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=AWBYK8Cem_g",
+    "year": 2026,
+    "added": "2026-12-21",
+    "published": "2026-12-21",
+    "duration": "22:56",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-introducing-skydive-oa4c",
+    "title": "Introducing Skydive",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=OA4coY6IbQ4",
+    "year": 2026,
+    "added": "2026-12-21",
+    "published": "2026-12-20",
+    "duration": "2:53",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-two-20-year-olds-are-building-robots-to-replant-fo-z3vh",
+    "title": "Two 20-year-olds are building robots to replant forests",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q",
+    "year": 2026,
+    "added": "2026-12-21",
+    "published": "2026-12-20",
+    "duration": "2:51",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-import-your-claude-code-and-codex-setup-into-perp-hdg5",
+    "title": "Import your Claude Code and Codex setup into Perplexity for Engineering",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=HDG5-0SsjOQ",
+    "year": 2026,
+    "added": "2026-12-21",
+    "published": "2026-12-20",
+    "duration": "0:46",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "suno-how-apro-turns-everyday-sounds-into-dance-music-with-su-oxym",
     "title": "How APRO Turns Everyday Sounds Into Dance Music With Suno | In The Cut",
     "client": "Suno",
