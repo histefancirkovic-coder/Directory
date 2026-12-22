@@ -1,5 +1,533 @@
 [
   {
+    "id": "brex-chase-growth-not-receipts-brex-wzjl",
+    "title": "Chase Growth, Not Receipts | Brex",
+    "client": "Brex",
+    "url": "https://www.youtube.com/watch?v=wzJlqET7cmM",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-22",
+    "duration": "0:31",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Spend management",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-introducing-voxtral-31-v89g",
+    "title": "Introducing Voxtral 3.1",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=V89gU1PoD8k",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-22",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-framer-awards-2026-5ddh",
+    "title": "Framer Awards 2026",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=5dDhAVKj7AY",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-22",
+    "duration": "0:55",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "intercom-how-nuuly-turned-ai-support-savings-into-more-pay-f-flb7",
+    "title": "How Nuuly turned AI support savings into more pay for its team",
+    "client": "Intercom",
+    "url": "https://www.youtube.com/watch?v=FlB7tDzzngA",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-22",
+    "duration": "3:38",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-turn-your-kids-wish-lists-into-one-shareable-gift-hub-cwvl",
+    "title": "Turn your kids' wish lists into one shareable gift hub in Google Sheets 🎁 #Shorts",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=CWvlWaSGEPI",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "0:37",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "campfire-this-is-what-an-erp-should-feel-like-campfire-ai-na-xktw",
+    "title": "This Is What an ERP Should Feel Like | Campfire AI-Native ERP",
+    "client": "Campfire",
+    "url": "https://www.youtube.com/watch?v=XktwWAL0gS4",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "0:57",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting & ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-new-product-feature-demo-service-items-dimensions-wbpn",
+    "title": "New product feature demo: Service items, dimensions, and projects with time",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=wbPn2VUJhZE",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "4:27",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-aprios-john-bly-on-growing-a-firm-through-ma-in-practi-q9va",
+    "title": "Aprio's John Bly on growing a firm through M&A | In Practice",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=q9VAloMyavI",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "55:34",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "basis-redw-controller-rosella-garton-bank-recs-from-2-hours--_pgl",
+    "title": "REDW Controller Rosella Garton: bank recs from 2 hours to 15 minutes",
+    "client": "Basis",
+    "url": "https://www.youtube.com/watch?v=_pglUXhBzv8",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "0:56",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting (AI)",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "xero-what-is-a-bas-how-to-work-out-what-youll-owe-y2hq",
+    "title": "What Is a BAS? How to Work Out What You'll Owe",
+    "client": "Xero",
+    "url": "https://www.youtube.com/watch?v=y2hqdNQY9nY",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "3:36",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-do-hr-and-it-leaders-align-workforce-planning-ai-8_nw",
+    "title": "How do HR and IT Leaders Align Workforce Planning, AI, and ROI?",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=8_NwITul-EU",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "22:56",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "bill-bill-oracle-netsuite-bill-and-payment-sync-walkthrough-0sna",
+    "title": "BILL + Oracle Netsuite: Bill and Payment Sync Walkthrough",
+    "client": "BILL",
+    "url": "https://www.youtube.com/watch?v=0snaDt1oYq8",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "2:04",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "bill-how-bill-syncs-with-oracle-netsuite-fglj",
+    "title": "How BILL Syncs with Oracle Netsuite",
+    "client": "BILL",
+    "url": "https://www.youtube.com/watch?v=FglJ4mUw23A",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "1:47",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "bill-bill-quickbooks-online-bill-and-payment-sync-walkthroug-icjd",
+    "title": "BILL + QuickBooks Online Bill and Payment Sync Walkthrough",
+    "client": "BILL",
+    "url": "https://www.youtube.com/watch?v=icJD8APXX4I",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "1:54",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "bill-how-bill-syncs-with-quickbooks-online-hsqb",
+    "title": "How BILL Syncs with QuickBooks Online",
+    "client": "BILL",
+    "url": "https://www.youtube.com/watch?v=hSQBZYs3VlM",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "1:52",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "bill-bill-sage-intacct-bill-and-payment-sync-walkthrough-w5ua",
+    "title": "BILL + Sage Intacct Bill and Payment Sync Walkthrough",
+    "client": "BILL",
+    "url": "https://www.youtube.com/watch?v=w5uAASbCj3U",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "2:26",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "bill-how-bill-syncs-with-sage-intacct-9pkk",
+    "title": "How BILL Syncs with Sage Intacct",
+    "client": "BILL",
+    "url": "https://www.youtube.com/watch?v=9pkkmHL_PnQ",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "2:28",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "AP / AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-qodo-uses-gpt-6-to-improve-ai-code-review-q1zc",
+    "title": "How Qodo uses GPT-6 to improve AI code review",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "1:24",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-last-one-out-a-skydive-holiday-short-xexg",
+    "title": "Last One Out | A Skydive Holiday Short",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "0:27",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-the-future-of-game-development-fe1k",
+    "title": "The future of game development",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "4:13",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-how-physicists-are-using-gpt-ada-x4sy",
+    "title": "How physicists are using GPT-Ada",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "2:20",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-introducing-openai-voyager-k6k-",
+    "title": "Introducing OpenAI Voyager",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "1:19",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "pika-muse-2-on-pika-eji-",
+    "title": "Muse 2 on Pika",
+    "client": "Pika",
+    "url": "https://www.youtube.com/watch?v=EJi-jPsHiI8",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "0:44",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "granola-for-context-ft-lara-kennedy-sessions-cizl",
+    "title": "For Context ft. Lara Kennedy (Sessions)",
+    "client": "Granola",
+    "url": "https://www.youtube.com/watch?v=cizlUO-3b2o",
+    "year": 2026,
+    "added": "2026-12-22",
+    "published": "2026-12-21",
+    "duration": "2:56",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "Productivity",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "airwallex-can-ai-make-work-more-human-simon-kos-heidi-health-awby",
     "title": "Can AI make work more human?  | Simon Kos, Heidi Health on The Airwallex Podcast",
     "client": "Airwallex",
