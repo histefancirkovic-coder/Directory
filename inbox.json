@@ -1,5 +1,400 @@
 [
   {
+    "id": "sap-rethinking-rd-with-sap-integrated-product-development-do-3um_",
+    "title": "Rethinking R&D with SAP Integrated Product Development | Döhler",
+    "client": "SAP",
+    "url": "https://www.youtube.com/watch?v=3uM_hItxLPs",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-23",
+    "duration": "4:18",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "canva-getting-started-with-canvas-ai-connector-in-claude-y6vv",
+    "title": "Getting Started with Canva's AI Connector in Claude",
+    "client": "Canva",
+    "url": "https://www.youtube.com/watch?v=Y6Vvm_KM51o",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-23",
+    "duration": "1:35",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-bring-some-festive-cheer-to-the-end-of-the-year-with--qzin",
+    "title": "Bring some festive cheer to the end of the year, with holiday-themed AI avatars in Google Vids.❄️ ☃️",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=QziNI9QefVM",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-how-to-connect-and-use-quickbooks-online-in-chatg-uf1s",
+    "title": "How to connect and use QuickBooks Online in ChatGPT",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=Uf1SC_D5wLY",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "3:51",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "orb-orb-2026-wrapped-4bej",
+    "title": "Orb 2026 Wrapped",
+    "client": "Orb",
+    "url": "https://www.youtube.com/watch?v=4beJufIDEyE",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Billing & AR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "robinhood-the-retail-trading-revolution-how-options-0dte-gre-rs6g",
+    "title": "The Retail Trading Revolution: How Options, 0DTE & Greater Access Are Changing the Market.",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=rs6gjh-FSJs",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "31:54",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-create-live-music-videos-with-skydive-ja10",
+    "title": "Create live music videos with Skydive",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "0:53",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-hebbia-gets-the-same-answer-in-40-fewer-steps-with-gp-ltjf",
+    "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "1:00",
+    "description": "",
+    "type": [
+      "Versus"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-whats-new-in-chatgpt-for-financial-services-3zat",
+    "title": "What's new in ChatGPT for Financial Services",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "1:48",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "anthropic-why-is-ai-moving-so-fast-a3h2",
+    "title": "Why is AI moving so fast?",
+    "client": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "4:03",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "vercel-should-you-build-a-software-factory-over-the-holidays-qjep",
+    "title": "Should You Build a Software Factory Over the Holidays? | PTFW Ep. 4",
+    "client": "Vercel",
+    "url": "https://www.youtube.com/watch?v=QjEpanwpp-U",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "32:25",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Dev platform",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-meet-heygen-computer-where-your-ai-agent-makes-videos-fppl",
+    "title": "Meet HeyGen Computer: Where Your AI Agent Makes Videos",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=fPpltDWUee8",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "1:00",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-how-a-functional-mushroom-biz-builds-landing-page-2la3",
+    "title": "How a functional mushroom biz builds landing pages 8x faster with Perplexity | Customer story",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=2la3neAWiPw",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "1:23",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-top-10-replit-moments-of-2026-best-of-replit-recap-4dfs",
+    "title": "Top 10 Replit Moments of 2026 | Best of Replit Recap",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=4Dfs6FBg-WE",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "12:53",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "replit-how-people-ops-saved-up-to-100k-building-on-replit-bu-n2xc",
+    "title": "How People Ops saved up to $100K building on Replit | Building the Self-Driving Company",
+    "client": "Replit",
+    "url": "https://www.youtube.com/watch?v=N2xC3Nk1S_4",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "1:09",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI coding",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "framer-framer-now-in-chatgpt-pekf",
+    "title": "Framer, now in ChatGPT",
+    "client": "Framer",
+    "url": "https://www.youtube.com/watch?v=PEKf_SA48lg",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "0:32",
+    "description": "",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [
+      "SaaS"
+    ],
+    "tool": [],
+    "segment": "Design tools",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "ideogram-introducing-ideogram-46-layerize-c5ne",
+    "title": "Introducing Ideogram 4.6 Layerize",
+    "client": "Ideogram",
+    "url": "https://www.youtube.com/watch?v=c5NeqkEfMyY",
+    "year": 2026,
+    "added": "2026-12-23",
+    "published": "2026-12-22",
+    "duration": "0:58",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI image",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "motto-branding-agency-ideas-worth-rallying-around-cker",
+    "title": "Branding Agency – Ideas Worth Rallying Around®",
+    "client": "Motto",
+    "url": "https://wearemotto.com/portfolio/docker",
+    "year": 2024,
+    "added": "2026-12-23",
+    "published": "2024-09-01",
+    "duration": "",
+    "description": "Explore the branding work of Motto®. See work across brand strategy, brand messaging, naming, brand identity, and brand activation.",
+    "thumbnail": "https://media.wearemotto.com/wp-content/uploads/2024/09/25103800/motto2jpg.jpg",
+    "type": [
+      "Case study"
+    ],
+    "discipline": [],
+    "industry": [],
+    "tool": [],
+    "segment": "Design studio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "brex-chase-growth-not-receipts-brex-wzjl",
     "title": "Chase Growth, Not Receipts | Brex",
     "client": "Brex",
