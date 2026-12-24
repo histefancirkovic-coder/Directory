@@ -1,5 +1,159 @@
 [
   {
+    "id": "perplexity-how-to-set-up-a-teammate-perplexity-academy-pkwm",
+    "title": "How to set up a Teammate | Perplexity Academy",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=PKWM8E3p-E4",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-24",
+    "duration": "4:26",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-transformation-architects-what-our-customers-taught-u-n1uj",
+    "title": "Transformation Architects: What Our Customers Taught Us About Enterprise",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=n1UjByeWAio",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-23",
+    "duration": "2:30",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-how-to-connect-ebay-to-quickbooks-online-hvmn",
+    "title": "How to connect eBay to QuickBooks Online",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=HVMNbTELORg",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-23",
+    "duration": "4:54",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "workday-how-workdays-ai-agents-deliver-business-value-f6ah",
+    "title": "How Workday's AI Agents Deliver Business Value",
+    "client": "Workday",
+    "url": "https://www.youtube.com/watch?v=F6AhaUtZ8Wk",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-23",
+    "duration": "1:44",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "ERP",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "kraken-how-to-make-a-quick-pick-on-kraken-step-by-step-o9wi",
+    "title": "How to make a Quick Pick on Kraken (step by step)",
+    "client": "Kraken",
+    "url": "https://www.youtube.com/watch?v=o9WiYwLvgQM",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-23",
+    "duration": "2:05",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Crypto",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "ideogram-introducing-ideogram-canvas-30ie",
+    "title": "Introducing Ideogram Canvas",
+    "client": "Ideogram",
+    "url": "https://www.youtube.com/watch?v=30ieWgeICbM",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-23",
+    "duration": "1:06",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI image",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "intercom-how-an-ai-plus-humans-approach-elevated-lattices-su-kiac",
+    "title": "How an AI plus humans approach elevated Lattice’s support",
+    "client": "Intercom",
+    "url": "https://www.youtube.com/watch?v=kIaCc2QML-Y",
+    "year": 2026,
+    "added": "2026-12-24",
+    "published": "2026-12-23",
+    "duration": "3:17",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI agents",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "sap-rethinking-rd-with-sap-integrated-product-development-do-3um_",
     "title": "Rethinking R&D with SAP Integrated Product Development | Döhler",
     "client": "SAP",
