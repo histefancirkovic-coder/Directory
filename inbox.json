@@ -1,5 +1,93 @@
 [
   {
+    "id": "apple-apple-watch-series-12-keep-your-fitness-goals-going-kyby",
+    "title": "Apple Watch Series 12: Keep your fitness goals going",
+    "client": "Apple",
+    "url": "https://www.youtube.com/watch?v=kybYw02Ik8o",
+    "year": 2026,
+    "added": "2026-12-25",
+    "published": "2026-12-24",
+    "duration": "0:36",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "quickbooks-how-to-sync-etsy-with-quickbooks-online-ig96",
+    "title": "How to sync Etsy with QuickBooks Online",
+    "client": "QuickBooks",
+    "url": "https://www.youtube.com/watch?v=iG96NhQdviA",
+    "year": 2026,
+    "added": "2026-12-25",
+    "published": "2026-12-24",
+    "duration": "4:28",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Accounting",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "openai-get-the-most-out-of-gpt-63-astra-0r96",
+    "title": "Get the most out of GPT-6.3 Astra",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+    "year": 2026,
+    "added": "2026-12-25",
+    "published": "2026-12-24",
+    "duration": "3:43",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-introducing-mistral-5-flash-nano-vr3s",
+    "title": "Introducing Mistral 5 Flash & Nano",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=vr3S79kNJ6o",
+    "year": 2026,
+    "added": "2026-12-25",
+    "published": "2026-12-24",
+    "duration": "0:13",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "perplexity-how-to-set-up-a-teammate-perplexity-academy-pkwm",
     "title": "How to set up a Teammate | Perplexity Academy",
     "client": "Perplexity",
