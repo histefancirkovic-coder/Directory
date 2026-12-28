@@ -1,5 +1,137 @@
 [
   {
+    "id": "gusto-how-much-does-a-401k-cost-for-a-small-business-fees-co-uolu",
+    "title": "How Much Does a 401(k) Cost for a Small Business? (Fees, Contributions & Tax Credits)",
+    "client": "Gusto",
+    "url": "https://www.youtube.com/watch?v=uOlu3d45duE",
+    "year": 2026,
+    "added": "2026-12-28",
+    "published": "2026-12-28",
+    "duration": "3:39",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payroll & HR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-in-conversation-with-the-swedish-pensions-jpbn",
+    "title": "Mistral in conversation with the Swedish pensions agency: AI in public services",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=JPbNBqGPj8s",
+    "year": 2026,
+    "added": "2026-12-28",
+    "published": "2026-12-28",
+    "duration": "2:20",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-in-conversation-with-sap-sovereign-cloud--3cwf",
+    "title": "Mistral in conversation with SAP: Sovereign cloud & the future of European AI",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=3cwfpVeIK6c",
+    "year": 2026,
+    "added": "2026-12-28",
+    "published": "2026-12-28",
+    "duration": "1:44",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-in-conversation-with-airbus-the-digital-t-8peq",
+    "title": "Mistral in conversation with Airbus: The digital transformation of an aerospace giant",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=8peqrupGMHI",
+    "year": 2026,
+    "added": "2026-12-28",
+    "published": "2026-12-28",
+    "duration": "9:25",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-in-conversation-with-amiad-ai-in-defense--uo1t",
+    "title": "Mistral in conversation with AMIAD: AI in defense & national security",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=uO1t38wemNo",
+    "year": 2026,
+    "added": "2026-12-28",
+    "published": "2026-12-28",
+    "duration": "3:29",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "mistral-ai-mistral-in-conversation-with-asml-ai-for-the-worl-11xn",
+    "title": "Mistral in conversation with ASML: AI for the world's most complex machines",
+    "client": "Mistral AI",
+    "url": "https://www.youtube.com/watch?v=11XnP_SqiuM",
+    "year": 2026,
+    "added": "2026-12-28",
+    "published": "2026-12-27",
+    "duration": "7:29",
+    "description": "",
+    "type": [
+      "Interview"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "apple-apple-watch-series-12-keep-your-fitness-goals-going-kyby",
     "title": "Apple Watch Series 12: Keep your fitness goals going",
     "client": "Apple",
