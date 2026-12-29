@@ -1,5 +1,115 @@
 [
   {
+    "id": "airwallex-osome-airwallex-customer-success-story-zdpd",
+    "title": "Osome | Airwallex Customer Success Story",
+    "client": "Airwallex",
+    "url": "https://www.youtube.com/watch?v=zDPdtpI9Fr8",
+    "year": 2026,
+    "added": "2026-12-29",
+    "published": "2026-12-29",
+    "duration": "2:50",
+    "description": "",
+    "type": [
+      "Customer story"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payments",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "google-avoid-a-blank-prompt-boxfind-inspiration-at-picsnew-xly-",
+    "title": "Avoid a blank prompt box—find inspiration at pics.new.",
+    "client": "Google",
+    "url": "https://www.youtube.com/watch?v=XLY-5IRz5CQ",
+    "year": 2026,
+    "added": "2026-12-29",
+    "published": "2026-12-28",
+    "duration": "1:27",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Tech"
+    ],
+    "tool": [],
+    "segment": "Big tech",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "robinhood-robinhood-social-infocus-4kf9",
+    "title": "Robinhood Social | In:Focus",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=4KF9dLPIO7s",
+    "year": 2026,
+    "added": "2026-12-29",
+    "published": "2026-12-28",
+    "duration": "2:55",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "rippling-meet-the-ai-builders-how-leaders-are-using-ai-to-tr-s61w",
+    "title": "Meet the AI Builders: How Leaders Are Using AI to Transform Work",
+    "client": "Rippling",
+    "url": "https://www.youtube.com/watch?v=s61Wsq53Ex4",
+    "year": 2026,
+    "added": "2026-12-29",
+    "published": "2026-12-28",
+    "duration": "1:33",
+    "description": "",
+    "type": [
+      "Feature launch"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Payroll & HR",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-stay-ahead-with-practical-ai-skills-a-few-minutes-nfcq",
+    "title": "Stay ahead with practical AI skills, a few minutes at a time | Perplexity Academy",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=nfcQRHy1qyE",
+    "year": 2026,
+    "added": "2026-12-29",
+    "published": "2026-12-28",
+    "duration": "0:38",
+    "description": "",
+    "type": [
+      "Educational"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "gusto-how-much-does-a-401k-cost-for-a-small-business-fees-co-uolu",
     "title": "How Much Does a 401(k) Cost for a Small Business? (Fees, Contributions & Tax Credits)",
     "client": "Gusto",
