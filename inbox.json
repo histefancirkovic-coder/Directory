@@ -1,5 +1,93 @@
 [
   {
+    "id": "robinhood-agentic-trading-from-prompt-to-portfolio-putting-y-ftx9",
+    "title": "Agentic Trading: From Prompt to Portfolio | Putting Your Agents to Work on Robinhood",
+    "client": "Robinhood",
+    "url": "https://www.youtube.com/watch?v=ftX9EDlOeek",
+    "year": 2026,
+    "added": "2026-12-30",
+    "published": "2026-12-29",
+    "duration": "41:16",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Investing",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "avalara-avalara-aviator-transactions-agent-demo-fw70",
+    "title": "Avalara Aviator Transactions Agent Demo",
+    "client": "Avalara",
+    "url": "https://www.youtube.com/watch?v=FW701s_PhTw",
+    "year": 2026,
+    "added": "2026-12-30",
+    "published": "2026-12-29",
+    "duration": "1:10",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "Finance"
+    ],
+    "tool": [],
+    "segment": "Tax",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "perplexity-research-analyst-perplexity-teammates-odyh",
+    "title": "Research Analyst | Perplexity Teammates",
+    "client": "Perplexity",
+    "url": "https://www.youtube.com/watch?v=odyh_BTlX_g",
+    "year": 2026,
+    "added": "2026-12-30",
+    "published": "2026-12-29",
+    "duration": "0:40",
+    "description": "",
+    "type": [
+      "Announcement"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI search",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
+    "id": "heygen-i-spent-my-holiday-break-everywhere-without-leaving-t-vn1h",
+    "title": "I Spent My Holiday Break Everywhere Without Leaving the Couch",
+    "client": "HeyGen",
+    "url": "https://www.youtube.com/watch?v=VN1hN__bvGg",
+    "year": 2026,
+    "added": "2026-12-30",
+    "published": "2026-12-29",
+    "duration": "3:51",
+    "description": "",
+    "type": [
+      "Other"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI video",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "airwallex-osome-airwallex-customer-success-story-zdpd",
     "title": "Osome | Airwallex Customer Success Story",
     "client": "Airwallex",
