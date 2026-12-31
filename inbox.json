@@ -1,5 +1,27 @@
 [
   {
+    "id": "openai-preview-ios-apps-in-codex-cloud-jl8t",
+    "title": "Preview iOS apps in Codex Cloud",
+    "client": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+    "year": 2026,
+    "added": "2026-12-31",
+    "published": "2026-12-30",
+    "duration": "0:15",
+    "description": "",
+    "type": [
+      "Demo"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI lab",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "robinhood-agentic-trading-from-prompt-to-portfolio-putting-y-ftx9",
     "title": "Agentic Trading: From Prompt to Portfolio | Putting Your Agents to Work on Robinhood",
     "client": "Robinhood",
