@@ -1,5 +1,27 @@
 [
   {
+    "id": "suno-suno-in-2026-a-year-of-updates-in-11-minutes-qgu1",
+    "title": "Suno in 2026 | A Year of Updates in 11 Minutes",
+    "client": "Suno",
+    "url": "https://www.youtube.com/watch?v=qGu1FuuBqjk",
+    "year": 2026,
+    "added": "2027-01-01",
+    "published": "2026-12-31",
+    "duration": "10:45",
+    "description": "",
+    "type": [
+      "Conference"
+    ],
+    "discipline": [],
+    "industry": [
+      "AI"
+    ],
+    "tool": [],
+    "segment": "AI audio",
+    "status": "pending",
+    "via": "tracker"
+  },
+  {
     "id": "openai-preview-ios-apps-in-codex-cloud-jl8t",
     "title": "Preview iOS apps in Codex Cloud",
     "client": "OpenAI",
